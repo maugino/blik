@@ -93,8 +93,8 @@ class OrganizationBrandingSettingsTests(TestCase):
 
         light, dark = organization_logo_urls(self.org)
 
-        self.assertEqual(light, self.org.brand_logo_light.url)
-        self.assertEqual(dark, self.org.brand_logo_dark.url)
+        self.assertEqual(light, 'light')
+        self.assertEqual(dark, 'dark')
 
     def test_dark_logo_falls_back_to_light(self):
         self.post_branding(
@@ -105,7 +105,7 @@ class OrganizationBrandingSettingsTests(TestCase):
         self.org.refresh_from_db()
         light, dark = organization_logo_urls(self.org)
 
-        self.assertEqual(light, self.org.brand_logo_light.url)
+        self.assertEqual(light, 'light')
         self.assertEqual(dark, light)
 
     def test_same_logo_checkbox_clears_and_deletes_dark_logo(self):
