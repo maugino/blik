@@ -111,7 +111,7 @@
 
                         {% if organization.brand_logo_light %}
                         <div style="margin-bottom: 0.75rem; padding: 0.75rem; background: #fff; border: 1px solid var(--border); border-radius: 6px;">
-                            <img src="{{ organization.brand_logo_light.url }}"
+                            <img src="{% url 'organization_brand_logo' 'light' %}"
                                  alt=""
                                  style="display: block; max-width: 240px; max-height: 72px; object-fit: contain;">
                         </div>
@@ -154,7 +154,7 @@
 
                             {% if organization.brand_logo_dark %}
                             <div style="margin-bottom: 0.75rem; padding: 0.75rem; background: #1f2937; border: 1px solid var(--border); border-radius: 6px;">
-                                <img src="{{ organization.brand_logo_dark.url }}"
+                                <img src="{% url 'organization_brand_logo' 'dark' %}"
                                      alt=""
                                      style="display: block; max-width: 240px; max-height: 72px; object-fit: contain;">
                             </div>
