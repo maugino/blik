@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 19:10+0000\n"
+"POT-Creation-Date: 2026-12-02 19:19+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -1580,6 +1580,67 @@ msgstr[1] "%(count)d personen geplaatst in het organogram."
 
 msgid "Some people were not placed: the org chart or a reviewer list changed since the page was loaded."
 msgstr "Sommige mensen zijn niet geplaatst: het organogram of een lijst met feedbackgevers is gewijzigd sinds de pagina werd geladen."
+
+msgid "Choose a reviewer nomination CSV file."
+msgstr "Kies een CSV-bestand met beoordelaarsnominaties."
+
+msgid "The CSV file must be 2 MB or smaller."
+msgstr "Het CSV-bestand mag maximaal 2 MB groot zijn."
+
+msgid "The file could not be read as a UTF-8 CSV file."
+msgstr "Het bestand kon niet als UTF-8-CSV-bestand worden gelezen."
+
+#, python-format
+msgid "The CSV does not contain reviewer nominations for %(email)s."
+msgstr "Het CSV-bestand bevat geen beoordelaarsnominaties voor %(email)s."
+
+#, python-format
+msgid "%(count)s other participant in the CSV will be ignored."
+msgid_plural "%(count)s other participants in the CSV will be ignored."
+msgstr[0] "%(count)s andere deelnemer in het CSV-bestand wordt genegeerd."
+msgstr[1] "%(count)s andere deelnemers in het CSV-bestand worden genegeerd."
+
+msgid "The reviewer nomination preview has expired. Upload the CSV again."
+msgstr "Het voorbeeld van de beoordelaarsnominaties is verlopen. Upload het CSV-bestand opnieuw."
+
+msgid "The reviewer nomination CSV can no longer be read."
+msgstr "Het CSV-bestand met beoordelaarsnominaties kan niet meer worden gelezen."
+
+msgid "The reviewer nomination CSV is no longer valid for this person."
+msgstr "Het CSV-bestand met beoordelaarsnominaties is niet meer geldig voor deze persoon."
+
+msgid "Reviewer nominations imported. Review the list and save any further changes."
+msgstr "Beoordelaarsnominaties geïmporteerd. Controleer de lijst en sla eventuele wijzigingen op."
+
+msgid "Choose an active questionnaire."
+msgstr "Kies een actieve vragenlijst."
+
+#, python-format
+msgid "Participant %(email)s is not an active person in this organization."
+msgstr "Deelnemer %(email)s is geen actieve persoon in deze organisatie."
+
+msgid "The selected questionnaire is no longer available."
+msgstr "De geselecteerde vragenlijst is niet meer beschikbaar."
+
+#, python-format
+msgid "The email %(email)s has more than one rater name in the CSV."
+msgstr "Bij het e-mailadres %(email)s staat meer dan één naam van een beoordelaar in het CSV-bestand."
+
+#, python-format
+msgid "The cycles could not be created: %(error)s"
+msgstr "De cycli konden niet worden aangemaakt: %(error)s"
+
+#, python-format
+msgid "Created %(count)s review cycle from the nomination CSV. No invitations have been sent."
+msgid_plural "Created %(count)s review cycles from the nomination CSV. No invitations have been sent."
+msgstr[0] "%(count)s beoordelingscyclus aangemaakt vanuit het nominatie-CSV-bestand. Er zijn geen uitnodigingen verzonden."
+msgstr[1] "%(count)s beoordelingscycli aangemaakt vanuit het nominatie-CSV-bestand. Er zijn geen uitnodigingen verzonden."
+
+#, python-format
+msgid "Added %(count)s new person without changing the org chart."
+msgid_plural "Added %(count)s new people without changing the org chart."
+msgstr[0] "%(count)s nieuwe persoon toegevoegd zonder het organigram te wijzigen."
+msgstr[1] "%(count)s nieuwe personen toegevoegd zonder het organigram te wijzigen."
 
 msgid "Choose a CSV file."
 msgstr "Kies een CSV-bestand."
@@ -5943,6 +6004,13 @@ msgstr "Nieuw hier"
 msgid "Active again"
 msgstr "Weer actief"
 
+msgid "Export reviewer nomination CSV"
+msgstr "CSV met beoordelaarsnominaties exporteren"
+
+#, python-format
+msgid "Export reviewer nominations for %(name)s"
+msgstr "Beoordelaarsnominaties voor %(name)s exporteren"
+
 #, python-format
 msgid "Remove %(name)s from %(unit)s"
 msgstr "%(name)s uit %(unit)s verwijderen"
@@ -6316,6 +6384,63 @@ msgstr "Een CSV-bestand met één rij per persoon: naam, e-mailadres en optionee
 msgid "File"
 msgstr "Bestand"
 
+msgid "Reviewer nomination preview"
+msgstr "Voorbeeld beoordelaarsnominaties"
+
+msgid "Back to cycle creation"
+msgstr "Terug naar cyclus aanmaken"
+
+msgid "Summary"
+msgstr "Samenvatting"
+
+msgid "Participants"
+msgstr "Deelnemers"
+
+msgid "Assignments"
+msgstr "Toewijzingen"
+
+msgid "Existing people"
+msgstr "Bestaande personen"
+
+msgid "New people"
+msgstr "Nieuwe personen"
+
+msgid "Duplicates skipped"
+msgstr "Duplicaten overgeslagen"
+
+msgid "Review these warnings."
+msgstr "Controleer deze waarschuwingen."
+
+msgid "Existing participant"
+msgstr "Bestaande deelnemer"
+
+msgid "Unknown participant"
+msgstr "Onbekende deelnemer"
+
+msgid "Rater"
+msgstr "Beoordelaar"
+
+msgid "Group"
+msgstr "Groep"
+
+msgid "Source"
+msgstr "Bron"
+
+msgid "Existing"
+msgstr "Bestaand"
+
+msgid "New"
+msgstr "Nieuw"
+
+msgid "No valid reviewer assignments."
+msgstr "Geen geldige beoordelaarstoewijzingen."
+
+msgid "Confirm and Create Cycles"
+msgstr "Bevestigen en cycli aanmaken"
+
+msgid "No people, cycles, reviewer assignments, or emails are created until you confirm."
+msgstr "Er worden geen personen, cycli, beoordelaarstoewijzingen of e-mails aangemaakt totdat je bevestigt."
+
 #, python-format
 msgid "%(counter)s answer so far"
 msgid_plural "%(counter)s answers so far"
@@ -6657,6 +6782,9 @@ msgstr "Score"
 msgid "Fill from org chart"
 msgstr "Overnemen uit het organogram"
 
+msgid "Import nominations"
+msgstr "Nominaties importeren"
+
 msgid "Fill from the previous review"
 msgstr "Overnemen uit de vorige feedbackronde"
 
@@ -6853,9 +6981,6 @@ msgstr "Functie"
 
 msgid "Company"
 msgstr "Bedrijf"
-
-msgid "Source"
-msgstr "Bron"
 
 msgid "Internal Notes"
 msgstr "Interne notities"
@@ -7449,6 +7574,21 @@ msgstr "Voor alle actieve feedbackontvangers aanmaken"
 msgid "Create for you and your direct reports"
 msgstr "Voor jezelf en de medewerkers die aan je rapporteren aanmaken"
 
+msgid "Import Nominations"
+msgstr "Nominaties importeren"
+
+msgid "Create cycles from a completed reviewer nomination CSV"
+msgstr "Cycli aanmaken vanuit een ingevuld CSV-bestand met beoordelaarsnominaties"
+
+msgid "Reviewer nomination CSV"
+msgstr "CSV met beoordelaarsnominaties"
+
+msgid "Upload a CSV exported from the org chart and completed with the participant nominations."
+msgstr "Upload een CSV die vanuit het organigram is geëxporteerd en is aangevuld met de nominaties van deelnemers."
+
+msgid "Blik validates and previews the file first. Previewing creates no people, cycles, reviewer assignments, or emails."
+msgstr "Blik valideert het bestand en toont eerst een voorbeeld. Bij het bekijken van het voorbeeld worden geen personen, cycli, beoordelaarstoewijzingen of e-mails aangemaakt."
+
 msgid "Departments"
 msgstr "Afdelingen"
 
@@ -7561,6 +7701,9 @@ msgstr "Sla deze feedbackgevers ook op als de lijst op de pagina van de persoon.
 
 msgid "Send invitation emails immediately after creating cycle"
 msgstr "Uitnodigings-e-mails direct na het aanmaken van de feedbackronde verzenden"
+
+msgid "Preview Nominations"
+msgstr "Voorbeeld van nominaties"
 
 msgid "Create Cycles (no emails yet)"
 msgstr "Feedbackrondes aanmaken (nog geen e-mails)"
@@ -7854,6 +7997,18 @@ msgstr "Voeg je eerste feedbackontvanger toe om feedbackrondes aan te maken"
 
 msgid "Add yourself as a reviewee to start receiving feedback"
 msgstr "Voeg jezelf toe als feedbackontvanger om feedback te krijgen"
+
+msgid "Back to Reviewee"
+msgstr "Terug naar beoordeelde persoon"
+
+msgid "Email only"
+msgstr "Alleen e-mail"
+
+msgid "Import reviewer list"
+msgstr "Beoordelaarslijst importeren"
+
+msgid "This replaces the saved reviewer list. It does not create a review cycle or send invitations."
+msgstr "Dit vervangt de opgeslagen beoordelaarslijst. Er wordt geen beoordelingscyclus aangemaakt en er worden geen uitnodigingen verzonden."
 
 #, python-format
 msgid "Send Reminders - %(name)s"
@@ -10243,9 +10398,6 @@ msgstr "sterk punt"
 
 msgid "area to grow"
 msgstr "ontwikkelpunt"
-
-msgid "Summary"
-msgstr "Samenvatting"
 
 msgid "Overall Rating"
 msgstr "Totaalscore"
