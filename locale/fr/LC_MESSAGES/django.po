@@ -9,6 +9,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 "POT-Creation-Date: 2026-12-02 19:06+0000\n"
 =======
 "POT-Creation-Date: 2026-12-02 19:08+0000\n"
@@ -16,6 +17,9 @@ msgstr ""
 =======
 "POT-Creation-Date: 2026-12-02 19:10+0000\n"
 >>>>>>> feature/other-stakeholders
+=======
+"POT-Creation-Date: 2026-12-02 19:19+0000\n"
+>>>>>>> feature/reviewer-nomination-import
 "PO-Revision-Date: 2026-11-14 12:05+0000\n"
 "Last-Translator: Chris Maugino <maugino@gmail.com>\n"
 "Language-Team: French\n"
@@ -1071,13 +1075,13 @@ msgid "Direct Reports"
 msgstr "Collaborateurs collaborateurs directs"
 
 msgid "Other"
-msgstr "Autres"
+msgstr "Moyenne des autres :"
 
 msgid "Project partners, customers or other key stakeholders"
 msgstr "Partenaires de projet, clients ou autres parties prenantes clés"
 
 msgid "Search for another stakeholder…"
-msgstr "Rechercher une autre partie prenante…"
+msgstr "Pour votre manager."
 
 #. Translators: the word between the last two names of a list, as in "Sara Koster, Tom Bakker and Lena Visser".
 msgctxt "joins the last two names of a list"
@@ -1591,6 +1595,67 @@ msgstr[1] "%(count)d personnes positionnées dans l’organigramme."
 
 msgid "Some people were not placed: the org chart or a reviewer list changed since the page was loaded."
 msgstr "Certaines personnes n’ont pas été positionnées : l’organigramme ou une liste d’évaluateurs a changé depuis le chargement de la page."
+
+msgid "Choose a reviewer nomination CSV file."
+msgstr "Choisissez un fichier CSV de nomination des évaluateurs."
+
+msgid "The CSV file must be 2 MB or smaller."
+msgstr "Le fichier CSV doit avoir une taille maximale de 2 Mo."
+
+msgid "The file could not be read as a UTF-8 CSV file."
+msgstr "Le fichier n’a pas pu être lu comme un fichier CSV UTF-8."
+
+#, python-format
+msgid "The CSV does not contain reviewer nominations for %(email)s."
+msgstr "Le fichier CSV ne contient aucune nomination d’évaluateur pour %(email)s."
+
+#, python-format
+msgid "%(count)s other participant in the CSV will be ignored."
+msgid_plural "%(count)s other participants in the CSV will be ignored."
+msgstr[0] "%(count)s autre participant du fichier CSV sera ignoré."
+msgstr[1] "%(count)s autres participants du fichier CSV seront ignorés."
+
+msgid "The reviewer nomination preview has expired. Upload the CSV again."
+msgstr "L’aperçu des nominations des évaluateurs a expiré. Importez à nouveau le fichier CSV."
+
+msgid "The reviewer nomination CSV can no longer be read."
+msgstr "Le fichier CSV de nomination des évaluateurs ne peut plus être lu."
+
+msgid "The reviewer nomination CSV is no longer valid for this person."
+msgstr "Le fichier CSV de nomination des évaluateurs n’est plus valide pour cette personne."
+
+msgid "Reviewer nominations imported. Review the list and save any further changes."
+msgstr "Les nominations des évaluateurs ont été importées. Vérifiez la liste et enregistrez toute modification supplémentaire."
+
+msgid "Choose an active questionnaire."
+msgstr "Créer un questionnaire"
+
+#, python-format
+msgid "Participant %(email)s is not an active person in this organization."
+msgstr "Le participant %(email)s n’est pas une personne active dans cette organisation."
+
+msgid "The selected questionnaire is no longer available."
+msgstr "Ce questionnaire est en usage et ne peut pas être supprimé."
+
+#, python-format
+msgid "The email %(email)s has more than one rater name in the CSV."
+msgstr "L’adresse e-mail %(email)s est associée à plusieurs noms d’évaluateurs dans le fichier CSV."
+
+#, python-format
+msgid "The cycles could not be created: %(error)s"
+msgstr "Échec de créer l’utilisateur : %(error)s"
+
+#, python-format
+msgid "Created %(count)s review cycle from the nomination CSV. No invitations have been sent."
+msgid_plural "Created %(count)s review cycles from the nomination CSV. No invitations have been sent."
+msgstr[0] "%(count)s cycle d’évaluation créé à partir du fichier CSV de nominations. Aucune invitation n’a été envoyée."
+msgstr[1] "%(count)s cycles d’évaluation créés à partir du fichier CSV de nominations. Aucune invitation n’a été envoyée."
+
+#, python-format
+msgid "Added %(count)s new person without changing the org chart."
+msgid_plural "Added %(count)s new people without changing the org chart."
+msgstr[0] "%(count)s nouvelle personne ajoutée sans modifier l’organigramme."
+msgstr[1] "%(count)s nouvelles personnes ajoutées sans modifier l’organigramme."
 
 msgid "Choose a CSV file."
 msgstr "Choisissez un fichier CSV."
@@ -3258,7 +3323,7 @@ msgid "direct report review invitation token"
 msgstr "Jeton d’invitation à l’évaluation par un collaborateur direct"
 
 msgid "other stakeholder invitation token"
-msgstr "jeton d’invitation d’une autre partie prenante"
+msgstr "Jeton d’invitation à l’évaluation par un pair"
 
 msgid "review cycles"
 msgstr "cycle d’évaluation"
@@ -5818,7 +5883,7 @@ msgid "Pick reviewers from your existing people, or add someone new. The system 
 msgstr "Choisissez des évaluateurs parmi les personnes existantes ou ajoutez une nouvelle personne. Le système crée des jetons anonymes et envoie les invitations. Les noms des évaluateurs ne sont jamais enregistrés avec leurs réponses."
 
 msgid "Adding a reviewer to a category activates that category for this live cycle."
-msgstr "L’ajout d’un évaluateur à une catégorie active cette catégorie pour le cycle en cours."
+msgstr "L’ajout d’un évaluateur à une catégorie active cette catégorie pour ce cycle en cours."
 
 msgid "The self-assessment goes to this address. Send the invitation or a reminder from the cycle page."
 msgstr "L’auto-évaluation se fait à cette adresse. Envoyez l’invitation ou un rappel depuis la page du cycle."
@@ -5959,6 +6024,13 @@ msgstr "Nouveau ici"
 
 msgid "Active again"
 msgstr "Réactivé"
+
+msgid "Export reviewer nomination CSV"
+msgstr "Informations évaluateur"
+
+#, python-format
+msgid "Export reviewer nominations for %(name)s"
+msgstr "Mettre à jour les informations de %(name)s"
 
 #, python-format
 msgid "Remove %(name)s from %(unit)s"
@@ -6333,6 +6405,63 @@ msgstr "Un fichier CSV avec une ligne par personne : nom, e-mail et, facultative
 msgid "File"
 msgstr "Fichier"
 
+msgid "Reviewer nomination preview"
+msgstr "Informations évaluateur"
+
+msgid "Back to cycle creation"
+msgstr "Retour aux détails du cycle"
+
+msgid "Summary"
+msgstr "Résumé du cycle"
+
+msgid "Participants"
+msgstr "Participants"
+
+msgid "Assignments"
+msgstr "Affectations"
+
+msgid "Existing people"
+msgstr "Personnes existantes"
+
+msgid "New people"
+msgstr "Toutes les personnes"
+
+msgid "Duplicates skipped"
+msgstr "Doublons ignorés"
+
+msgid "Review these warnings."
+msgstr "Pages des personnes évaluées"
+
+msgid "Existing participant"
+msgstr "Participant existant"
+
+msgid "Unknown participant"
+msgstr "Plan inconnu"
+
+msgid "Rater"
+msgstr "Évaluateur"
+
+msgid "Group"
+msgstr "Groupe"
+
+msgid "Source"
+msgstr "Source"
+
+msgid "Existing"
+msgstr "Existant"
+
+msgid "New"
+msgstr "Low"
+
+msgid "No valid reviewer assignments."
+msgstr "Aucun évaluateur n’est encore invité."
+
+msgid "Confirm and Create Cycles"
+msgstr "Cycles créés"
+
+msgid "No people, cycles, reviewer assignments, or emails are created until you confirm."
+msgstr "Aucune personne, aucun cycle, aucune affectation d’évaluateur et aucun e-mail ne sont créés avant votre confirmation."
+
 #, python-format
 msgid "%(counter)s answer so far"
 msgid_plural "%(counter)s answers so far"
@@ -6674,6 +6803,9 @@ msgstr "Score"
 msgid "Fill from org chart"
 msgstr "Remplir depuis l’organigramme"
 
+msgid "Import nominations"
+msgstr "Informations d’importation :"
+
 msgid "Fill from the previous review"
 msgstr "Remplir depuis l’évaluation précédente"
 
@@ -6870,9 +7002,6 @@ msgstr "Titre"
 
 msgid "Company"
 msgstr "Entreprise"
-
-msgid "Source"
-msgstr "Source"
 
 msgid "Internal Notes"
 msgstr "Notes internes"
@@ -7466,6 +7595,21 @@ msgstr "Créer pour toutes les personnes évaluées actives"
 msgid "Create for you and your direct reports"
 msgstr "Créer pour vous et vos collaborateurs directs"
 
+msgid "Import Nominations"
+msgstr "Informations d’importation :"
+
+msgid "Create cycles from a completed reviewer nomination CSV"
+msgstr "Créer des cycles à partir d’un fichier CSV de nomination des évaluateurs complété"
+
+msgid "Reviewer nomination CSV"
+msgstr "Informations évaluateur"
+
+msgid "Upload a CSV exported from the org chart and completed with the participant nominations."
+msgstr "Importez un fichier CSV exporté depuis l’organigramme et complété avec les nominations des participants."
+
+msgid "Blik validates and previews the file first. Previewing creates no people, cycles, reviewer assignments, or emails."
+msgstr "Blik valide d’abord le fichier et en affiche un aperçu. L’aperçu ne crée aucune personne, aucun cycle, aucune affectation d’évaluateur et aucun e-mail."
+
 msgid "Departments"
 msgstr "Départements"
 
@@ -7578,6 +7722,9 @@ msgstr "Enregistrer également ces évaluateurs comme liste sur la page de la pe
 
 msgid "Send invitation emails immediately after creating cycle"
 msgstr "Envoyer les e-mails d’invitation immédiatement après la création du cycle"
+
+msgid "Preview Nominations"
+msgstr "Aperçu des questions"
 
 msgid "Create Cycles (no emails yet)"
 msgstr "Créer des cycles (sans e-mails pour le moment)"
@@ -7871,6 +8018,18 @@ msgstr "Ajoutez votre première personne évaluée pour commencer à créer des 
 
 msgid "Add yourself as a reviewee to start receiving feedback"
 msgstr "Ajoutez-vous comme personne évaluée pour commencer à recevoir des retours"
+
+msgid "Back to Reviewee"
+msgstr "Personnes évaluées"
+
+msgid "Email only"
+msgstr "E-mail"
+
+msgid "Import reviewer list"
+msgstr "Aperçu de l’importation"
+
+msgid "This replaces the saved reviewer list. It does not create a review cycle or send invitations."
+msgstr "Cette opération remplace la liste d’évaluateurs enregistrée. Elle ne crée aucun cycle de feedback et n’envoie aucune invitation."
 
 #, python-format
 msgid "Send Reminders - %(name)s"
@@ -9314,7 +9473,7 @@ msgid "For the people who report to you. Each person who opens it gets their own
 msgstr "Pour les personnes qui vous rendent compte. Chaque personne qui l’ouvre a sa propre évaluation."
 
 msgid "For project partners, customers or other key stakeholders. Each person who opens it gets their own review."
-msgstr "Pour les partenaires de projet, les clients ou d’autres parties prenantes clés. Chaque personne qui ouvre le lien obtient sa propre évaluation."
+msgstr "Pour les personnes qui vous rendent compte. Chaque personne qui l’ouvre a sa propre évaluation."
 
 msgid "You can share each link with more than one person. Reviewers stay anonymous. They can stop and continue later."
 msgstr "Vous pouvez partager chaque lien avec plus d’une personne. les évaluateurs restent anonymes. Ils peuvent s’arrêter et continuer plus tard."
@@ -10278,9 +10437,6 @@ msgstr "point fort"
 
 msgid "area to grow"
 msgstr "axe de développement"
-
-msgid "Summary"
-msgstr "Résumé du cycle"
 
 msgid "Overall Rating"
 msgstr "Note globale"

@@ -4,6 +4,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 "POT-Creation-Date: 2026-12-02 19:06+0000\n"
 =======
 "POT-Creation-Date: 2026-12-02 19:08+0000\n"
@@ -11,6 +12,9 @@ msgstr ""
 =======
 "POT-Creation-Date: 2026-12-02 19:10+0000\n"
 >>>>>>> feature/other-stakeholders
+=======
+"POT-Creation-Date: 2026-12-02 19:19+0000\n"
+>>>>>>> feature/reviewer-nomination-import
 "Language: de\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
@@ -1581,6 +1585,67 @@ msgstr[1] "%(count)d Personen im Organigramm eingeordnet."
 
 msgid "Some people were not placed: the org chart or a reviewer list changed since the page was loaded."
 msgstr "Einige Personen wurden nicht eingeordnet: Das Organigramm oder eine Liste der Feedbackgebenden hat sich seit dem Laden der Seite geändert."
+
+msgid "Choose a reviewer nomination CSV file."
+msgstr "Wählen Sie eine CSV-Datei mit Bewerternominierungen aus."
+
+msgid "The CSV file must be 2 MB or smaller."
+msgstr "Die CSV-Datei darf höchstens 2 MB groß sein."
+
+msgid "The file could not be read as a UTF-8 CSV file."
+msgstr "Die Datei konnte nicht als UTF-8-CSV-Datei gelesen werden."
+
+#, python-format
+msgid "The CSV does not contain reviewer nominations for %(email)s."
+msgstr "Die CSV-Datei enthält keine Bewerternominierungen für %(email)s."
+
+#, python-format
+msgid "%(count)s other participant in the CSV will be ignored."
+msgid_plural "%(count)s other participants in the CSV will be ignored."
+msgstr[0] "%(count)s weiterer Teilnehmer in der CSV-Datei wird ignoriert."
+msgstr[1] "%(count)s weitere Teilnehmer in der CSV-Datei werden ignoriert."
+
+msgid "The reviewer nomination preview has expired. Upload the CSV again."
+msgstr "Die Vorschau der Bewerternominierungen ist abgelaufen. Laden Sie die CSV-Datei erneut hoch."
+
+msgid "The reviewer nomination CSV can no longer be read."
+msgstr "Die CSV-Datei mit den Bewerternominierungen kann nicht mehr gelesen werden."
+
+msgid "The reviewer nomination CSV is no longer valid for this person."
+msgstr "Die CSV-Datei mit den Bewerternominierungen ist für diese Person nicht mehr gültig."
+
+msgid "Reviewer nominations imported. Review the list and save any further changes."
+msgstr "Bewerternominierungen importiert. Prüfen Sie die Liste und speichern Sie weitere Änderungen."
+
+msgid "Choose an active questionnaire."
+msgstr "Wählen Sie einen aktiven Fragebogen."
+
+#, python-format
+msgid "Participant %(email)s is not an active person in this organization."
+msgstr "Teilnehmer %(email)s ist keine aktive Person in dieser Organisation."
+
+msgid "The selected questionnaire is no longer available."
+msgstr "Der ausgewählte Fragebogen ist nicht mehr verfügbar."
+
+#, python-format
+msgid "The email %(email)s has more than one rater name in the CSV."
+msgstr "Für die E-Mail-Adresse %(email)s ist in der CSV-Datei mehr als ein Bewertername angegeben."
+
+#, python-format
+msgid "The cycles could not be created: %(error)s"
+msgstr "Die Zyklen konnten nicht erstellt werden: %(error)s"
+
+#, python-format
+msgid "Created %(count)s review cycle from the nomination CSV. No invitations have been sent."
+msgid_plural "Created %(count)s review cycles from the nomination CSV. No invitations have been sent."
+msgstr[0] "%(count)s Bewertungszyklus wurde aus der Nominierungs-CSV erstellt. Es wurden keine Einladungen versendet."
+msgstr[1] "%(count)s Bewertungszyklen wurden aus der Nominierungs-CSV erstellt. Es wurden keine Einladungen versendet."
+
+#, python-format
+msgid "Added %(count)s new person without changing the org chart."
+msgid_plural "Added %(count)s new people without changing the org chart."
+msgstr[0] "%(count)s neue Person wurde hinzugefügt, ohne das Organigramm zu ändern."
+msgstr[1] "%(count)s neue Personen wurden hinzugefügt, ohne das Organigramm zu ändern."
 
 msgid "Choose a CSV file."
 msgstr "Eine CSV-Datei auswählen."
@@ -5952,6 +6017,13 @@ msgstr "Neu hier"
 msgid "Active again"
 msgstr "Wieder aktiv"
 
+msgid "Export reviewer nomination CSV"
+msgstr "CSV mit Bewerternominierungen exportieren"
+
+#, python-format
+msgid "Export reviewer nominations for %(name)s"
+msgstr "Bewerternominierungen für %(name)s exportieren"
+
 #, python-format
 msgid "Remove %(name)s from %(unit)s"
 msgstr "%(name)s aus %(unit)s entfernen"
@@ -6325,6 +6397,63 @@ msgstr "Eine CSV-Datei mit einer Zeile pro Person: Name, E-Mail-Adresse und opti
 msgid "File"
 msgstr "Datei"
 
+msgid "Reviewer nomination preview"
+msgstr "Vorschau der Bewerternominierungen"
+
+msgid "Back to cycle creation"
+msgstr "Zurück zur Zykluserstellung"
+
+msgid "Summary"
+msgstr "Zusammenfassung"
+
+msgid "Participants"
+msgstr "Teilnehmende"
+
+msgid "Assignments"
+msgstr "Zuweisungen"
+
+msgid "Existing people"
+msgstr "Bestehende Personen"
+
+msgid "New people"
+msgstr "Neue Personen"
+
+msgid "Duplicates skipped"
+msgstr "Duplikate übersprungen"
+
+msgid "Review these warnings."
+msgstr "Prüfen Sie diese Warnungen."
+
+msgid "Existing participant"
+msgstr "Bestehender Teilnehmer"
+
+msgid "Unknown participant"
+msgstr "Unbekannter Teilnehmer"
+
+msgid "Rater"
+msgstr "Bewerter"
+
+msgid "Group"
+msgstr "Gruppe"
+
+msgid "Source"
+msgstr "Quelle"
+
+msgid "Existing"
+msgstr "Bestehend"
+
+msgid "New"
+msgstr "Neu"
+
+msgid "No valid reviewer assignments."
+msgstr "Keine gültigen Bewerterzuweisungen."
+
+msgid "Confirm and Create Cycles"
+msgstr "Bestätigen und Zyklen erstellen"
+
+msgid "No people, cycles, reviewer assignments, or emails are created until you confirm."
+msgstr "Bis zur Bestätigung werden keine Personen, Zyklen, Bewerterzuweisungen oder E-Mails erstellt."
+
 #, python-format
 msgid "%(counter)s answer so far"
 msgid_plural "%(counter)s answers so far"
@@ -6666,6 +6795,9 @@ msgstr "Wert"
 msgid "Fill from org chart"
 msgstr "Aus dem Organigramm übernehmen"
 
+msgid "Import nominations"
+msgstr "Nominierungen importieren"
+
 msgid "Fill from the previous review"
 msgstr "Aus der vorigen Feedbackrunde übernehmen"
 
@@ -6862,9 +6994,6 @@ msgstr "Position"
 
 msgid "Company"
 msgstr "Unternehmen"
-
-msgid "Source"
-msgstr "Quelle"
 
 msgid "Internal Notes"
 msgstr "Interne Notizen"
@@ -7459,6 +7588,21 @@ msgstr "Für alle aktiven Feedbacknehmenden anlegen"
 msgid "Create for you and your direct reports"
 msgstr "Für sich selbst und die direkten Mitarbeitenden erstellen"
 
+msgid "Import Nominations"
+msgstr "Nominierungen importieren"
+
+msgid "Create cycles from a completed reviewer nomination CSV"
+msgstr "Zyklen aus einer ausgefüllten CSV-Datei mit Bewerternominierungen erstellen"
+
+msgid "Reviewer nomination CSV"
+msgstr "CSV-Datei mit Bewerternominierungen"
+
+msgid "Upload a CSV exported from the org chart and completed with the participant nominations."
+msgstr "Laden Sie eine aus dem Organigramm exportierte und mit den Teilnehmernominierungen ausgefüllte CSV-Datei hoch."
+
+msgid "Blik validates and previews the file first. Previewing creates no people, cycles, reviewer assignments, or emails."
+msgstr "Blik validiert die Datei und zeigt zunächst eine Vorschau an. Durch die Vorschau werden keine Personen, Zyklen, Bewerterzuweisungen oder E-Mails erstellt."
+
 msgid "Departments"
 msgstr "Bereiche"
 
@@ -7571,6 +7715,9 @@ msgstr "Diese Feedbackgebenden auch als Liste auf der Seite der Person speichern
 
 msgid "Send invitation emails immediately after creating cycle"
 msgstr "Einladungs-E-Mails direkt nach dem Anlegen versenden"
+
+msgid "Preview Nominations"
+msgstr "Vorschau der Nominierungen"
 
 msgid "Create Cycles (no emails yet)"
 msgstr "Feedbackrunden anlegen (noch keine E-Mails)"
@@ -7865,6 +8012,18 @@ msgstr "Erste feedbacknehmende Person hinzufügen, um Feedbackrunden anzulegen"
 
 msgid "Add yourself as a reviewee to start receiving feedback"
 msgstr "Sich selbst als feedbacknehmende Person hinzufügen, um Feedback zu erhalten"
+
+msgid "Back to Reviewee"
+msgstr "Zurück zur bewerteten Person"
+
+msgid "Email only"
+msgstr "Nur E-Mail"
+
+msgid "Import reviewer list"
+msgstr "Bewerterliste importieren"
+
+msgid "This replaces the saved reviewer list. It does not create a review cycle or send invitations."
+msgstr "Dadurch wird die gespeicherte Bewerterliste ersetzt. Es wird kein Bewertungszyklus erstellt und es werden keine Einladungen versendet."
 
 #, python-format
 msgid "Send Reminders - %(name)s"
@@ -10273,9 +10432,6 @@ msgstr "Stärke"
 
 msgid "area to grow"
 msgstr "Entwicklungsfeld"
-
-msgid "Summary"
-msgstr "Zusammenfassung"
 
 msgid "Overall Rating"
 msgstr "Gesamtbewertung"

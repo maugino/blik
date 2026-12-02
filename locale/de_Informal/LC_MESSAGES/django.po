@@ -4,6 +4,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 "POT-Creation-Date: 2026-12-02 19:05+0000\n"
 =======
 "POT-Creation-Date: 2026-12-02 19:07+0000\n"
@@ -11,6 +12,9 @@ msgstr ""
 =======
 "POT-Creation-Date: 2026-12-02 19:08+0000\n"
 >>>>>>> feature/other-stakeholders
+=======
+"POT-Creation-Date: 2026-12-02 19:17+0000\n"
+>>>>>>> feature/reviewer-nomination-import
 "Language: de_Informal\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
@@ -1581,6 +1585,67 @@ msgstr[1] ""
 
 msgid "Some people were not placed: the org chart or a reviewer list changed since the page was loaded."
 msgstr ""
+
+msgid "Choose a reviewer nomination CSV file."
+msgstr ""
+
+msgid "The CSV file must be 2 MB or smaller."
+msgstr ""
+
+msgid "The file could not be read as a UTF-8 CSV file."
+msgstr ""
+
+#, python-format
+msgid "The CSV does not contain reviewer nominations for %(email)s."
+msgstr ""
+
+#, python-format
+msgid "%(count)s other participant in the CSV will be ignored."
+msgid_plural "%(count)s other participants in the CSV will be ignored."
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "The reviewer nomination preview has expired. Upload the CSV again."
+msgstr ""
+
+msgid "The reviewer nomination CSV can no longer be read."
+msgstr ""
+
+msgid "The reviewer nomination CSV is no longer valid for this person."
+msgstr ""
+
+msgid "Reviewer nominations imported. Review the list and save any further changes."
+msgstr ""
+
+msgid "Choose an active questionnaire."
+msgstr ""
+
+#, python-format
+msgid "Participant %(email)s is not an active person in this organization."
+msgstr ""
+
+msgid "The selected questionnaire is no longer available."
+msgstr ""
+
+#, python-format
+msgid "The email %(email)s has more than one rater name in the CSV."
+msgstr ""
+
+#, python-format
+msgid "The cycles could not be created: %(error)s"
+msgstr ""
+
+#, python-format
+msgid "Created %(count)s review cycle from the nomination CSV. No invitations have been sent."
+msgid_plural "Created %(count)s review cycles from the nomination CSV. No invitations have been sent."
+msgstr[0] ""
+msgstr[1] ""
+
+#, python-format
+msgid "Added %(count)s new person without changing the org chart."
+msgid_plural "Added %(count)s new people without changing the org chart."
+msgstr[0] ""
+msgstr[1] ""
 
 msgid "Choose a CSV file."
 msgstr ""
@@ -5953,6 +6018,13 @@ msgstr ""
 msgid "Active again"
 msgstr ""
 
+msgid "Export reviewer nomination CSV"
+msgstr ""
+
+#, python-format
+msgid "Export reviewer nominations for %(name)s"
+msgstr ""
+
 #, python-format
 msgid "Remove %(name)s from %(unit)s"
 msgstr ""
@@ -6326,6 +6398,63 @@ msgstr "Eine CSV-Datei mit einer Zeile pro Person: Name, E-Mail-Adresse und opti
 msgid "File"
 msgstr ""
 
+msgid "Reviewer nomination preview"
+msgstr ""
+
+msgid "Back to cycle creation"
+msgstr ""
+
+msgid "Summary"
+msgstr ""
+
+msgid "Participants"
+msgstr ""
+
+msgid "Assignments"
+msgstr ""
+
+msgid "Existing people"
+msgstr ""
+
+msgid "New people"
+msgstr ""
+
+msgid "Duplicates skipped"
+msgstr ""
+
+msgid "Review these warnings."
+msgstr ""
+
+msgid "Existing participant"
+msgstr ""
+
+msgid "Unknown participant"
+msgstr ""
+
+msgid "Rater"
+msgstr ""
+
+msgid "Group"
+msgstr ""
+
+msgid "Source"
+msgstr ""
+
+msgid "Existing"
+msgstr ""
+
+msgid "New"
+msgstr ""
+
+msgid "No valid reviewer assignments."
+msgstr ""
+
+msgid "Confirm and Create Cycles"
+msgstr ""
+
+msgid "No people, cycles, reviewer assignments, or emails are created until you confirm."
+msgstr ""
+
 #, python-format
 msgid "%(counter)s answer so far"
 msgid_plural "%(counter)s answers so far"
@@ -6667,6 +6796,9 @@ msgstr ""
 msgid "Fill from org chart"
 msgstr ""
 
+msgid "Import nominations"
+msgstr ""
+
 msgid "Fill from the previous review"
 msgstr ""
 
@@ -6862,9 +6994,6 @@ msgid "Title"
 msgstr ""
 
 msgid "Company"
-msgstr ""
-
-msgid "Source"
 msgstr ""
 
 msgid "Internal Notes"
@@ -7460,6 +7589,21 @@ msgstr ""
 msgid "Create for you and your direct reports"
 msgstr ""
 
+msgid "Import Nominations"
+msgstr ""
+
+msgid "Create cycles from a completed reviewer nomination CSV"
+msgstr ""
+
+msgid "Reviewer nomination CSV"
+msgstr ""
+
+msgid "Upload a CSV exported from the org chart and completed with the participant nominations."
+msgstr ""
+
+msgid "Blik validates and previews the file first. Previewing creates no people, cycles, reviewer assignments, or emails."
+msgstr ""
+
 msgid "Departments"
 msgstr ""
 
@@ -7571,6 +7715,9 @@ msgid "Also save these reviewers as the list on the person's page. It replaces t
 msgstr ""
 
 msgid "Send invitation emails immediately after creating cycle"
+msgstr ""
+
+msgid "Preview Nominations"
 msgstr ""
 
 msgid "Create Cycles (no emails yet)"
@@ -7865,6 +8012,18 @@ msgid "Add your first reviewee to start creating review cycles"
 msgstr ""
 
 msgid "Add yourself as a reviewee to start receiving feedback"
+msgstr ""
+
+msgid "Back to Reviewee"
+msgstr ""
+
+msgid "Email only"
+msgstr ""
+
+msgid "Import reviewer list"
+msgstr ""
+
+msgid "This replaces the saved reviewer list. It does not create a review cycle or send invitations."
 msgstr ""
 
 #, python-format
@@ -10273,9 +10432,6 @@ msgid "strength"
 msgstr ""
 
 msgid "area to grow"
-msgstr ""
-
-msgid "Summary"
 msgstr ""
 
 msgid "Overall Rating"
