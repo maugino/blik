@@ -3,10 +3,14 @@ msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: \n"
 <<<<<<< HEAD
+<<<<<<< HEAD
 "POT-Creation-Date: 2026-12-02 19:05+0000\n"
 =======
 "POT-Creation-Date: 2026-12-02 19:07+0000\n"
 >>>>>>> feature/manager-report-visibility
+=======
+"POT-Creation-Date: 2026-12-02 19:08+0000\n"
+>>>>>>> feature/other-stakeholders
 "Language: de_Informal\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
@@ -1056,6 +1060,15 @@ msgstr ""
 msgid "Direct Reports"
 msgstr ""
 
+msgid "Other"
+msgstr ""
+
+msgid "Project partners, customers or other key stakeholders"
+msgstr ""
+
+msgid "Search for another stakeholder…"
+msgstr ""
+
 #. Translators: the word between the last two names of a list, as in "Sara Koster, Tom Bakker and Lena Visser".
 msgctxt "joins the last two names of a list"
 msgid "and"
@@ -1279,6 +1292,9 @@ msgstr ""
 
 #, python-format
 msgid "Cycle closed but error generating report: %(error)s"
+msgstr ""
+
+msgid "Reviewer categories can only be changed on an active cycle."
 msgstr ""
 
 #, python-format
@@ -3229,6 +3245,9 @@ msgid "manager review invitation token"
 msgstr ""
 
 msgid "direct report review invitation token"
+msgstr ""
+
+msgid "other stakeholder invitation token"
 msgstr ""
 
 msgid "review cycles"
@@ -5790,6 +5809,9 @@ msgstr ""
 
 msgid "Pick reviewers from your existing people, or add someone new. The system makes anonymous tokens and sends invitations. Names of reviewers are never stored with their responses."
 msgstr "Wähle Feedbackgebende aus den vorhandenen Personen oder füge jemand Neues hinzu. Blik erstellt anonyme Tokens und versendet die Einladungen. Namen von Feedbackgebenden werden nie zusammen mit ihren Antworten gespeichert."
+
+msgid "Adding a reviewer to a category activates that category for this live cycle."
+msgstr ""
 
 msgid "The self-assessment goes to this address. Send the invitation or a reminder from the cycle page."
 msgstr ""
@@ -9286,6 +9308,9 @@ msgstr ""
 
 msgid "For the people who report to you. Each person who opens it gets their own review."
 msgstr "Für deine direkten Mitarbeitenden. Jede Person, die den Link öffnet, erhält einen eigenen Feedbacklink."
+
+msgid "For project partners, customers or other key stakeholders. Each person who opens it gets their own review."
+msgstr ""
 
 msgid "You can share each link with more than one person. Reviewers stay anonymous. They can stop and continue later."
 msgstr ""

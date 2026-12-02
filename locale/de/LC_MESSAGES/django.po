@@ -3,10 +3,14 @@ msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: \n"
 <<<<<<< HEAD
+<<<<<<< HEAD
 "POT-Creation-Date: 2026-12-02 19:06+0000\n"
 =======
 "POT-Creation-Date: 2026-12-02 19:08+0000\n"
 >>>>>>> feature/manager-report-visibility
+=======
+"POT-Creation-Date: 2026-12-02 19:10+0000\n"
+>>>>>>> feature/other-stakeholders
 "Language: de\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
@@ -1056,6 +1060,15 @@ msgstr "Direkte Mitarbeitende suchen…"
 msgid "Direct Reports"
 msgstr "Direkte Mitarbeitende"
 
+msgid "Other"
+msgstr "Andere"
+
+msgid "Project partners, customers or other key stakeholders"
+msgstr "Projektpartner, Kunden oder andere wichtige Stakeholder"
+
+msgid "Search for another stakeholder…"
+msgstr "Nach einem weiteren Stakeholder suchen…"
+
 #. Translators: the word between the last two names of a list, as in "Sara Koster, Tom Bakker and Lena Visser".
 msgctxt "joins the last two names of a list"
 msgid "and"
@@ -1280,6 +1293,9 @@ msgstr "Feedbackrunde abgeschlossen und Bericht für %(name)s erstellt."
 #, python-format
 msgid "Cycle closed but error generating report: %(error)s"
 msgstr "Feedbackrunde abgeschlossen, aber der Bericht konnte nicht erstellt werden: %(error)s"
+
+msgid "Reviewer categories can only be changed on an active cycle."
+msgstr "Bewerterkategorien können nur in einem aktiven Zyklus geändert werden."
 
 #, python-format
 msgid "Invited %(assigned)s reviewer(s). %(queued)s invitation email(s) go out within about five minutes."
@@ -3230,6 +3246,9 @@ msgstr "Einladungstoken Führungskraft"
 
 msgid "direct report review invitation token"
 msgstr "Einladungstoken direkte Mitarbeitende"
+
+msgid "other stakeholder invitation token"
+msgstr "Einladungs-Token für andere Stakeholder"
 
 msgid "review cycles"
 msgstr "Feedbackrunden"
@@ -5789,6 +5808,9 @@ msgstr "Feedbackgebende per E-Mail einladen"
 
 msgid "Pick reviewers from your existing people, or add someone new. The system makes anonymous tokens and sends invitations. Names of reviewers are never stored with their responses."
 msgstr "Wählen Sie Feedbackgebende aus den vorhandenen Personen oder fügen Sie jemand Neues hinzu. Blik erstellt anonyme Tokens und versendet die Einladungen. Namen von Feedbackgebenden werden nie zusammen mit ihren Antworten gespeichert."
+
+msgid "Adding a reviewer to a category activates that category for this live cycle."
+msgstr "Wenn Sie einer Kategorie einen Bewerter hinzufügen, wird diese Kategorie für den laufenden Zyklus aktiviert."
 
 msgid "The self-assessment goes to this address. Send the invitation or a reminder from the cycle page."
 msgstr "Die Selbsteinschätzung geht an diese Adresse. Einladung und Erinnerung lassen sich auf der Seite der Feedbackrunde versenden."
@@ -9285,6 +9307,9 @@ msgstr "Feedback von direkten Mitarbeitenden"
 
 msgid "For the people who report to you. Each person who opens it gets their own review."
 msgstr "Für Ihre direkten Mitarbeitenden. Jede Person, die den Link öffnet, erhält einen eigenen Feedbacklink."
+
+msgid "For project partners, customers or other key stakeholders. Each person who opens it gets their own review."
+msgstr "Für Projektpartner, Kunden oder andere wichtige Stakeholder. Jede Person, die den Link öffnet, erhält ihre eigene Bewertung."
 
 msgid "You can share each link with more than one person. Reviewers stay anonymous. They can stop and continue later."
 msgstr "Jeder Link lässt sich mit mehreren Personen teilen. Feedbackgebende bleiben anonym. Sie können unterbrechen und später weitermachen."

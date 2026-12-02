@@ -8,10 +8,14 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 <<<<<<< HEAD
+<<<<<<< HEAD
 "POT-Creation-Date: 2026-12-02 19:06+0000\n"
 =======
 "POT-Creation-Date: 2026-12-02 19:08+0000\n"
 >>>>>>> feature/manager-report-visibility
+=======
+"POT-Creation-Date: 2026-12-02 19:10+0000\n"
+>>>>>>> feature/other-stakeholders
 "PO-Revision-Date: 2026-11-14 12:05+0000\n"
 "Last-Translator: Chris Maugino <maugino@gmail.com>\n"
 "Language-Team: French\n"
@@ -1066,6 +1070,15 @@ msgstr "Rechercher un collaborateur direct…"
 msgid "Direct Reports"
 msgstr "Collaborateurs collaborateurs directs"
 
+msgid "Other"
+msgstr "Autres"
+
+msgid "Project partners, customers or other key stakeholders"
+msgstr "Partenaires de projet, clients ou autres parties prenantes clés"
+
+msgid "Search for another stakeholder…"
+msgstr "Rechercher une autre partie prenante…"
+
 #. Translators: the word between the last two names of a list, as in "Sara Koster, Tom Bakker and Lena Visser".
 msgctxt "joins the last two names of a list"
 msgid "and"
@@ -1290,6 +1303,9 @@ msgstr "Cycle fermé et rapport généré pour %(name)s."
 #, python-format
 msgid "Cycle closed but error generating report: %(error)s"
 msgstr "Rapport de cycle fermé mais générateur d’erreur : %(error)s"
+
+msgid "Reviewer categories can only be changed on an active cycle."
+msgstr "Les catégories d’évaluateurs ne peuvent être modifiées que dans un cycle actif."
 
 #, python-format
 msgid "Invited %(assigned)s reviewer(s). %(queued)s invitation email(s) go out within about five minutes."
@@ -3240,6 +3256,9 @@ msgstr "Jeton d’invitation à l’évaluation par le manager"
 
 msgid "direct report review invitation token"
 msgstr "Jeton d’invitation à l’évaluation par un collaborateur direct"
+
+msgid "other stakeholder invitation token"
+msgstr "jeton d’invitation d’une autre partie prenante"
 
 msgid "review cycles"
 msgstr "cycle d’évaluation"
@@ -5797,6 +5816,9 @@ msgstr "Invitez les évaluateurs par email"
 
 msgid "Pick reviewers from your existing people, or add someone new. The system makes anonymous tokens and sends invitations. Names of reviewers are never stored with their responses."
 msgstr "Choisissez des évaluateurs parmi les personnes existantes ou ajoutez une nouvelle personne. Le système crée des jetons anonymes et envoie les invitations. Les noms des évaluateurs ne sont jamais enregistrés avec leurs réponses."
+
+msgid "Adding a reviewer to a category activates that category for this live cycle."
+msgstr "L’ajout d’un évaluateur à une catégorie active cette catégorie pour le cycle en cours."
 
 msgid "The self-assessment goes to this address. Send the invitation or a reminder from the cycle page."
 msgstr "L’auto-évaluation se fait à cette adresse. Envoyez l’invitation ou un rappel depuis la page du cycle."
@@ -9290,6 +9312,9 @@ msgstr "Feedback des collaborateurs directs"
 
 msgid "For the people who report to you. Each person who opens it gets their own review."
 msgstr "Pour les personnes qui vous rendent compte. Chaque personne qui l’ouvre a sa propre évaluation."
+
+msgid "For project partners, customers or other key stakeholders. Each person who opens it gets their own review."
+msgstr "Pour les partenaires de projet, les clients ou d’autres parties prenantes clés. Chaque personne qui ouvre le lien obtient sa propre évaluation."
 
 msgid "You can share each link with more than one person. Reviewers stay anonymous. They can stop and continue later."
 msgstr "Vous pouvez partager chaque lien avec plus d’une personne. les évaluateurs restent anonymes. Ils peuvent s’arrêter et continuer plus tard."

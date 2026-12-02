@@ -8,10 +8,14 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 <<<<<<< HEAD
+<<<<<<< HEAD
 "POT-Creation-Date: 2026-12-02 19:06+0000\n"
 =======
 "POT-Creation-Date: 2026-12-02 19:08+0000\n"
 >>>>>>> feature/manager-report-visibility
+=======
+"POT-Creation-Date: 2026-12-02 19:10+0000\n"
+>>>>>>> feature/other-stakeholders
 "PO-Revision-Date: 2026-11-14 12:08+0000\n"
 "Last-Translator: Chris Maugino <maugino@gmail.com>\n"
 "Language-Team: Spanish\n"
@@ -1066,6 +1070,15 @@ msgstr "Buscar un colaborador directo…"
 msgid "Direct Reports"
 msgstr "Reportes directos"
 
+msgid "Other"
+msgstr "Otros"
+
+msgid "Project partners, customers or other key stakeholders"
+msgstr "Socios de proyecto, clientes u otras partes interesadas clave"
+
+msgid "Search for another stakeholder…"
+msgstr "Buscar otra parte interesada…"
+
 #. Translators: the word between the last two names of a list, as in "Sara Koster, Tom Bakker and Lena Visser".
 msgctxt "joins the last two names of a list"
 msgid "and"
@@ -1290,6 +1303,9 @@ msgstr "Ciclo cerrado y reporte generado para %(name)s."
 #, python-format
 msgid "Cycle closed but error generating report: %(error)s"
 msgstr "Ciclo cerrado pero informe generador de errores: %(error)s"
+
+msgid "Reviewer categories can only be changed on an active cycle."
+msgstr "Las categorías de evaluadores solo se pueden modificar en un ciclo activo."
 
 #, python-format
 msgid "Invited %(assigned)s reviewer(s). %(queued)s invitation email(s) go out within about five minutes."
@@ -3240,6 +3256,9 @@ msgstr "Token de invitación para revisión del manager"
 
 msgid "direct report review invitation token"
 msgstr "Token de invitación para revisión de reportes directos"
+
+msgid "other stakeholder invitation token"
+msgstr "token de invitación para otra parte interesada"
 
 msgid "review cycles"
 msgstr "Ciclos de evaluación"
@@ -5797,6 +5816,9 @@ msgstr "Invita a los evaluadores por correo electrónico"
 
 msgid "Pick reviewers from your existing people, or add someone new. The system makes anonymous tokens and sends invitations. Names of reviewers are never stored with their responses."
 msgstr "Elige evaluadores entre tus personas existentes, o añade a alguien nuevo. El sistema crea tokens anónimos y envía las invitaciones. Los nombres de los evaluadores nunca se guardan con sus respuestas."
+
+msgid "Adding a reviewer to a category activates that category for this live cycle."
+msgstr "Añadir un evaluador a una categoría activa esa categoría para este ciclo en curso."
 
 msgid "The self-assessment goes to this address. Send the invitation or a reminder from the cycle page."
 msgstr "La autoevaluación va a esta dirección. Envía la invitación o un recordatorio desde la página del ciclo."
@@ -9290,6 +9312,9 @@ msgstr "Revisiones de Direct Report"
 
 msgid "For the people who report to you. Each person who opens it gets their own review."
 msgstr "Para las personas que te reportan. Cada persona que lo abre tiene su propia revisión."
+
+msgid "For project partners, customers or other key stakeholders. Each person who opens it gets their own review."
+msgstr "Para socios de proyecto, clientes u otras partes interesadas clave. Cada persona que abra el enlace tendrá su propia evaluación."
 
 msgid "You can share each link with more than one person. Reviewers stay anonymous. They can stop and continue later."
 msgstr "Puedes compartir cada enlace con más de una persona. Los críticos permanecen en el anonimato. Pueden parar y continuar más tarde."
