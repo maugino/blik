@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 19:04+0000\n"
+"POT-Creation-Date: 2026-12-02 19:08+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -1840,6 +1840,12 @@ msgstr "Onder het eerste niveau geven alleen personen die een afdeling leiden fe
 
 msgid "only managers below the first level"
 msgstr "onder het eerste niveau alleen leidinggevenden"
+
+msgid "Allow managers to view feedback reports for people in the units they manage."
+msgstr "Sta managers toe feedbackrapporten te bekijken van personen in de units die zij aansturen."
+
+msgid "managers can view direct-report feedback reports"
+msgstr "managers kunnen feedbackrapporten van direct reports bekijken"
 
 msgid "The dashboard no longer offers to build an org chart"
 msgstr "Het dashboard stelt niet meer voor om een organogram te maken"
@@ -7989,6 +7995,12 @@ msgstr "Onder het eerste niveau: hele teams"
 
 msgid "The first level is always the full team. This choice applies to the levels below it."
 msgstr "Het eerste niveau is altijd het hele team. Deze keuze geldt voor de niveaus daaronder."
+
+msgid "Allow managers to view feedback reports for people in the units they manage"
+msgstr "Managers toestaan feedbackrapporten te bekijken van personen in de units die zij aansturen"
+
+msgid "Turn this off when feedback is purely developmental and should only be available to the participant and authorized report readers."
+msgstr "Schakel dit uit wanneer de feedback uitsluitend voor ontwikkeling bedoeld is en alleen beschikbaar mag zijn voor de deelnemer en geautoriseerde lezers van het rapport."
 
 msgid "Entire teams over more than one level give many feedback requests. Example: in a chart of 300 people with \"All the way down\", the person at the top gets 299 reviewers, and each person gets one request for each manager above them."
 msgstr "Hele teams over meer dan één niveau leveren veel feedbackverzoeken op. Voorbeeld: in een organogram van 300 personen met \"Helemaal tot onderaan\" krijgt de persoon bovenaan 299 feedbackgevers, en krijgt elke persoon één verzoek voor elke leidinggevende boven zich."
