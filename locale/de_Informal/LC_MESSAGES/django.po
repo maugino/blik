@@ -5,6 +5,7 @@ msgstr ""
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 "POT-Creation-Date: 2026-12-02 19:05+0000\n"
 =======
 "POT-Creation-Date: 2026-12-02 19:07+0000\n"
@@ -15,6 +16,9 @@ msgstr ""
 =======
 "POT-Creation-Date: 2026-12-02 19:17+0000\n"
 >>>>>>> feature/reviewer-nomination-import
+=======
+"POT-Creation-Date: 2026-12-02 19:20+0000\n"
+>>>>>>> feature/power-automate-hook
 "Language: de_Informal\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
@@ -3235,6 +3239,9 @@ msgstr ""
 msgid "Your 360 feedback report is ready"
 msgstr "Dein 360°-Feedbackbericht ist fertig"
 
+msgid "View your report"
+msgstr ""
+
 #, python-format
 msgid "Failed to send report ready email: %(error)s"
 msgstr ""
@@ -3426,6 +3433,18 @@ msgstr "Dein Feedback zu %(name)s ist noch offen"
 msgid "Your feedback for %(name)s"
 msgstr ""
 
+msgid "Continue self-assessment"
+msgstr ""
+
+msgid "Start self-assessment"
+msgstr ""
+
+msgid "Continue feedback"
+msgstr ""
+
+msgid "Start feedback"
+msgstr ""
+
 msgid "your colleague"
 msgstr "dein:e Kolleg:in"
 
@@ -3439,6 +3458,9 @@ msgstr "deine Führungskraft"
 msgid "Your feedback forms for %(organization)s"
 msgstr "Deine Feedbackformulare für %(organization)s"
 
+msgid "View your feedback forms"
+msgstr ""
+
 #, python-format
 msgid "Your feedback forms for %(organization)s are still open"
 msgstr "Deine Feedbackformulare für %(organization)s sind noch offen"
@@ -3450,6 +3472,9 @@ msgstr "Deine Links für die Feedbackgebenden: %(questionnaire)s"
 #, python-format
 msgid "Check your feedback cycle: %(questionnaire)s"
 msgstr "Bitte prüfe deine Feedbackrunde: %(questionnaire)s"
+
+msgid "View your cycle"
+msgstr ""
 
 msgid "Self"
 msgstr ""
@@ -9419,9 +9444,6 @@ msgstr[1] "Dein 360°-Feedbackbericht ist fertig. Er beruht auf <strong>%(counte
 
 msgid "Feedback can feel personal. Read it once now, then again in two days. The second reading is usually the useful one."
 msgstr "Feedback kann sich persönlich anfühlen. Lies es jetzt einmal und in zwei Tagen noch einmal. Das zweite Lesen bringt meist am meisten."
-
-msgid "View your report"
-msgstr ""
 
 msgid "Privacy:"
 msgstr ""

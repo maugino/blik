@@ -412,12 +412,19 @@ def send_token_email(token, reminder=False, connection=None):
             template = 'emails/reviewer_invitation'
             subject = _('Your feedback for %(name)s')
 
+        if token.category == 'self':
+            action_title = _('Continue self-assessment') if reminder else _('Start self-assessment')
+        else:
+            action_title = _('Continue feedback') if reminder else _('Start feedback')
+
         send_email(
             subject=subject % {'questionnaire': questionnaire.name, 'name': cycle.reviewee.name},
             message=render_to_string(f'{template}.txt', context),
             recipient_list=[token.reviewer_email],
             html_message=render_to_string(f'{template}.html', context),
             connection=connection,
+            action_url=feedback_url,
+            action_title=action_title,
         )
 
 
@@ -485,6 +492,8 @@ def send_overview_link_email(email, organization, language):
             message=render_to_string('emails/feedback_overview_link.txt', context),
             recipient_list=[email],
             html_message=render_to_string('emails/feedback_overview_link.html', context),
+            action_url=context['overview_url'],
+            action_title=_('View your feedback forms'),
         )
 
 
@@ -531,6 +540,8 @@ def send_bundle_email(email, tokens, reminder=False, connection=None):
             recipient_list=[email],
             html_message=render_to_string('emails/reviewer_invitation_bundle.html', context),
             connection=connection,
+            action_url=context['overview_url'],
+            action_title=_('View your feedback forms'),
         )
 
 
@@ -620,6 +631,8 @@ def send_close_check_emails(dry_run=False):
                     message=text_message,
                     recipient_list=[cycle.reviewee.email],
                     html_message=html_message,
+                    action_url=dashboard_url,
+                    action_title=_('View your cycle'),
                 )
 
             cycle.close_check_sent_at = timezone.now()

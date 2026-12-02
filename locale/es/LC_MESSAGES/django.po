@@ -10,6 +10,7 @@ msgstr ""
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 "POT-Creation-Date: 2026-12-02 19:06+0000\n"
 =======
 "POT-Creation-Date: 2026-12-02 19:08+0000\n"
@@ -20,6 +21,9 @@ msgstr ""
 =======
 "POT-Creation-Date: 2026-12-02 19:19+0000\n"
 >>>>>>> feature/reviewer-nomination-import
+=======
+"POT-Creation-Date: 2026-12-02 19:23+0000\n"
+>>>>>>> feature/power-automate-hook
 "PO-Revision-Date: 2026-11-14 12:08+0000\n"
 "Last-Translator: Chris Maugino <maugino@gmail.com>\n"
 "Language-Team: Spanish\n"
@@ -3245,6 +3249,9 @@ msgstr "El informe no tiene un token de acceso"
 msgid "Your 360 feedback report is ready"
 msgstr "Tu informe de feedback 360 está listo"
 
+msgid "View your report"
+msgstr "Consulta tu informe"
+
 #, python-format
 msgid "Failed to send report ready email: %(error)s"
 msgstr "No envié el correo de lista para reportar: %(error)s"
@@ -3436,6 +3443,18 @@ msgstr "Vuestro feedback para %(name)s sigue abierto"
 msgid "Your feedback for %(name)s"
 msgstr "Vuestro feedback para %(name)s"
 
+msgid "Continue self-assessment"
+msgstr "Continuar la autoevaluación"
+
+msgid "Start self-assessment"
+msgstr "Iniciar la autoevaluación"
+
+msgid "Continue feedback"
+msgstr "Continuar con el feedback"
+
+msgid "Start feedback"
+msgstr "Iniciar el feedback"
+
 msgid "your colleague"
 msgstr "tu colega"
 
@@ -3449,6 +3468,9 @@ msgstr "tu responsable"
 msgid "Your feedback forms for %(organization)s"
 msgstr "Tus formularios de feedback para %(organization)s"
 
+msgid "View your feedback forms"
+msgstr "Ver tus formularios de feedback"
+
 #, python-format
 msgid "Your feedback forms for %(organization)s are still open"
 msgstr "Tus formularios de feedback para %(organization)s siguen abiertos"
@@ -3460,6 +3482,9 @@ msgstr "Tus enlaces para compartir con los críticos: %(questionnaire)s"
 #, python-format
 msgid "Check your feedback cycle: %(questionnaire)s"
 msgstr "Revisa tu ciclo de retroalimentación: %(questionnaire)s"
+
+msgid "View your cycle"
+msgstr "Ver tu ciclo"
 
 msgid "Self"
 msgstr "Yo"
@@ -9423,9 +9448,6 @@ msgstr[1] "Tu informe de feedback de 360 está listo. Se basa en <strong>%(count
 
 msgid "Feedback can feel personal. Read it once now, then again in two days. The second reading is usually the useful one."
 msgstr "El feedback puede parecer personal. Léelo una vez ahora y luego otra vez en dos días. La segunda lectura suele ser la útil."
-
-msgid "View your report"
-msgstr "Consulta tu informe"
 
 msgid "Privacy:"
 msgstr "Privacidad:"

@@ -6,12 +6,16 @@ connection. Hardcoding SMTP means the console backend never prints and the
 locmem backend never fills mail.outbox, so email fails in dev and in tests
 regardless of EMAIL_BACKEND.
 """
-from unittest.mock import Mock
+from unittest.mock import Mock, patch
 
 from django.core import mail
 from django.core.mail.backends.locmem import EmailBackend as LocmemBackend
 from django.core.mail.backends.smtp import EmailBackend as SMTPBackend
 from django.test import TestCase, override_settings
+
+from django.core.mail import EmailMultiAlternatives
+
+from core.email_backends import PowerAutomateBackend
 
 from core.email import get_email_backend, get_from_email, send_email
 from core.factories import OrganizationFactory
@@ -75,5 +79,73 @@ class PlatformOrganizationTests(TestCase):
         OrganizationFactory(name='Blik', smtp_host='smtp.blik.example', from_email='hi@blik.example')
         OrganizationFactory(name='0 attacker', smtp_host='smtp.attacker.example', from_email='x@attacker.example')
 
+
         self.assertEqual(get_email_backend().host, 'smtp.blik.example')
         self.assertEqual(get_from_email(), 'hi@blik.example')
+
+class PowerAutomateBackendTests(TestCase):
+    @patch('core.email_backends.requests.post')
+    def test_sends_email_without_attachments(self, post):
+        response = Mock()
+        response.raise_for_status.return_value = None
+        post.return_value = response
+
+        message = EmailMultiAlternatives(
+            subject='Hello',
+            body='Plain body',
+            from_email='blik@example.com',
+            to=['anna@example.org'],
+        )
+
+        backend = PowerAutomateBackend(webhook_url='test-webhook')
+        sent = backend.send_messages([message])
+
+        self.assertEqual(sent, 1)
+
+        post.assert_called_once_with(
+            'test-webhook',
+            json={
+                'to': ['anna@example.org'],
+                'subject': 'Hello',
+                'body': 'Plain body',
+                'html_body': '',
+                'from_email': 'blik@example.com',
+                'attachments': [],
+                'action_url': '',
+                'action_title': '',
+            },
+        )
+
+    @patch('core.email_backends.requests.post')
+    def test_sends_pdf_attachment_as_base64(self, post):
+        response = Mock()
+        response.raise_for_status.return_value = None
+        post.return_value = response
+
+        message = EmailMultiAlternatives(
+            subject='Your 360 feedback report is ready',
+            body='Your report is attached.',
+            from_email='blik@example.com',
+            to=['anna@example.org'],
+        )
+        message.attach(
+            'anna-360-feedback.pdf',
+            b'%PDF-1.7 test',
+            'application/pdf',
+        )
+
+        backend = PowerAutomateBackend(webhook_url='test-webhook')
+        sent = backend.send_messages([message])
+
+        self.assertEqual(sent, 1)
+
+        payload = post.call_args.kwargs['json']
+
+        self.assertEqual(
+            payload['attachments'],
+            [{
+                'name': 'anna-360-feedback.pdf',
+                'content_type': 'application/pdf',
+                'content_base64': 'JVBERi0xLjcgdGVzdA==',
+            }],
+        )
