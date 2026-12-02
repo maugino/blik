@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 19:04+0000\n"
+"POT-Creation-Date: 2026-12-02 19:33+0000\n"
 "PO-Revision-Date: 2026-11-14 12:08+0000\n"
 "Last-Translator: Chris Maugino <maugino@gmail.com>\n"
 "Language-Team: Spanish\n"
@@ -1386,6 +1386,9 @@ msgstr "No tienes permiso para modificar la configuración de organización."
 msgid "Organization details updated successfully."
 msgstr "Los detalles de la organización se actualizaron con éxito."
 
+msgid "Branding updated successfully."
+msgstr "La configuración del correo electrónico se actualizó con éxito."
+
 msgid "New user settings updated successfully."
 msgstr "Configuración de nuevos usuarios actualizada con éxito."
 
@@ -1671,6 +1674,30 @@ msgstr "Configuración de correo electrónico"
 msgid "Core"
 msgstr "Núcleo"
 
+msgid "The logo file is empty."
+msgstr "El archivo es demasiado grande."
+
+msgid "The logo file must be 2 MB or smaller."
+msgstr "El archivo del logotipo debe tener un tamaño máximo de 2 MB."
+
+msgid "Upload a PNG, WebP or SVG logo."
+msgstr "Carga un logotipo PNG, WebP o SVG."
+
+msgid "The uploaded file does not match its file type."
+msgstr "El archivo cargado no coincide con su tipo de archivo."
+
+msgid "The uploaded logo is not a valid image."
+msgstr "El logotipo cargado no es una imagen válida."
+
+msgid "The uploaded SVG is not valid."
+msgstr "El SVG cargado no es válido."
+
+msgid "The SVG contains content that is not allowed."
+msgstr "El SVG contiene contenido que no está permitido."
+
+msgid "The SVG must not reference scripts or external resources."
+msgstr "El SVG no debe hacer referencia a scripts ni recursos externos."
+
 #, python-format
 msgid "Reset your %(site_name)s password"
 msgstr "Restablece tu contraseña %(site_name)s"
@@ -1770,6 +1797,12 @@ msgstr "Desde el correo electrónico es necesario cuando no se salta la configur
 
 msgid "updated at"
 msgstr "Actualizado en"
+
+msgid "logo for light backgrounds"
+msgstr "logotipo para fondos claros"
+
+msgid "logo for dark backgrounds"
+msgstr "logotipo para fondos oscuros"
 
 msgid "SMTP host"
 msgstr "Anfitrión SMTP"
@@ -7925,6 +7958,30 @@ msgstr "Lenguaje predeterminado"
 
 msgid "Emails and feedback forms use this language unless a person has their own."
 msgstr "Los correos electrónicos y formularios de comentarios usan este lenguaje a menos que la persona tenga el suyo propio."
+
+msgid "Branding"
+msgstr "Pendiente"
+
+msgid "Add your organization logo to Blik and to generated reports."
+msgstr "Añade el logotipo de tu organización a Blik y a los informes generados."
+
+msgid "Logo for light backgrounds"
+msgstr "Logotipo para fondos claros"
+
+msgid "Use the same logo on dark backgrounds"
+msgstr "Usar el mismo logotipo en fondos oscuros"
+
+msgid "Logo for dark backgrounds"
+msgstr "Logotipo para fondos oscuros"
+
+msgid "PNG, WebP or SVG. Maximum 2 MB. A transparent background is recommended."
+msgstr "PNG, WebP o SVG. Máximo 2 MB. Se recomienda un fondo transparente."
+
+msgid "Save Branding"
+msgstr "Autoevaluación y los demás"
+
+msgid "Remove uploaded logos"
+msgstr "Eliminar los logotipos cargados"
 
 msgid "Report Settings"
 msgstr "Configuración del informe"
