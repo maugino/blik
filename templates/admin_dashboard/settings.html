@@ -111,7 +111,7 @@
 
                         {% if organization.brand_logo_light %}
                         <div style="margin-bottom: 0.75rem; padding: 0.75rem; background: #fff; border: 1px solid var(--border); border-radius: 6px;">
-                            <img src="{% url 'organization_branding_logo' 'light' %}"
+                            <img src="{% url 'organization_brand_logo' 'light' %}"
                                  alt=""
                                  style="display: block; max-width: 240px; max-height: 72px; object-fit: contain;">
                         </div>
@@ -154,7 +154,7 @@
 
                             {% if organization.brand_logo_dark %}
                             <div style="margin-bottom: 0.75rem; padding: 0.75rem; background: #1f2937; border: 1px solid var(--border); border-radius: 6px;">
-                                <img src="{% url 'organization_branding_logo' 'dark' %}"
+                                <img src="{% url 'organization_brand_logo' 'dark' %}"
                                      alt=""
                                      style="display: block; max-width: 240px; max-height: 72px; object-fit: contain;">
                             </div>
@@ -234,24 +234,7 @@
                         >
                         <small class="help-text">{% trans 'Minimum responses required to display results. Set to 1 for small teams, 3+ for larger teams. Self-assessments always shown.' %}</small>
                     </div>
-                    <div class="form-group">
-                        <div class="form-check">
-                            <input
-                                type="checkbox"
-                                id="combine_small_reviewer_groups"
-                                name="combine_small_reviewer_groups"
-                                class="form-check-input"
-                                {% if organization.combine_small_reviewer_groups %}checked{% endif %}
-                                {% if not perms.accounts.can_manage_organization %}disabled{% endif %}
-                            >
-                            <label class="form-check-label" for="combine_small_reviewer_groups">
-                                {% trans 'Combine small reviewer groups' %}
-                            </label>
-                        </div>
-                        <small class="help-text">
-                            {% trans 'When anonymous reviewer groups are below the anonymity threshold but meet it when pooled together, show them as Combined Feedback. This setting is off by default.' %}
-                        </small>
-                    </div>
+
                     <div class="form-group">
                         <div class="form-check">
                             <input
@@ -395,23 +378,6 @@
                             <label class="form-label" for="chart_who_teams" style="display: inline; font-weight: normal;">{% trans 'Below the first level: entire teams' %}</label>
                         </div>
                         <small class="help-text">{% trans 'The first level is always the full team. This choice applies to the levels below it.' %}</small>
-                    </div>
-                    <div class="form-group">
-                        <div class="form-check">
-                            <input type="checkbox"
-                                   id="managers_can_view_reports"
-                                   name="managers_can_view_reports"
-                                   class="form-check-input"
-                                   {% if organization.managers_can_view_reports %}checked{% endif %}>
-                            <label class="form-label"
-                                   for="managers_can_view_reports"
-                                   style="display: inline; font-weight: normal;">
-                                {% trans 'Allow managers to view feedback reports for people in the units they manage' %}
-                            </label>
-                        </div>
-                        <small class="help-text">
-                            {% trans 'Turn this off when feedback is purely developmental and should only be available to the participant and authorized report readers.' %}
-                        </small>
                     </div>
                     <div id="chartDepthWarning" class="alert alert-warning" role="alert" style="display: none;">
                         {% trans 'Entire teams over more than one level give many feedback requests. Example: in a chart of 300 people with "All the way down", the person at the top gets 299 reviewers, and each person gets one request for each manager above them.' %}
