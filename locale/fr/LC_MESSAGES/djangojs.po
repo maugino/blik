@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 12:48+0000\n"
+"POT-Creation-Date: 2026-12-02 19:24+0000\n"
 "PO-Revision-Date: 2026-11-14 12:03:00+0000\n"
 "Last-Translator: Chris Maugino <maugino@gmail.com>\n"
 "Language-Team: French\n"
@@ -62,6 +62,9 @@ msgstr "Manager"
 
 msgid "Direct Reports"
 msgstr "Collaborateurs directs"
+
+msgid "Combined Anonymous Feedback"
+msgstr ""
 
 msgid "Others Average"
 msgstr "Moyenne des autres"
