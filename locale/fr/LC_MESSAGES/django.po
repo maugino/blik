@@ -8197,7 +8197,7 @@ msgid "PNG, WebP or SVG. Maximum 2 MB. A transparent background is recommended."
 msgstr "PNG, WebP ou SVG. Maximum 2 Mo. Un arrière-plan transparent est recommandé."
 
 msgid "Save Branding"
-msgstr "Enregistrer la traduction"
+msgstr "Enregistrer l’identité visuelle"
 
 msgid "Remove uploaded logos"
 msgstr "Supprimer les logos importés"
