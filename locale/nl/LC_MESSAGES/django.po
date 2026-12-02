@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 19:04+0000\n"
+"POT-Creation-Date: 2026-12-02 19:10+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -1059,6 +1059,15 @@ msgstr "Zoek een medewerker…"
 msgid "Direct Reports"
 msgstr "Medewerkers"
 
+msgid "Other"
+msgstr "Overig"
+
+msgid "Project partners, customers or other key stakeholders"
+msgstr "Projectpartners, klanten of andere belangrijke stakeholders"
+
+msgid "Search for another stakeholder…"
+msgstr "Zoek naar een andere stakeholder…"
+
 #. Translators: the word between the last two names of a list, as in "Sara Koster, Tom Bakker and Lena Visser".
 msgctxt "joins the last two names of a list"
 msgid "and"
@@ -1283,6 +1292,9 @@ msgstr "Feedbackronde afgesloten en rapport voor %(name)s gemaakt."
 #, python-format
 msgid "Cycle closed but error generating report: %(error)s"
 msgstr "Feedbackronde afgesloten, maar het rapport kon niet worden gemaakt: %(error)s"
+
+msgid "Reviewer categories can only be changed on an active cycle."
+msgstr "Beoordelaarscategorieën kunnen alleen worden gewijzigd in een actieve cyclus."
 
 #, python-format
 msgid "Invited %(assigned)s reviewer(s). %(queued)s invitation email(s) go out within about five minutes."
@@ -3227,6 +3239,9 @@ msgstr "uitnodigingstoken voor feedback van leidinggevende"
 
 msgid "direct report review invitation token"
 msgstr "uitnodigingstoken voor feedback van medewerkers"
+
+msgid "other stakeholder invitation token"
+msgstr "uitnodigingstoken voor andere stakeholder"
 
 msgid "review cycles"
 msgstr "feedbackrondes"
@@ -5784,6 +5799,9 @@ msgstr "Feedbackgevers per e-mail uitnodigen"
 
 msgid "Pick reviewers from your existing people, or add someone new. The system makes anonymous tokens and sends invitations. Names of reviewers are never stored with their responses."
 msgstr "Kies feedbackgevers uit de personen die je al hebt, of voeg een nieuwe persoon toe. Het systeem maakt anonieme tokens aan en verzendt de uitnodigingen. Namen van feedbackgevers worden nooit bij hun antwoorden opgeslagen."
+
+msgid "Adding a reviewer to a category activates that category for this live cycle."
+msgstr "Door een beoordelaar aan een categorie toe te voegen, wordt die categorie voor deze actieve cyclus geactiveerd."
 
 msgid "The self-assessment goes to this address. Send the invitation or a reminder from the cycle page."
 msgstr "De zelfevaluatie gaat naar dit adres. Verzend de uitnodiging of een herinnering vanaf de pagina van de feedbackronde."
@@ -9259,6 +9277,9 @@ msgstr "Feedback van medewerkers"
 
 msgid "For the people who report to you. Each person who opens it gets their own review."
 msgstr "Voor de medewerkers die aan je rapporteren. Iedereen die de link opent, krijgt een eigen feedbackformulier."
+
+msgid "For project partners, customers or other key stakeholders. Each person who opens it gets their own review."
+msgstr "Voor projectpartners, klanten of andere belangrijke stakeholders. Iedereen die de link opent, krijgt een eigen beoordeling."
 
 msgid "You can share each link with more than one person. Reviewers stay anonymous. They can stop and continue later."
 msgstr "Je kunt elke link met meerdere mensen delen. Feedbackgevers blijven anoniem. Ze kunnen stoppen en later verdergaan."

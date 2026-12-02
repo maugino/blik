@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 19:04+0000\n"
+"POT-Creation-Date: 2026-12-02 19:10+0000\n"
 "PO-Revision-Date: 2026-11-09 17:08+0000\n"
 "Last-Translator: Chris Maugino <maugino@gmail.com>\n"
 "Language-Team: Italian\n"
@@ -1058,6 +1058,15 @@ msgstr "Cerca un collaboratore diretto…"
 msgid "Direct Reports"
 msgstr "Collaboratori diretti"
 
+msgid "Other"
+msgstr "Altro"
+
+msgid "Project partners, customers or other key stakeholders"
+msgstr "Partner di progetto, clienti o altri stakeholder chiave"
+
+msgid "Search for another stakeholder…"
+msgstr "Cerca un altro stakeholder…"
+
 #. Translators: the word between the last two names of a list, as in "Sara Koster, Tom Bakker and Lena Visser".
 msgctxt "joins the last two names of a list"
 msgid "and"
@@ -1282,6 +1291,9 @@ msgstr "Ciclo chiuso e report generato per %(name)s."
 #, python-format
 msgid "Cycle closed but error generating report: %(error)s"
 msgstr "Rapporto di ciclo chiuso ma generatore di errori: %(error)s"
+
+msgid "Reviewer categories can only be changed on an active cycle."
+msgstr "Le categorie dei valutatori possono essere modificate solo in un ciclo attivo."
 
 #, python-format
 msgid "Invited %(assigned)s reviewer(s). %(queued)s invitation email(s) go out within about five minutes."
@@ -3226,6 +3238,9 @@ msgstr "Token di invito alla valutazione da parte del manager"
 
 msgid "direct report review invitation token"
 msgstr "Token di invito alla valutazione da parte di un collaboratore diretto"
+
+msgid "other stakeholder invitation token"
+msgstr "token di invito per altro stakeholder"
 
 msgid "review cycles"
 msgstr "cicli di valutazione"
@@ -5783,6 +5798,9 @@ msgstr "Invita i valutatori via email"
 
 msgid "Pick reviewers from your existing people, or add someone new. The system makes anonymous tokens and sends invitations. Names of reviewers are never stored with their responses."
 msgstr "Scegli i revisori tra le persone già presenti, oppure aggiungi qualcuno di nuovo. Il sistema crea token anonimi e invia gli inviti. I nomi dei revisori non vengono mai salvati insieme alle loro risposte."
+
+msgid "Adding a reviewer to a category activates that category for this live cycle."
+msgstr "L’aggiunta di un valutatore a una categoria attiva quella categoria per il ciclo in corso."
 
 msgid "The self-assessment goes to this address. Send the invitation or a reminder from the cycle page."
 msgstr "L'autovalutazione va a questo indirizzo. Invia l'invito o un promemoria dalla pagina della bicicletta."
@@ -9258,6 +9276,9 @@ msgstr "Feedback dei collaboratori diretti"
 
 msgid "For the people who report to you. Each person who opens it gets their own review."
 msgstr "Per le persone che ti rispondono. Ogni persona che lo apre riceve la propria recensione."
+
+msgid "For project partners, customers or other key stakeholders. Each person who opens it gets their own review."
+msgstr "Per partner di progetto, clienti o altri stakeholder chiave. Ogni persona che apre il link riceve la propria valutazione."
 
 msgid "You can share each link with more than one person. Reviewers stay anonymous. They can stop and continue later."
 msgstr "Puoi condividere ogni link con più di una persona. I valutatori rimangono anonimi. Possono fermarsi e continuare più tardi."
