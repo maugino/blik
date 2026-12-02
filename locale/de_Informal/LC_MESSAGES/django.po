@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 19:03+0000\n"
+"POT-Creation-Date: 2026-12-02 19:24+0000\n"
 "Language: de_Informal\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
@@ -1791,6 +1791,12 @@ msgstr ""
 msgid "hide answers below the threshold from managers"
 msgstr ""
 
+msgid "Combine peer and direct-report feedback when either group is below the anonymity threshold but they meet it together."
+msgstr ""
+
+msgid "combine small reviewer groups"
+msgstr ""
+
 msgid "Automatically send email to reviewee when their report is generated"
 msgstr ""
 
@@ -3065,6 +3071,12 @@ msgid_plural "%(count)s direct reports"
 msgstr[0] ""
 msgstr[1] ""
 
+#, python-format
+msgid "%(count)s combined feedback response"
+msgid_plural "%(count)s combined feedback responses"
+msgstr[0] ""
+msgstr[1] ""
+
 msgid "Self-assessment"
 msgstr ""
 
@@ -3360,6 +3372,9 @@ msgid "Peer"
 msgstr ""
 
 msgid "Direct Report"
+msgstr ""
+
+msgid "Combined Anonymous Feedback"
 msgstr ""
 
 msgid "Invalid or expired invitation link."
@@ -7930,6 +7945,12 @@ msgstr ""
 msgid "Minimum responses required to display results. Set to 1 for small teams, 3+ for larger teams. Self-assessments always shown."
 msgstr ""
 
+msgid "Combine small reviewer groups"
+msgstr ""
+
+msgid "When anonymous reviewer groups are below the anonymity threshold but meet it when pooled together, show them as Combined Feedback. This setting is off by default."
+msgstr ""
+
 msgid "Hide answers below the threshold from managers"
 msgstr ""
 
@@ -10148,6 +10169,12 @@ msgid "Results are only shown when there are at least %(counter)s response per c
 msgid_plural "Results are only shown when there are at least %(counter)s responses per category to protect anonymity."
 msgstr[0] ""
 msgstr[1] ""
+
+msgid "Combined Feedback:"
+msgstr ""
+
+msgid "To preserve anonymity, feedback from Peer and Direct Report groups has been combined. Scores and written comments from those groups are shown together and cannot be attributed to either group."
+msgstr ""
 
 msgid "Detailed Feedback"
 msgstr ""

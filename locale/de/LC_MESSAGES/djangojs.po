@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-26 23:47+0000\n"
+"POT-Creation-Date: 2026-12-02 19:24+0000\n"
 "Language: de\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
@@ -51,6 +51,9 @@ msgstr "Führungskraft"
 
 msgid "Direct Reports"
 msgstr "Direkte Mitarbeitende"
+
+msgid "Combined Anonymous Feedback"
+msgstr ""
 
 msgid "Others Average"
 msgstr "Durchschnitt der anderen"

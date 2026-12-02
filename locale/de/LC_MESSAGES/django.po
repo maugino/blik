@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 19:04+0000\n"
+"POT-Creation-Date: 2026-12-02 19:27+0000\n"
 "Language: de\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
@@ -1791,6 +1791,12 @@ msgstr "Die Antworten von Gruppen unter dem Anonymitäts-Schwellenwert in der An
 msgid "hide answers below the threshold from managers"
 msgstr "Antworten unter dem Schwellenwert vor Führungskräften verbergen"
 
+msgid "Combine peer and direct-report feedback when either group is below the anonymity threshold but they meet it together."
+msgstr "Feedback von Kollegen und direkt unterstellten Mitarbeitenden zusammenfassen, wenn eine der Gruppen unter dem Anonymitätsschwellenwert liegt, beide Gruppen zusammen diesen jedoch erreichen."
+
+msgid "combine small reviewer groups"
+msgstr "kleine Bewertergruppen zusammenfassen"
+
 msgid "Automatically send email to reviewee when their report is generated"
 msgstr "Der feedbacknehmenden Person automatisch eine E-Mail senden, sobald ihr Bericht erstellt ist"
 
@@ -3065,6 +3071,12 @@ msgid_plural "%(count)s direct reports"
 msgstr[0] "%(count)s direkt unterstellte Person"
 msgstr[1] "%(count)s direkte Mitarbeitende"
 
+#, python-format
+msgid "%(count)s combined feedback response"
+msgid_plural "%(count)s combined feedback responses"
+msgstr[0] "%(count)s Antwort im kombinierten Feedback"
+msgstr[1] "%(count)s Antworten im kombinierten Feedback"
+
 msgid "Self-assessment"
 msgstr "Selbsteinschätzung"
 
@@ -3361,6 +3373,9 @@ msgstr "Kolleg:in"
 
 msgid "Direct Report"
 msgstr "Direkte Mitarbeitende"
+
+msgid "Combined Anonymous Feedback"
+msgstr "Kombiniertes anonymes Feedback"
 
 msgid "Invalid or expired invitation link."
 msgstr "Ungültiger oder abgelaufener Einladungslink."
@@ -7929,6 +7944,12 @@ msgstr "Mindestanzahl an Antworten für Anonymität"
 msgid "Minimum responses required to display results. Set to 1 for small teams, 3+ for larger teams. Self-assessments always shown."
 msgstr "Mindestanzahl an Antworten, ab der Ergebnisse angezeigt werden. 1 für kleine Teams, 3 oder mehr für größere Teams. Selbsteinschätzungen werden immer angezeigt."
 
+msgid "Combine small reviewer groups"
+msgstr "Kleine Bewertergruppen zusammenfassen"
+
+msgid "When anonymous reviewer groups are below the anonymity threshold but meet it when pooled together, show them as Combined Feedback. This setting is off by default."
+msgstr "Wenn anonyme Bewertergruppen unter dem Anonymitätsschwellenwert liegen, diesen aber zusammen erreichen, werden sie als kombiniertes Feedback angezeigt. Diese Einstellung ist standardmäßig deaktiviert."
+
 msgid "Hide answers below the threshold from managers"
 msgstr "Antworten unter dem Schwellenwert vor Führungskräften verbergen"
 
@@ -10147,6 +10168,12 @@ msgid "Results are only shown when there are at least %(counter)s response per c
 msgid_plural "Results are only shown when there are at least %(counter)s responses per category to protect anonymity."
 msgstr[0] "Ergebnisse werden nur angezeigt, wenn pro Kategorie mindestens %(counter)s Antwort vorliegt, um die Anonymität zu schützen."
 msgstr[1] "Ergebnisse werden nur angezeigt, wenn pro Kategorie mindestens %(counter)s Antworten vorliegen, um die Anonymität zu schützen."
+
+msgid "Combined Feedback:"
+msgstr "Kombiniertes Feedback:"
+
+msgid "To preserve anonymity, feedback from Peer and Direct Report groups has been combined. Scores and written comments from those groups are shown together and cannot be attributed to either group."
+msgstr "Um die Anonymität zu wahren, wurde das Feedback der Gruppen Kollegen und direkt unterstellte Mitarbeitende kombiniert. Bewertungen und schriftliche Kommentare dieser Gruppen werden gemeinsam angezeigt und können keiner der beiden Gruppen zugeordnet werden."
 
 msgid "Detailed Feedback"
 msgstr "Detailliertes Feedback"
