@@ -1403,7 +1403,7 @@ msgid "Organization details updated successfully."
 msgstr "Les détails de l’organisation ont été mis à jour avec succès."
 
 msgid "Branding updated successfully."
-msgstr "Les paramètres de l’email ont été mis à jour avec succès."
+msgstr "L’identité visuelle a été mise à jour avec succès."
 
 msgid "New user settings updated successfully."
 msgstr "Les paramètres des nouveaux utilisateurs ont été mis à jour."
@@ -8179,7 +8179,7 @@ msgid "Emails and feedback forms use this language unless a person has their own
 msgstr "Les e-mails et formulaires de retour utilisent ce langage sauf si une personne a le sien."
 
 msgid "Branding"
-msgstr "En attente"
+msgstr "Identité visuelle"
 
 msgid "Add your organization logo to Blik and to generated reports."
 msgstr "Ajoutez le logo de votre organisation à Blik et aux rapports générés."
