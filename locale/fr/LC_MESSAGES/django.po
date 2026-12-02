@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 19:04+0000\n"
+"POT-Creation-Date: 2026-12-02 19:23+0000\n"
 "PO-Revision-Date: 2026-11-14 12:05+0000\n"
 "Last-Translator: Chris Maugino <maugino@gmail.com>\n"
 "Language-Team: French\n"
@@ -3150,6 +3150,9 @@ msgstr "Le rapport ne possède pas de jeton d’accès"
 msgid "Your 360 feedback report is ready"
 msgstr "Votre rapport de feedback 360 est prêt"
 
+msgid "View your report"
+msgstr "Consultez votre rapport"
+
 #, python-format
 msgid "Failed to send report ready email: %(error)s"
 msgstr "Échec d’envoyer un email de prêt à signaler : %(error)s"
@@ -3338,6 +3341,18 @@ msgstr "Vos retours pour %(name)s restent ouverts"
 msgid "Your feedback for %(name)s"
 msgstr "Vos retours pour %(name)s"
 
+msgid "Continue self-assessment"
+msgstr "Continuer l’auto-évaluation"
+
+msgid "Start self-assessment"
+msgstr "Commencer l’auto-évaluation"
+
+msgid "Continue feedback"
+msgstr "Continuer le feedback"
+
+msgid "Start feedback"
+msgstr "Commencer le feedback"
+
 msgid "your colleague"
 msgstr "votre collègue"
 
@@ -3351,6 +3366,9 @@ msgstr "votre responsable"
 msgid "Your feedback forms for %(organization)s"
 msgstr "Vos formulaires de feedback pour %(organization)s"
 
+msgid "View your feedback forms"
+msgstr "Afficher vos formulaires de feedback"
+
 #, python-format
 msgid "Your feedback forms for %(organization)s are still open"
 msgstr "Vos formulaires de feedback pour %(organization)s sont toujours ouverts"
@@ -3362,6 +3380,9 @@ msgstr "Vos liens à partager avec les évaluateurs : %(questionnaire)s"
 #, python-format
 msgid "Check your feedback cycle: %(questionnaire)s"
 msgstr "Vérifiez votre cycle de retour : %(questionnaire)s"
+
+msgid "View your cycle"
+msgstr "Afficher votre cycle"
 
 msgid "Self"
 msgstr "Self"
@@ -9210,9 +9231,6 @@ msgstr[1] "Votre rapport de feedback 360 est prêt. Il est basé sur <strong>%(c
 
 msgid "Feedback can feel personal. Read it once now, then again in two days. The second reading is usually the useful one."
 msgstr "Les retours peuvent sembler personnels. Lisez-le une fois maintenant, puis une autre fois dans deux jours. La deuxième lecture est généralement la plus utile."
-
-msgid "View your report"
-msgstr "Consultez votre rapport"
 
 msgid "Privacy:"
 msgstr "Confidentialité :"
