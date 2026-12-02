@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 12:48+0000\n"
+"POT-Creation-Date: 2026-12-02 19:04+0000\n"
 "PO-Revision-Date: 2026-11-09 17:08+0000\n"
 "Last-Translator: Chris Maugino <maugino@gmail.com>\n"
 "Language-Team: Italian\n"
@@ -376,10 +376,9 @@ msgstr "Nessun dato importato"
 msgid "Import failed with errors: %(errors)s"
 msgstr "Importazione fallita con errori: %(errors)s"
 
-#, fuzzy, python-format
-#| msgid "Your organization was deleted from %(site_name)s"
+#, python-format
 msgid "Your invitation to %(site_name)s"
-msgstr "La tua organizzazione è stata cancellata da %(site_name)s"
+msgstr "Il tuo invito a %(site_name)s"
 
 #, python-format
 msgid "%(inviter)s invited you to join %(organization)s on %(site_name)s"
@@ -389,28 +388,22 @@ msgstr "%(inviter)s invitato a unirti a %(organization)s su %(site_name)s"
 msgid "Invitation to join %(organization)s on %(site_name)s"
 msgstr "Invito a unirsi a %(organization)s su %(site_name)s"
 
-#, fuzzy
-#| msgid "Select at least one category."
 msgid "Select at least one manager."
-msgstr "Seleziona almeno una categoria."
+msgstr "Seleziona almeno un responsabile."
 
-#, fuzzy, python-format
-#| msgid "%(count)s invitation email goes out within about five minutes."
-#| msgid_plural "%(count)s invitation emails go out within about five minutes."
+#, python-format
 msgid "%(count)s invitation is queued and goes out within about five minutes."
 msgid_plural "%(count)s invitations are queued and go out within about five minutes."
-msgstr[0] "%(count)s email di invito verrà inviata entro circa cinque minuti."
-msgstr[1] "%(count)s email di invito verranno inviate entro circa cinque minuti."
+msgstr[0] "%(count)s invito è in coda e verrà inviato entro circa cinque minuti."
+msgstr[1] "%(count)s inviti sono in coda e verranno inviati entro circa cinque minuti."
 
-#, fuzzy, python-format
-#| msgid "Invitation sent to %(email)s"
+#, python-format
 msgid "The invitation to %(email)s is withdrawn."
-msgstr "Invio di invito a %(email)s"
+msgstr "L’invito inviato a %(email)s è stato revocato."
 
-#, fuzzy, python-format
-#| msgid "The email with these links to %(email)s is queued and goes out within about five minutes."
+#, python-format
 msgid "The invitation to %(email)s is queued and goes out within about five minutes."
-msgstr "L'email con questi link a %(email)s è in coda e parte entro circa cinque minuti."
+msgstr "L’invito per %(email)s è in coda e verrà inviato entro circa cinque minuti."
 
 msgid "No organization found."
 msgstr "Nessuna organizzazione trovata."
@@ -490,15 +483,11 @@ msgstr "Accettato presso"
 msgid "expires at"
 msgstr "scade a"
 
-#, fuzzy
-#| msgid "error message"
 msgid "message"
-msgstr "Messaggio di errore"
+msgstr "messaggio"
 
-#, fuzzy
-#| msgid "links email queued at"
 msgid "email queued at"
-msgstr "email dei link in coda dal"
+msgstr "e-mail messa in coda alle"
 
 msgid "email error"
 msgstr "errore email"
@@ -599,38 +588,33 @@ msgstr "Riga %(line)s: il manager %(email)s non è nel file."
 msgid "Line %(line)s: a person cannot be their own manager."
 msgstr "Riga %(line)s: una persona non può essere il proprio manager."
 
-#, fuzzy, python-format
-#| msgid "Line %(line)s: manager %(email)s is not in the file."
+#, python-format
 msgid "Line %(line)s: the reporting line of %(email)s comes back to the same person."
-msgstr "Riga %(line)s: il manager %(email)s non è nel file."
+msgstr "Riga %(line)s: la linea gerarchica di %(email)s torna alla stessa persona."
 
 #, python-format
 msgid "Manager of %(unit)s"
-msgstr ""
+msgstr "Responsabile di %(unit)s"
 
-#, fuzzy, python-format
-#| msgid "Send Report to %(name)s"
+#, python-format
 msgid "In %(unit)s, reports to %(manager)s"
-msgstr "Invia il rapporto a %(name)s"
+msgstr "In %(unit)s, riporta a %(manager)s"
 
-#, fuzzy, python-format
-#| msgid "Also in: %(units)s"
+#, python-format
 msgid "In %(unit)s"
-msgstr "Anche in: %(units)s"
+msgstr "In %(unit)s"
 
 msgid "Not in a unit"
 msgstr "Senza unità"
 
 #. Translators: a line in the preview of an import, such as "Name: Ada Lovelace"
-#, fuzzy, python-format
-#| msgid "Label of rating %(value)s"
+#, python-format
 msgid "Name: %(value)s"
-msgstr "Etichetta della valutazione %(value)s"
+msgstr "Nome: %(value)s"
 
-#, fuzzy, python-format
-#| msgid "Department (Optional)"
+#, python-format
 msgid "Department: %(value)s"
-msgstr "Dipartimento (Opzionale)"
+msgstr "Reparto: %(value)s"
 
 msgid "Authentication required"
 msgstr "Autenticazione richiesta"
@@ -944,15 +928,14 @@ msgid "Invalid email skipped in %(category)s: %(email)s"
 msgstr "Email non valida saltata in %(category)s: %(email)s"
 
 msgid "You do not have permission to manage user permissions."
-msgstr "Non hai il permesso di gestire i membri dell'organizzazione."
+msgstr "Non hai l’autorizzazione per gestire le autorizzazioni degli utenti."
 
 msgid "Invalid request: missing required fields."
 msgstr "Richiesta non valida: campi richiesti mancanti."
 
-#, fuzzy, python-format
-#| msgid "%(username)s can now view all reports."
+#, python-format
 msgid "%(username)s now has API access."
-msgstr "%(username)s ora può visualizzare tutti i rapporti."
+msgstr "%(username)s ora ha accesso all’API."
 
 msgid "Cannot modify permissions for super admins."
 msgstr "Non è possibile modificare i permessi per i super admin."
@@ -1076,29 +1059,24 @@ msgid "Direct Reports"
 msgstr "Collaboratori diretti"
 
 #. Translators: the word between the last two names of a list, as in "Sara Koster, Tom Bakker and Lena Visser".
-#, fuzzy
-#| msgid "command"
 msgctxt "joins the last two names of a list"
 msgid "and"
-msgstr "comando"
+msgstr "e"
 
-#, fuzzy, python-format
-#| msgid "You do not have permission to edit the org chart."
+#, python-format
 msgid "%(count)s change saved in the org chart."
 msgid_plural "%(count)s changes saved in the org chart."
-msgstr[0] "Non hai il permesso di modificare l’organigramma."
-msgstr[1] "Non hai il permesso di modificare l’organigramma."
+msgstr[0] "%(count)s modifica salvata nell’organigramma."
+msgstr[1] "%(count)s modifiche salvate nell’organigramma."
 
 msgid "The org chart changed since the page was loaded. The choices that were not applied are shown again: check them."
-msgstr ""
+msgstr "L’organigramma è cambiato da quando è stata caricata la pagina. Le scelte non applicate vengono mostrate di nuovo: controllale."
 
 msgid "Questionnaire is required."
 msgstr "È necessario un questionario."
 
-#, fuzzy
-#| msgid "Reviewer Name"
 msgid "Reviewers saved."
-msgstr "Nome valutatore"
+msgstr "Valutatori salvati."
 
 msgid "Select at least one feedback category."
 msgstr "Seleziona almeno una categoria di feedback."
@@ -1130,15 +1108,13 @@ msgstr "Non hai il permesso di creare cicli di valutazione. Solo gli amministrat
 msgid "Invalid questionnaire selected."
 msgstr "Questionario non valido selezionato."
 
-#, fuzzy, python-format
-#| msgid "Review cycle created for \"%(name)s\" using \"%(questionnaire)s\". Copied %(count)s reviewer(s) from previous cycle. %(queued)s invitation email(s) go out within about five minutes."
+#, python-format
 msgid "Review cycle created for \"%(name)s\" using \"%(questionnaire)s\". Took %(count)s reviewer(s) from the saved list. %(queued)s invitation email(s) go out within about five minutes."
-msgstr "Ciclo di valutazione creato per \"%(name)s\" usando \"%(questionnaire)s\". Sono stati copiati %(count)s valutatori dal ciclo precedente. %(queued)s email di invito verranno inviate entro circa cinque minuti."
+msgstr "Ciclo di valutazione creato per «%(name)s» utilizzando «%(questionnaire)s». Sono stati presi %(count)s valutatori dall’elenco salvato. %(queued)s e-mail di invito verranno inviate entro circa cinque minuti."
 
-#, fuzzy, python-format
-#| msgid "Review cycle created for \"%(name)s\" using \"%(questionnaire)s\". Copied %(count)s reviewer(s) from previous cycle. %(queued)s invitation email(s) go out within about five minutes."
+#, python-format
 msgid "Review cycle created for \"%(name)s\" using \"%(questionnaire)s\". Took %(count)s reviewer(s) from the org chart. %(queued)s invitation email(s) go out within about five minutes."
-msgstr "Ciclo di valutazione creato per \"%(name)s\" usando \"%(questionnaire)s\". Sono stati copiati %(count)s valutatori dal ciclo precedente. %(queued)s email di invito verranno inviate entro circa cinque minuti."
+msgstr "Ciclo di valutazione creato per «%(name)s» utilizzando «%(questionnaire)s». Sono stati presi %(count)s valutatori dall’organigramma. %(queued)s e-mail di invito verranno inviate entro circa cinque minuti."
 
 #, python-format
 msgid "Review cycle created for \"%(name)s\" using \"%(questionnaire)s\". Copied %(count)s reviewer(s) from previous cycle. %(queued)s invitation email(s) go out within about five minutes."
@@ -1172,25 +1148,25 @@ msgid "Error creating questionnaire: %(error)s"
 msgstr "Questionario per creare errori: %(error)s"
 
 msgid "Only a question with a score can have advice."
-msgstr ""
+msgstr "Solo una domanda con un punteggio può avere suggerimenti."
 
 msgid "Choose a stage and write a score from 1 to 5."
-msgstr ""
+msgstr "Scegli una fase e inserisci un punteggio da 1 a 5."
 
 msgid "This topic does not exist any more. Reload the page."
-msgstr ""
+msgstr "Questo argomento non esiste più. Ricarica la pagina."
 
 msgid "This question does not exist any more. Reload the page."
-msgstr ""
+msgstr "Questa domanda non esiste più. Ricarica la pagina."
 
 msgid "This change is not possible. Reload the page."
-msgstr ""
+msgstr "Questa modifica non è possibile. Ricarica la pagina."
 
 msgid "The new order could not be saved. Reload the page and try again."
 msgstr "Il nuovo ordine non poteva essere salvato. Ricarica la pagina e riprova."
 
 msgid "This weight is not possible."
-msgstr ""
+msgstr "Questa ponderazione non è valida."
 
 #, python-format
 msgid "Questionnaire \"%(name)s\" archived. It is used by %(count)s review cycle(s) and cannot be deleted."
@@ -1220,43 +1196,41 @@ msgstr "persona valutata A–Z"
 msgid "Fewest responses"
 msgstr "Meno risposte"
 
-#, fuzzy, python-format
-#| msgid "Created %(count)s review cycles with reviewers from the org chart. %(unplaced)s reviewee(s) were skipped: the chart gives them no reviewers for the selected categories."
+#, python-format
 msgid "%(skipped)s person is skipped: the org chart gives no reviewers for the selected categories."
 msgid_plural "%(skipped)s people are skipped: the org chart gives them no reviewers for the selected categories."
-msgstr[0] "Creati %(count)s cicli di revisione con revisori dall'organigramma. %(unplaced)s valutato/i saltato/i: l'organigramma non assegna loro revisori nelle categorie selezionate."
-msgstr[1] "Creati %(count)s cicli di revisione con revisori dall'organigramma. %(unplaced)s valutato/i saltato/i: l'organigramma non assegna loro revisori nelle categorie selezionate."
+msgstr[0] "%(skipped)s persona viene ignorata: l’organigramma non fornisce valutatori per le categorie selezionate."
+msgstr[1] "%(skipped)s persone vengono ignorate: l’organigramma non fornisce loro valutatori per le categorie selezionate."
 
 #, python-format
 msgid "%(skipped)s person is skipped: no previous cycle with reviewers and an active questionnaire."
 msgid_plural "%(skipped)s people are skipped: no previous cycle with reviewers and an active questionnaire."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%(skipped)s persona viene ignorata: non esiste un ciclo precedente con valutatori e un questionario attivo."
+msgstr[1] "%(skipped)s persone vengono ignorate: non esiste un ciclo precedente con valutatori e un questionario attivo."
 
 #, python-format
 msgid "This creates %(count)s cycle, for %(count)s of the %(total)s people in the selected departments."
 msgid_plural "This creates %(count)s cycles, for %(count)s of the %(total)s people in the selected departments."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Questo crea %(count)s ciclo per %(count)s delle %(total)s persone nei reparti selezionati."
+msgstr[1] "Questo crea %(count)s cicli per %(count)s delle %(total)s persone nei reparti selezionati."
 
 #, python-format
 msgid "This creates %(count)s cycle, for %(count)s of the %(total)s people you can create cycles for."
 msgid_plural "This creates %(count)s cycles, for %(count)s of the %(total)s people you can create cycles for."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Questo crea %(count)s ciclo per %(count)s delle %(total)s persone per cui puoi creare cicli."
+msgstr[1] "Questo crea %(count)s cicli per %(count)s delle %(total)s persone per cui puoi creare cicli."
 
-#, fuzzy, python-format
-#| msgid "Created %(count)s review cycles. No invitations have been sent yet."
+#, python-format
 msgid "Created %(count)s review cycle with reviewers from the org chart."
 msgid_plural "Created %(count)s review cycles with reviewers from the org chart."
-msgstr[0] "Creato %(count)s cicli di valutazione. Non sono ancora stati inviati inviti."
-msgstr[1] "Creato %(count)s cicli di valutazione. Non sono ancora stati inviati inviti."
+msgstr[0] "Creato %(count)s ciclo di valutazione con valutatori dall’organigramma."
+msgstr[1] "Creati %(count)s cicli di valutazione con valutatori dall’organigramma."
 
 #, python-format
 msgid "Created %(count)s review cycle with the questionnaire and reviewers of the previous cycle of that person."
 msgid_plural "Created %(count)s review cycles, each with the questionnaire and reviewers of the previous cycle of that person."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Creato %(count)s ciclo di valutazione con il questionario e i valutatori del ciclo precedente della persona."
+msgstr[1] "Creati %(count)s cicli di valutazione, ciascuno con il questionario e i valutatori del ciclo precedente della persona."
 
 #, python-format
 msgid "Created %(count)s review cycles. No invitations have been sent yet."
@@ -1321,10 +1295,8 @@ msgstr "Assegnato con successo %(assigned)s email/e. Gli inviti saranno inviati 
 msgid "Successfully assigned %(assigned)s email(s). No invitations sent yet."
 msgstr "Assegnato con successo %(assigned)s email/e. Nessun invito ancora inviato."
 
-#, fuzzy
-#| msgid "The reviewee's emails go out within about five minutes."
 msgid "The invitations that were not sent yet go out within about five minutes."
-msgstr "Le email al destinatario della revisione partono entro circa cinque minuti."
+msgstr "Gli inviti non ancora inviati verranno inviati entro circa cinque minuti."
 
 #, python-format
 msgid "%(count)s invitation email goes out within about five minutes."
@@ -1349,8 +1321,8 @@ msgstr "I link sono stati inviati a %(email)s."
 #, python-format
 msgid "A reminder for %(count)s open review goes out within about five minutes."
 msgid_plural "Reminders for %(count)s open reviews go out within about five minutes, one email per reviewer."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Un promemoria per %(count)s valutazione aperta verrà inviato entro circa cinque minuti."
+msgstr[1] "I promemoria per %(count)s valutazioni aperte verranno inviati entro circa cinque minuti, un’e-mail per valutatore."
 
 msgid "No pending reminders to send."
 msgstr "Nessun promemoria in sospeso da inviare."
@@ -1417,15 +1389,11 @@ msgstr "I dettagli dell'organizzazione aggiornati con successo."
 msgid "New user settings updated successfully."
 msgstr "Impostazioni del nuovo utente aggiornate correttamente."
 
-#, fuzzy
-#| msgid "Review credits must be a number from 0 to %(max)s."
 msgid "The number of levels must be a number from 1 to 99."
-msgstr "I crediti di revisione devono essere un numero da 0 a %(max)s."
+msgstr "Il numero di livelli deve essere compreso tra 1 e 99."
 
-#, fuzzy
-#| msgid "Report settings updated successfully."
 msgid "Org chart settings updated successfully."
-msgstr "Le impostazioni del report aggiornate con successo."
+msgstr "Impostazioni dell’organigramma aggiornate correttamente."
 
 msgid "Report PDF retention must be a number of days from 1 to 3650."
 msgstr "La conservazione del PDF del rapporto deve essere un numero di giorni da 1 a 3650."
@@ -1591,15 +1559,14 @@ msgstr "Errore nell'eliminazione del webhook: %(error)s"
 msgid "You do not have permission to edit the org chart."
 msgstr "Non hai il permesso di modificare l’organigramma."
 
-#, fuzzy, python-format
-#| msgid "You do not have permission to edit the org chart."
+#, python-format
 msgid "%(count)d person placed in the org chart."
 msgid_plural "%(count)d people placed in the org chart."
-msgstr[0] "Non hai il permesso di modificare l’organigramma."
-msgstr[1] "Non hai il permesso di modificare l’organigramma."
+msgstr[0] "%(count)d persona posizionata nell’organigramma."
+msgstr[1] "%(count)d persone posizionate nell’organigramma."
 
 msgid "Some people were not placed: the org chart or a reviewer list changed since the page was loaded."
-msgstr ""
+msgstr "Alcune persone non sono state posizionate: l’organigramma o un elenco di valutatori è cambiato da quando è stata caricata la pagina."
 
 msgid "Choose a CSV file."
 msgstr "Scegli un file CSV."
@@ -1614,45 +1581,36 @@ msgstr "Il file non è un CSV leggibile. Salvalo come CSV (UTF-8)."
 msgid "Imported %(units)s units: %(created)s new people, %(updated)s updated."
 msgstr "Importate %(units)s unità: %(created)s nuove persone, %(updated)s aggiornate."
 
-#, fuzzy, python-format
-#| msgid "Find a person who is not in a unit"
+#, python-format
 msgid "%(count)s person who is not in the file was deactivated."
 msgid_plural "%(count)s people who are not in the file were deactivated."
-msgstr[0] "Trova una persona che non è in nessuna unità"
-msgstr[1] "Trova una persona che non è in nessuna unità"
+msgstr[0] "%(count)s persona non presente nel file è stata disattivata."
+msgstr[1] "%(count)s persone non presenti nel file sono state disattivate."
 
-#, fuzzy
-#| msgid "Organization name is required."
 msgid "Unit name is required."
-msgstr "È richiesto il nome dell'organizzazione."
+msgstr "Il nome dell’unità è obbligatorio."
 
 #, python-format
 msgid "%(name)s is already in this unit."
 msgstr "%(name)s è già in questa unità."
 
-#, fuzzy
-#| msgid "No manager yet"
 msgid "No answers yet"
-msgstr "Nessun manager assegnato"
+msgstr "Nessuna risposta per ora"
 
-#, fuzzy
-#| msgid "Select one answer"
 msgid "Collecting answers"
-msgstr "Seleziona una risposta"
+msgstr "Raccolta delle risposte"
 
 msgid "Enough answers for a report"
-msgstr ""
+msgstr "Risposte sufficienti per un report"
 
 msgid "Emails could not be sent"
-msgstr ""
+msgstr "Impossibile inviare le e-mail"
 
 msgid "No new answer for 7 days"
-msgstr ""
+msgstr "Nessuna nuova risposta da 7 giorni"
 
-#, fuzzy
-#| msgid "All cycles of this reviewee"
 msgid "Cycles without reviewers"
-msgstr "Tutti i cicli di questa persona valutata"
+msgstr "Cicli senza valutatori"
 
 #, python-format
 msgid "%(count)s credits left"
@@ -1670,10 +1628,9 @@ msgstr "È richiesto il nome dell'organizzazione."
 msgid "Admin email is required."
 msgstr "È richiesta l'email di amministratore."
 
-#, fuzzy, python-format
-#| msgid "Review credits must be a number from 0 to %(max)s."
+#, python-format
 msgid "Credits must be a number from 0 to %(max)s."
-msgstr "I crediti di revisione devono essere un numero da 0 a %(max)s."
+msgstr "I crediti devono essere un numero compreso tra 0 e %(max)s."
 
 #, python-format
 msgid "Organization \"%(name)s\" already exists."
@@ -1799,10 +1756,8 @@ msgstr "Indirizzo email che appare come mittente"
 msgid "Skip email setup (configure later)"
 msgstr "Salta la configurazione della posta elettronica (configura in seguito)"
 
-#, fuzzy
-#| msgid "You can configure email settings later in the admin panel"
 msgid "You can configure email settings later on Organization → Settings"
-msgstr "Puoi configurare le impostazioni email più avanti nel pannello di amministrazione"
+msgstr "Puoi configurare le impostazioni e-mail in seguito in Organizzazione → Impostazioni"
 
 msgid "SMTP Host is required when not skipping email setup."
 msgstr "L'host SMTP è necessario quando non si salta la configurazione delle email."
@@ -1841,10 +1796,10 @@ msgid "minimum responses for anonymity"
 msgstr "Risposte minime per anonimato"
 
 msgid "Hide the answers of groups below the anonymity threshold in the manager view of a report"
-msgstr ""
+msgstr "Nascondi le risposte dei gruppi sotto la soglia di anonimato nella vista del report del responsabile"
 
 msgid "hide answers below the threshold from managers"
-msgstr ""
+msgstr "nascondi ai responsabili le risposte sotto la soglia"
 
 msgid "Automatically send email to reviewee when their report is generated"
 msgstr "Invia automaticamente email alla persona valutata quando viene generato il loro report"
@@ -1874,26 +1829,22 @@ msgid "new users can create cycles for others"
 msgstr "I nuovi utenti possono creare cicli per altri"
 
 msgid "Levels below a person that give direct-report feedback. Empty: all the way down."
-msgstr ""
+msgstr "Livelli sotto una persona che forniscono feedback dai collaboratori diretti. Vuoto: fino al livello più basso."
 
-#, fuzzy
-#| msgid "Org chart"
 msgid "org chart depth"
-msgstr "Organigramma"
+msgstr "profondità dell’organigramma"
 
 msgid "Below the first level, only people who manage a unit give feedback"
-msgstr ""
+msgstr "Sotto il primo livello, solo le persone che gestiscono un’unità forniscono feedback"
 
-#, fuzzy
-#| msgid "Colleagues at the same level"
 msgid "only managers below the first level"
-msgstr "Colleghi allo stesso livello"
+msgstr "solo i responsabili sotto il primo livello"
 
 msgid "The dashboard no longer offers to build an org chart"
-msgstr ""
+msgstr "La dashboard non propone più di creare un organigramma"
 
 msgid "org chart offer dismissed"
-msgstr ""
+msgstr "proposta di creazione dell’organigramma ignorata"
 
 msgid "Language of emails and feedback forms, unless a person has their own"
 msgstr "Linguaggio delle email e dei moduli di feedback, a meno che una persona non abbia il proprio"
@@ -1969,10 +1920,8 @@ msgstr "Usando il servizio email gestito di Blik. Tutto pronto!"
 msgid "Email settings configured successfully!"
 msgstr "Impostazioni email configurate con successo!"
 
-#, fuzzy
-#| msgid "Email setup skipped. You can configure it later in the admin panel."
 msgid "Email setup skipped. You can configure it later on Organization → Settings."
-msgstr "Configurazione email saltata. Puoi configurarla più avanti nel pannello di amministrazione."
+msgstr "Configurazione e-mail ignorata. Puoi configurarla in seguito in Organizzazione → Impostazioni."
 
 msgid "Default questionnaires loaded successfully!"
 msgstr "I questionari predefiniti si sono caricati con successo!"
@@ -1981,10 +1930,8 @@ msgstr "I questionari predefiniti si sono caricati con successo!"
 msgid "Could not load default questionnaires: %(error)s"
 msgstr "Non è stato possibile caricare i questionari predefiniti: %(error)s"
 
-#, fuzzy
-#| msgid "This organization already has a subscription. The new one was cancelled and nothing was charged."
 msgid "This organization already has review cycles. Demo data is only for an organization that has none."
-msgstr "Questa organizzazione ha già un abbonamento. Il nuovo è stato cancellato e non è stato addebitato nulla."
+msgstr "Questa organizzazione dispone già di cicli di valutazione. I dati dimostrativi sono disponibili solo per un’organizzazione che non ne ha ancora."
 
 msgid "Demo data generated successfully! Created 15 reviewees with diverse review cycles in various states. Check the dashboard to explore."
 msgstr "Dati demo generati con successo! Ho creato 15 recensioni con cicli di valutazione diversi in vari stati. Controlla la dashboard per esplorare."
@@ -2249,152 +2196,131 @@ msgstr "Concordo"
 msgid "Strongly Agree"
 msgstr "Sono pienamente d'accordo"
 
-#, fuzzy
-#| msgid "Delete Account"
 msgid "Does not count"
-msgstr "Elimina account"
+msgstr "Non conta"
 
 msgid "Counts half"
-msgstr ""
+msgstr "Conta la metà"
 
 msgid "Counts once"
-msgstr ""
+msgstr "Conta una volta"
 
 msgid "Counts 1.5 times"
-msgstr ""
+msgstr "Conta 1,5 volte"
 
 msgid "Counts double"
-msgstr ""
+msgstr "Conta il doppio"
 
-#, fuzzy
-#| msgid "Technical Skill (Dreyfus Model)"
 msgid "Skill level (Dreyfus model)"
-msgstr "Competenza tecnica (modello Dreyfus)"
+msgstr "Livello di competenza (modello di Dreyfus)"
 
 msgid "Shows which of five stages the person is at, from Novice to Expert."
-msgstr ""
+msgstr "Mostra in quale delle cinque fasi si trova la persona, da Principiante a Esperto."
 
 msgid "Skill level"
 msgstr "Livello di competenza"
 
 msgid "Example: \"Alex solves hard problems without help\" says something about skill."
-msgstr ""
+msgstr "Esempio: «Alex risolve problemi difficili senza aiuto» indica qualcosa sul livello di competenza."
 
-#, fuzzy
-#| msgid "Understand initiative and independence (agency model)."
 msgid "Initiative (agency model)"
-msgstr "Capire iniziativa e indipendenza (modello di agenzia)."
+msgstr "Iniziativa (modello di autonomia)"
 
 msgid "Shows how much the person acts without being asked, in five levels."
-msgstr ""
+msgstr "Mostra, su cinque livelli, quanto la persona agisce senza che le venga chiesto."
 
 msgid "Initiative"
 msgstr "Iniziativa"
 
 msgid "Example: \"Alex starts improvements without being asked\" says something about initiative."
-msgstr ""
+msgstr "Esempio: «Alex avvia miglioramenti senza che gli venga chiesto» indica qualcosa sul livello di iniziativa."
 
 msgid "Score"
-msgstr ""
+msgstr "Punteggio"
 
 msgid "Agree / disagree (Likert)"
-msgstr ""
+msgstr "D’accordo / in disaccordo (Likert)"
 
-#, fuzzy
-#| msgid "Written feedback"
 msgid "Written answer"
-msgstr "Feedback scritto"
+msgstr "Risposta scritta"
 
 msgid "Pick one"
-msgstr ""
+msgstr "Scegli una risposta"
 
 msgid "Pick several"
-msgstr ""
+msgstr "Scegli più risposte"
 
 msgid "Slider"
-msgstr ""
+msgstr "Cursore"
 
 #, python-format
 msgid "Counts %(weight)s times"
-msgstr ""
+msgstr "Conta %(weight)s volte"
 
 msgid "This model does not exist."
-msgstr ""
+msgstr "Questo modello non esiste."
 
 msgid "A score has 2 to 7 options."
-msgstr ""
+msgstr "Un punteggio deve avere da 2 a 7 opzioni."
 
 msgid "The lowest and the highest value of a slider must be whole numbers."
-msgstr ""
+msgstr "I valori minimo e massimo di un cursore devono essere numeri interi."
 
 msgid "The highest value of a slider must be more than its lowest value."
-msgstr ""
+msgstr "Il valore massimo di un cursore deve essere maggiore del valore minimo."
 
 msgid "The step of a slider must be a number above 0, such as 1 or 0.5."
-msgstr ""
+msgstr "L’incremento di un cursore deve essere un numero maggiore di 0, ad esempio 1 o 0,5."
 
 msgid "The step of a slider must fit between its lowest and its highest value."
-msgstr ""
+msgstr "L’incremento del cursore deve adattarsi all’intervallo tra il valore minimo e quello massimo."
 
-#, fuzzy
-#| msgid "Delete this question?"
 msgid "Write the question."
-msgstr "Cancella questa domanda?"
+msgstr "Scrivi la domanda."
 
-#, fuzzy
-#| msgid "Choose a CSV file."
 msgid "Choose an answer type."
-msgstr "Scegli un file CSV."
+msgstr "Scegli un tipo di risposta."
 
 msgid "Reviewers already answered this question as another type. Add a new question for a score or a slider."
-msgstr ""
+msgstr "I valutatori hanno già risposto a questa domanda con un altro tipo di risposta. Aggiungi una nuova domanda per utilizzare un punteggio o un cursore."
 
 msgid "Reviewers already answered this question, so its number of options stays."
-msgstr ""
+msgstr "I valutatori hanno già risposto a questa domanda, quindi il numero di opzioni non può essere modificato."
 
 msgid "A question of this type needs answers. Add at least two."
-msgstr ""
+msgstr "Una domanda di questo tipo richiede delle risposte. Aggiungine almeno due."
 
 msgid "A score must be a number."
-msgstr ""
+msgstr "Il punteggio deve essere un numero."
 
 #, python-format
 msgid "This text is too long. Use at most %(count)s characters."
-msgstr ""
+msgstr "Questo testo è troppo lungo. Utilizza al massimo %(count)s caratteri."
 
-#, fuzzy
-#| msgid "Filter by stage"
 msgid "Every stage"
-msgstr "Filtra per stadio"
+msgstr "Tutte le fasi"
 
 msgid "This skill stage does not exist. Reload the page."
-msgstr ""
+msgstr "Questa fase di competenza non esiste. Ricarica la pagina."
 
-#, fuzzy
-#| msgid "Enter a number of reviews from 1 to %(max)s."
 msgid "Write a number from 1 to 5."
-msgstr "Inserisci un numero di revisioni da 1 a %(max)s."
+msgstr "Inserisci un numero da 1 a 5."
 
-#, fuzzy
-#| msgid "Browser language"
 msgid "Choose a language."
-msgstr "Lingua del browser"
+msgstr "Scegli una lingua."
 
-#, fuzzy, python-format
-#| msgid "This questionnaire is already translated into %(language)s. Empty that translation first to make %(language)s its source language."
+#, python-format
 msgid "This questionnaire is already translated into %(language)s. Empty that translation first to make %(language)s its original language."
-msgstr "Questo questionario è già tradotto in %(language)s. Svuota prima quella traduzione per rendere %(language)s lingua di origine."
+msgstr "Questo questionario è già tradotto in %(language)s. Svuota prima quella traduzione per rendere %(language)s la lingua originale."
 
-#, fuzzy
-#| msgid "reviewer name"
 msgid "Write a name."
-msgstr "Nome del valutatore"
+msgstr "Inserisci un nome."
 
 msgid "New topic"
-msgstr ""
+msgstr "Nuovo argomento"
 
 msgid "A topic needs a title."
-msgstr ""
+msgstr "Un argomento deve avere un titolo."
 
 msgid "description"
 msgstr "Descrizione"
@@ -2546,26 +2472,18 @@ msgstr "Leggi commenti ed esempi dai valutatori."
 msgid "Description"
 msgstr "Descrizione"
 
-#, fuzzy
-#| msgid "title"
 msgid "Topic title"
-msgstr "Titolo"
+msgstr "Titolo dell’argomento"
 
-#, fuzzy
-#| msgid "description"
 msgid "Topic description"
-msgstr "Descrizione"
+msgstr "Descrizione dell’argomento"
 
-#, fuzzy
-#| msgid "Novice"
 msgid "Advice"
-msgstr "Principiante"
+msgstr "Suggerimenti"
 
-#, fuzzy
-#| msgid "Answer option"
 msgctxt "noun"
 msgid "Answer"
-msgstr "Opzione risposta"
+msgstr "Risposta"
 
 msgid "Label of the lowest value"
 msgstr "Etichetta del valore più basso"
@@ -2585,10 +2503,8 @@ msgstr "Etichetta della valutazione %(value)s"
 msgid "The translation of \"%(text)s\" is longer than %(max_length)s characters."
 msgstr "La traduzione di \"%(text)s\" è più lunga di %(max_length)s caratteri."
 
-#, fuzzy
-#| msgid "This questionnaire is in use and cannot be deleted."
 msgid "The questionnaire has no text to translate here."
-msgstr "Questo questionario è in uso e non può essere cancellato."
+msgstr "Il questionario non contiene testo da tradurre qui."
 
 msgid "No expiry"
 msgstr "Nessuna scadenza"
@@ -3221,10 +3137,8 @@ msgstr "Sviluppo"
 msgid "Needs Support"
 msgstr "Necessita di supporto"
 
-#, fuzzy
-#| msgid "Overall Rating"
 msgid "Overall"
-msgstr "Valutazione complessiva"
+msgstr "Generale"
 
 #, python-format
 msgid "No email address for reviewee %(name)s"
@@ -3388,10 +3302,9 @@ msgstr "Risposta"
 msgid "responses"
 msgstr "Risposte"
 
-#, fuzzy, python-format
-#| msgid "Failed to send the links to %(email)s: %(error)s"
+#, python-format
 msgid "Failed to send the invitation to %(email)s: %(error)s"
-msgstr "Impossibile inviare i link a %(email)s: %(error)s"
+msgstr "Invio dell’invito a %(email)s non riuscito: %(error)s"
 
 #, python-format
 msgid "Could not connect to the mail server: %(error)s"
@@ -3738,15 +3651,13 @@ msgstr "Token di login monouso"
 msgid "Login token for %(email)s"
 msgstr "Token di accesso per %(email)s"
 
-#, fuzzy, python-format
-#| msgid "This needs %(needed)s review-cycle credit(s) and you have %(available)s. Buy more on the Billing page, or start a subscription there."
+#, python-format
 msgid "This needs %(needed)s credit(s) and you have %(available)s. Buy more on the Billing page, or start a subscription there."
-msgstr "Sono necessari %(needed)s crediti per cicli di valutazione e ne hai %(available)s. Acquistane altri nella pagina Fatturazione oppure attiva un abbonamento."
+msgstr "Questa operazione richiede %(needed)s crediti e ne hai %(available)s. Acquistane altri nella pagina Fatturazione oppure attiva un abbonamento."
 
-#, fuzzy, python-format
-#| msgid "Free accounts can invite up to %(max)s reviewers per review cycle. Buy review credits on the Billing page to invite more."
+#, python-format
 msgid "Free accounts can invite up to %(max)s reviewers per review cycle. Buy credits on the Billing page to invite more."
-msgstr "Gli account gratuiti possono invitare fino a %(max)s revisori per ciclo di revisione. Acquista crediti di revisione nella pagina Fatturazione per invitarne altri."
+msgstr "Gli account gratuiti possono invitare fino a %(max)s valutatori per ciclo di valutazione. Acquista crediti nella pagina Fatturazione per invitarne altri."
 
 msgid "The card was declined: not enough funds."
 msgstr "La carta è stata rifiutata: fondi insufficienti."
@@ -3931,7 +3842,7 @@ msgid "My Profile"
 msgstr "Il mio profilo"
 
 msgid "This account is deactivated. You can only view this page and your own reports."
-msgstr ""
+msgstr "Questo account è disattivato. Puoi visualizzare solo questa pagina e i tuoi report."
 
 msgid "Manage your personal details and find your feedback reports."
 msgstr "Gestisci i tuoi dati personali e trova i tuoi report di feedback."
@@ -4185,10 +4096,8 @@ msgstr "Nessun metodo di pagamento registrato."
 msgid "Change payment method"
 msgstr "Cambia metodo di pagamento"
 
-#, fuzzy
-#| msgid "You pay per round. There is no subscription."
 msgid "You pay per pack of credits. There is no subscription."
-msgstr "Paghi per giro. Non c'è alcun abbonamento."
+msgstr "Paghi per pacchetto di crediti. Non è previsto alcun abbonamento."
 
 msgid "Usage"
 msgstr "Utilizzo"
@@ -4200,10 +4109,8 @@ msgstr "Persone valutate attive"
 msgid "%(count)s of %(max)s"
 msgstr "%(count)s di %(max)s"
 
-#, fuzzy
-#| msgid "Review credits left"
 msgid "Credits left"
-msgstr "Crediti di valutazione rimanenti"
+msgstr "Crediti rimanenti"
 
 msgid "Not used while your subscription is active."
 msgstr "Non utilizzato mentre il tuo abbonamento è attivo."
@@ -4227,10 +4134,9 @@ msgstr "Abbonamento Start Enterprise"
 msgid "Buy credits"
 msgstr "Acquista crediti"
 
-#, fuzzy, python-format
-#| msgid "%(count)s credits left"
+#, python-format
 msgid "Buy %(count)s credits"
-msgstr "%(count)s crediti rimanenti"
+msgstr "Acquista %(count)s crediti"
 
 #, python-format
 msgid "€%(price)s, excluding VAT"
@@ -4343,8 +4249,8 @@ msgstr "€%(price)s/mese, IVA esclusa, per un massimo di %(max)s persone valuta
 #, python-format
 msgid "This plan allows %(max)s active reviewees. Deactivate %(count)s reviewee first."
 msgid_plural "This plan allows %(max)s active reviewees. Deactivate %(count)s reviewees first."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Questo piano consente %(max)s persone valutate attive. Disattiva prima %(count)s persona valutata."
+msgstr[1] "Questo piano consente %(max)s persone valutate attive. Disattiva prima %(count)s persone valutate."
 
 msgid "Go to Reviewees"
 msgstr "Vai a Persone valutate"
@@ -4365,10 +4271,8 @@ msgstr "Invia inviti in massa"
 msgid "Send invitations"
 msgstr "Invia gli inviti"
 
-#, fuzzy
-#| msgid "Review the cycles you just created. The reviewers come from the org chart. Edit a cycle afterwards if something is not correct."
 msgid "Review the cycles you just created. The questionnaire and reviewers come from the previous cycle of each person. Edit a cycle afterwards if something is not correct."
-msgstr "Controlla i cicli che hai appena creato. I revisori vengono dall'organigramma. Se qualcosa non è corretto, modifica il ciclo in seguito."
+msgstr "Controlla i cicli appena creati. Il questionario e i valutatori provengono dal ciclo precedente di ogni persona. Modifica successivamente un ciclo se qualcosa non è corretto."
 
 msgid "Review the cycles you just created. The reviewers come from the org chart. Edit a cycle afterwards if something is not correct."
 msgstr "Controlla i cicli che hai appena creato. I revisori vengono dall'organigramma. Se qualcosa non è corretto, modifica il ciclo in seguito."
@@ -4419,761 +4323,592 @@ msgstr "Skip — lo manderò più tardi"
 msgid "No pending bulk invitations. If you just created cycles, they're already in the <a href=\"%(cycles_url)s\">cycles list</a>."
 msgstr "Nessun invito in blocco in sospeso. Se hai appena creato i cicli, sono già nella <a href=\"%(cycles_url)s\">lista dei cicli</a>."
 
-#, fuzzy
-#| msgid "Your feedback forms"
 msgid "Your own feedback, and your team."
-msgstr "I tuoi moduli di feedback"
+msgstr "Il tuo feedback e il tuo team."
 
 msgid "What is running, and what needs you."
-msgstr ""
+msgstr "Cosa è in corso e cosa richiede la tua attenzione."
 
-#, fuzzy
-#| msgid "Five steps to turn the first report into a good conversation."
 msgid "Four steps to the first report."
-msgstr "Cinque passaggi per trasformare il primo rapporto in una buona conversazione."
+msgstr "Quattro passaggi per arrivare al primo report."
 
-#, fuzzy
-#| msgid "New Cycle"
 msgid "New cycle"
 msgstr "Nuovo ciclo"
 
-#, fuzzy
-#| msgid "Get Started"
 msgid "Getting started"
-msgstr "Inizia"
+msgstr "Per iniziare"
 
-#, fuzzy, python-format
-#| msgid "%(done)s of %(total)s done."
+#, python-format
 msgid "%(done)s of %(total)s done"
-msgstr "%(done)s di %(total)s completati."
+msgstr "%(done)s su %(total)s completati"
 
-#, fuzzy
-#| msgid "All people"
 msgid "Add people"
-msgstr "Tutte le persone"
+msgstr "Aggiungi persone"
 
 #, python-format
 msgid "%(counter)s reviewee added. A reviewee needs no account."
 msgid_plural "%(counter)s reviewees added. They need no account."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Aggiunta %(counter)s persona valutata. Una persona valutata non ha bisogno di un account."
+msgstr[1] "Aggiunte %(counter)s persone valutate. Non hanno bisogno di un account."
 
 msgid "Add the people who get feedback. They need no account."
-msgstr ""
+msgstr "Aggiungi le persone che ricevono feedback. Non hanno bisogno di un account."
 
-#, fuzzy
-#| msgid "Create a review cycle"
 msgid "Create the first cycle"
-msgstr "Crea un ciclo di valutazione"
+msgstr "Crea il primo ciclo"
 
-#, fuzzy, python-format
-#| msgid "%(count)s created"
+#, python-format
 msgid "%(counter)s cycle created."
 msgid_plural "%(counter)s cycles created."
-msgstr[0] "%(count)s creato"
-msgstr[1] "%(count)s creato"
+msgstr[0] "Creato %(counter)s ciclo."
+msgstr[1] "Creati %(counter)s cicli."
 
 msgid "Start with one person to see how it works."
-msgstr ""
+msgstr "Inizia con una persona per vedere come funziona."
 
-#, fuzzy
-#| msgid "Create a review cycle"
 msgid "Create a cycle"
-msgstr "Crea un ciclo di valutazione"
+msgstr "Crea un ciclo"
 
-#, fuzzy
-#| msgid "Send invitations"
 msgid "Send the invitations"
 msgstr "Invia gli inviti"
 
-#, fuzzy, python-format
-#| msgid "%(counter)s reviewer"
-#| msgid_plural "%(counter)s reviewers"
+#, python-format
 msgid "%(counter)s reviewer invited."
 msgid_plural "%(counter)s reviewers invited."
-msgstr[0] "%(counter)s recensore"
-msgstr[1] "%(counter)s recensori"
+msgstr[0] "Invitato %(counter)s valutatore."
+msgstr[1] "Invitati %(counter)s valutatori."
 
 msgid "Reviewers get a link by email. They need no account."
-msgstr ""
+msgstr "I valutatori ricevono un link via e-mail. Non hanno bisogno di un account."
 
-#, fuzzy
-#| msgid "View the cycle"
 msgid "Open the cycles"
-msgstr "Guarda il ciclo"
+msgstr "Apri i cicli"
 
-#, fuzzy
-#| msgid "Review the report"
 msgid "Read the first report"
-msgstr "Esamina il rapporto"
+msgstr "Leggi il primo report"
 
 msgid "Ready when the cycle is closed and enough reviewers have answered."
-msgstr ""
+msgstr "Disponibile quando il ciclo è chiuso e un numero sufficiente di valutatori ha risposto."
 
-#, fuzzy
-#| msgid "Your feedback forms are still open"
 msgid "Next: feedback for everyone at once"
-msgstr "I tuoi moduli di feedback sono ancora aperti"
+msgstr "Successivo: feedback per tutti contemporaneamente"
 
 #, python-format
 msgid "You have %(people)s people. With an org chart, Blik knows who manages whom. It then picks the reviewers for each person and creates all cycles in one step."
-msgstr ""
+msgstr "Hai %(people)s persone. Con un organigramma, Blik sa chi gestisce chi. Seleziona quindi i valutatori per ogni persona e crea tutti i cicli in un unico passaggio."
 
 msgid "Build the org chart"
-msgstr ""
+msgstr "Crea l’organigramma"
 
-#, fuzzy
-#| msgid "Skip Existing Items"
 msgid "Skip this step"
-msgstr "Salta gli elementi esistenti"
+msgstr "Salta questo passaggio"
 
 msgid "Running now"
-msgstr ""
+msgstr "In corso"
 
-#, fuzzy
-#| msgid "All Cycles"
 msgid "All cycles"
 msgstr "Tutti i cicli"
 
-#, fuzzy, python-format
-#| msgid "In use by %(counter)s review cycle."
-#| msgid_plural "In use by %(counter)s review cycles."
+#, python-format
 msgid "answers so far, in %(counter)s cycle"
 msgid_plural "answers so far, in %(counter)s cycles"
-msgstr[0] "In uso durante %(counter)s ciclo di revisione."
-msgstr[1] "In uso da cicli di revisione %(counter)s ."
+msgstr[0] "risposte finora, in %(counter)s ciclo"
+msgstr[1] "risposte finora, in %(counter)s cicli"
 
 #, python-format
 msgid "The oldest cycle runs since %(date)s."
-msgstr ""
+msgstr "Il ciclo più vecchio è in corso dal %(date)s."
 
-#, fuzzy, python-format
-#| msgid "%(count)s report on the way"
-#| msgid_plural "%(count)s reports on the way"
+#, python-format
 msgid "%(counter)s new answer in the last 7 days."
 msgid_plural "%(counter)s new answers in the last 7 days."
-msgstr[0] "%(count)s rapporto in arrivo"
-msgstr[1] "%(count)s rapporti in arrivo"
+msgstr[0] "%(counter)s nuova risposta negli ultimi 7 giorni."
+msgstr[1] "%(counter)s nuove risposte negli ultimi 7 giorni."
 
 msgid "Invited by email"
 msgstr "Invitato via email"
 
 #, python-format
 msgid "%(answered)s of %(invited)s invited reviewers answered. A cycle closes by itself when the last one answers."
-msgstr ""
+msgstr "%(answered)s valutatori su %(invited)s invitati hanno risposto. Un ciclo si chiude automaticamente quando risponde l’ultimo valutatore."
 
 msgid "Nobody is invited by email in these cycles."
-msgstr ""
+msgstr "Nessuno viene invitato via e-mail in questi cicli."
 
 msgid "Through shared links"
-msgstr ""
+msgstr "Tramite link condivisi"
 
 #, python-format
 msgid "%(counter)s answer. Blik does not know how many people have a link, so you close these cycles yourself."
 msgid_plural "%(counter)s answers. Blik does not know how many people have a link, so you close these cycles yourself."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%(counter)s risposta. Blik non sa quante persone dispongono di un link, quindi devi chiudere questi cicli manualmente."
+msgstr[1] "%(counter)s risposte. Blik non sa quante persone dispongono di un link, quindi devi chiudere questi cicli manualmente."
 
 msgid "Needs your attention"
-msgstr ""
+msgstr "Richiede la tua attenzione"
 
 msgid "The address or the mail server is wrong."
-msgstr ""
+msgstr "L’indirizzo o il server di posta non è corretto."
 
 msgid "Fix"
-msgstr ""
+msgstr "Correggi"
 
 #, python-format
 msgid "Each group of reviewers has %(counter)s answer or more. Close a cycle when you expect no more answers."
 msgid_plural "Each group of reviewers has %(counter)s answers or more. Close a cycle when you expect no more answers."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Ogni gruppo di valutatori ha %(counter)s risposta o più. Chiudi un ciclo quando non prevedi altre risposte."
+msgstr[1] "Ogni gruppo di valutatori ha %(counter)s risposte o più. Chiudi un ciclo quando non prevedi altre risposte."
 
 msgid "Show"
-msgstr ""
+msgstr "Mostra"
 
 msgid "A reminder can help."
-msgstr ""
+msgstr "Un promemoria può essere utile."
 
-#, fuzzy
-#| msgid "Send Reminder"
 msgid "Remind"
-msgstr "Invia promemoria"
+msgstr "Invia un promemoria"
 
 msgid "Nobody is invited by email and nobody has used a link."
-msgstr ""
+msgstr "Nessuno è stato invitato via e-mail e nessuno ha utilizzato un link."
 
 msgid "Add"
 msgstr "Aggiungi"
 
 msgid "Nothing needs you now."
-msgstr ""
+msgstr "Al momento non è richiesta alcuna azione."
 
-#, fuzzy
-#| msgid "questions"
 msgid "Suggestions"
-msgstr "Domande"
+msgstr "Suggerimenti"
 
 msgid "Managers without an account"
-msgstr ""
+msgstr "Responsabili senza account"
 
 msgid "They cannot read the reports of their team."
-msgstr ""
+msgstr "Non possono leggere i report del proprio team."
 
-#, fuzzy
-#| msgid "Invited"
 msgid "Invite"
-msgstr "Invitato"
+msgstr "Invita"
 
-#, fuzzy
-#| msgid "People who report to this reviewee"
 msgid "People who are not in the org chart"
-msgstr "Persone che riportano a questa persona valutata"
+msgstr "Persone non presenti nell’organigramma"
 
-#, fuzzy
-#| msgid "There are no pending reviews for this cycle."
 msgid "Blik cannot pick reviewers for them."
-msgstr "Non ci sono revisioni in sospeso per questo ciclo."
+msgstr "Blik non può selezionare i valutatori per queste persone."
 
 msgid "Place"
-msgstr ""
+msgstr "Posiziona"
 
-#, fuzzy
-#| msgid "review cycles remaining"
 msgid "No cycle is running."
-msgstr "cicli di valutazione rimanenti"
+msgstr "Nessun ciclo è in corso."
 
-#, fuzzy
-#| msgid "View latest report"
 msgid "Latest reports"
-msgstr "Visualizza l'ultimo rapporto"
+msgstr "Report più recenti"
 
-#, fuzzy
-#| msgid "Completed Cycles"
 msgid "All completed cycles"
-msgstr "Cicli completati"
+msgstr "Tutti i cicli completati"
 
-#, fuzzy
-#| msgid "Your plan"
 msgid "Your team"
-msgstr "Il tuo piano"
+msgstr "Il tuo team"
 
-#, fuzzy
-#| msgid "Create cycle for one person"
 msgid "Create cycles for the team"
-msgstr "Crea un ciclo per una persona"
+msgstr "Crea cicli per il team"
 
-#, fuzzy, python-format
-#| msgid "%(responded)s of %(invited)s invited reviewers responded (%(response_rate)s%%)."
+#, python-format
 msgid "%(answered)s of %(invited)s invited reviewers answered"
-msgstr "%(responded)s valutatori invitati su %(invited)s hanno risposto (%(response_rate)s%%)."
+msgstr "%(answered)s valutatori su %(invited)s invitati hanno risposto"
 
 #, python-format
 msgid "%(counter)s answer through shared links"
 msgid_plural "%(counter)s answers through shared links"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%(counter)s risposta tramite link condivisi"
+msgstr[1] "%(counter)s risposte tramite link condivisi"
 
-#, fuzzy
-#| msgid "Open your report"
 msgid "enough for a report"
-msgstr "Apri il tuo rapporto"
+msgstr "sufficienti per un report"
 
-#, fuzzy, python-format
-#| msgid "Sent %(date)s"
+#, python-format
 msgid "since %(date)s"
-msgstr "Inviato %(date)s"
+msgstr "dal %(date)s"
 
-#, fuzzy
-#| msgid "Used in cycles:"
 msgid "Open cycle"
-msgstr "Usati nei cicli:"
+msgstr "Apri il ciclo"
 
-#, fuzzy
-#| msgid "Your feedback forms"
 msgid "Your own feedback"
-msgstr "I tuoi moduli di feedback"
+msgstr "Il tuo feedback"
 
-#, fuzzy
-#| msgid "answer data"
 msgid "answer so far"
 msgid_plural "answers so far"
-msgstr[0] "Dati delle risposte"
-msgstr[1] "Dati delle risposte"
+msgstr[0] "risposta finora"
+msgstr[1] "risposte finora"
 
 #, python-format
 msgid "%(questionnaire)s, running since %(date)s. You get the report by email when the cycle is closed."
-msgstr ""
+msgstr "%(questionnaire)s, in corso dal %(date)s. Riceverai il report via e-mail quando il ciclo sarà chiuso."
 
-#, fuzzy
-#| msgid "Your self-assessment is still open"
 msgid "Your self-assessment is open"
-msgstr "La tua autovalutazione è ancora aperta"
+msgstr "La tua autovalutazione è aperta"
 
-#, fuzzy
-#| msgid "Answer option"
 msgid "Answer"
-msgstr "Opzione risposta"
+msgstr "Risposta"
 
-#, fuzzy, python-format
-#| msgid "%(count)s manager"
-#| msgid_plural "%(count)s managers"
+#, python-format
 msgid "Show %(count)s more"
-msgstr "%(count)s manager"
+msgstr "Mostra altri %(count)s"
 
 msgid "No feedback is running for you."
-msgstr ""
+msgstr "Non ci sono feedback in corso per te."
 
-#, fuzzy, python-format
-#| msgid "%(counter)s colleague already responded."
-#| msgid_plural "%(counter)s colleagues already responded."
+#, python-format
 msgid "%(counter)s colleague waits for your feedback"
 msgid_plural "%(counter)s colleagues wait for your feedback"
-msgstr[0] "%(counter)s collega ha già risposto."
-msgstr[1] "%(counter)s colleghi hanno già risposto."
+msgstr[0] "%(counter)s collega attende il tuo feedback"
+msgstr[1] "%(counter)s colleghi attendono il tuo feedback"
 
-#, fuzzy
-#| msgid "How It Works"
 msgid "How Blik works"
-msgstr "Come funziona"
+msgstr "Come funziona Blik"
 
 msgid "Hide"
-msgstr ""
+msgstr "Nascondi"
 
 msgid "Who logs in"
-msgstr ""
+msgstr "Chi accede"
 
-#, fuzzy
-#| msgid "Can manage cycles"
 msgid "What a cycle is"
-msgstr "Può gestire i cicli"
+msgstr "Che cos’è un ciclo"
 
-#, fuzzy
-#| msgid "Written feedback"
 msgid "Who gives feedback"
-msgstr "Feedback scritto"
+msgstr "Chi fornisce feedback"
 
 msgid "From start to report"
-msgstr ""
+msgstr "Dall’avvio al report"
 
-#, fuzzy
-#| msgid "report"
 msgid "The report"
-msgstr "report"
+msgstr "Il report"
 
 msgid "Who can do what"
-msgstr ""
+msgstr "Chi può fare cosa"
 
 msgid "Who sees what"
-msgstr ""
+msgstr "Chi vede cosa"
 
-#, fuzzy
-#| msgid "Find a person"
 msgid "When a person leaves"
-msgstr "Trova una persona"
+msgstr "Quando una persona lascia l’organizzazione"
 
 msgid "What a cycle costs"
-msgstr ""
+msgstr "Quanto costa un ciclo"
 
 msgid "Few people log in to Blik. All other people get a link."
-msgstr ""
+msgstr "Poche persone accedono a Blik. Tutte le altre ricevono un link."
 
-#, fuzzy
-#| msgid "Team Members"
 msgid "Team members log in"
-msgstr "Membri del team"
+msgstr "I membri del team accedono"
 
 #, python-format
 msgid "Admins and managers. They run cycles and read reports. Invite them on <a href=\"%(team_url)s\">Organization → Team</a>."
-msgstr ""
+msgstr "Amministratori e responsabili. Gestiscono i cicli e leggono i report. Invitali in <a href=\"%(team_url)s\">Organizzazione → Team</a>."
 
-#, fuzzy
-#| msgid "Nothing happens until the reviewers get the link."
 msgid "Reviewees and reviewers get a link"
-msgstr "Non succede nulla finché i valutatori non ricevono il link."
+msgstr "Le persone valutate e i valutatori ricevono un link"
 
 #, python-format
 msgid "A reviewee gets feedback. Reviewers give it. They need no account. Add reviewees on the <a href=\"%(reviewees_url)s\">Reviewees</a> page."
-msgstr ""
+msgstr "Una persona valutata riceve feedback. I valutatori lo forniscono. Non hanno bisogno di un account. Aggiungi le persone valutate nella pagina <a href=\"%(reviewees_url)s\">Persone valutate</a>."
 
 msgid "One person can be both. The email address connects the account and the reviewee."
-msgstr ""
+msgstr "Una persona può essere entrambe le cose. L’indirizzo e-mail collega l’account alla persona valutata."
 
 msgid "A cycle is one round of feedback about one person."
-msgstr ""
+msgstr "Un ciclo è un round di feedback relativo a una persona."
 
 msgid "Example: a cycle for Anna."
-msgstr ""
+msgstr "Esempio: un ciclo per Anna."
 
 msgid "You"
 msgstr "Tu"
 
-#, fuzzy
-#| msgid "Start a test cycle"
 msgid "You start the cycle"
-msgstr "Avvia un ciclo di test"
+msgstr "Avvii il ciclo"
 
-#, fuzzy
-#| msgid "Choose a questionnaire and invite reviewers"
 msgid "You choose a questionnaire and the reviewers of Anna."
-msgstr "Scegli un questionario e invita i valutatori"
+msgstr "Scegli un questionario e i valutatori di Anna."
 
 msgid "Anna in the middle. Her manager, her peers and her direct reports are around her."
-msgstr ""
+msgstr "Anna è al centro. Il suo responsabile, i suoi pari e i suoi collaboratori diretti sono intorno a lei."
 
-#, fuzzy
-#| msgid "Manager"
 msgid "manager"
-msgstr "Manager"
+msgstr "responsabile"
 
-#, fuzzy
-#| msgid "Peers"
 msgid "peers"
-msgstr "Colleghi"
+msgstr "pari"
 
-#, fuzzy
-#| msgid "Direct reports"
 msgid "direct reports"
-msgstr "Collaboratori diretti"
+msgstr "collaboratori diretti"
 
-#, fuzzy
-#| msgid "No reviewers yet"
 msgid "Her reviewers answer"
-msgstr "Nessun valutatore ancora"
+msgstr "I suoi valutatori rispondono"
 
 msgid "Each one gets a link. Anna never sees a name with an answer."
-msgstr ""
+msgstr "Ognuno riceve un link. Anna non vede mai un nome associato a una risposta."
 
-#, fuzzy
-#| msgid "Open the report"
 msgid "Anna gets a report"
-msgstr "Apri il rapporto"
+msgstr "Anna riceve un report"
 
 msgid "Blik sends it to her by email. The cycle is complete."
-msgstr ""
+msgstr "Blik glielo invia via e-mail. Il ciclo è completato."
 
 msgid "Feedback comes from up to four groups. You choose the groups for each cycle."
-msgstr ""
+msgstr "Il feedback proviene da un massimo di quattro gruppi. Scegli i gruppi per ogni ciclo."
 
-#, fuzzy
-#| msgid "The reviewee rates themselves"
 msgid "The reviewee answers the same questions about themselves."
-msgstr "La persona valutata effettua la propria autovalutazione"
+msgstr "La persona valutata risponde alle stesse domande su se stessa."
 
-#, fuzzy
-#| msgid "The complete review content"
 msgid "The person the reviewee reports to."
-msgstr "Il contenuto completo della recensione"
+msgstr "La persona a cui riporta la persona valutata."
 
-#, fuzzy
-#| msgid "Colleagues at the same level"
 msgid "Colleagues at the same level."
-msgstr "Colleghi allo stesso livello"
+msgstr "Colleghi allo stesso livello."
 
-#, fuzzy
-#| msgid "The complete review content"
 msgid "The people the reviewee manages."
-msgstr "Il contenuto completo della recensione"
+msgstr "Le persone gestite dalla persona valutata."
 
 msgid "There are two ways to ask reviewers. You can use both in one cycle."
-msgstr ""
+msgstr "Esistono due modi per coinvolgere i valutatori. Puoi utilizzarli entrambi nello stesso ciclo."
 
-#, fuzzy
-#| msgid "email"
 msgid "By email"
-msgstr "E-mail"
+msgstr "Via e-mail"
 
 msgid "You give the email addresses. Blik sends each reviewer a link, and a reminder when they do not answer. The cycle closes when the last one has answered."
-msgstr ""
+msgstr "Fornisci gli indirizzi e-mail. Blik invia un link a ogni valutatore e un promemoria in caso di mancata risposta. Il ciclo si chiude quando risponde l’ultimo valutatore."
 
-#, fuzzy
-#| msgid "Your links to share"
 msgid "With a link you share"
-msgstr "I tuoi link da condividere"
+msgstr "Con un link che condividi"
 
 msgid "Each group has a link. You or the reviewee send it to as many people as you want. Blik does not know who has the link, so you close the cycle yourself."
-msgstr ""
+msgstr "Ogni gruppo ha un link. Tu o la persona valutata potete inviarlo a tutte le persone che desiderate. Blik non sa chi dispone del link, quindi devi chiudere il ciclo manualmente."
 
 msgid "Five steps from start to report. You do three of them."
-msgstr ""
+msgstr "Cinque passaggi dall’avvio al report. Tre spettano a te."
 
-#, fuzzy
-#| msgid "Find people, follow their feedback, and plan the next review."
 msgid "The people who get feedback, on the Reviewees page."
-msgstr "Trova le persone, monitora i loro feedback e pianifica la prossima valutazione."
+msgstr "Le persone che ricevono feedback, nella pagina Persone valutate."
 
-#, fuzzy
-#| msgid "Choose a questionnaire and invite reviewers"
 msgid "One person, one questionnaire, and the reviewers."
-msgstr "Scegli un questionario e invita i valutatori"
+msgstr "Una persona, un questionario e i valutatori."
 
-#, fuzzy
-#| msgid "Reviewer Name"
 msgid "Reviewers answer"
-msgstr "Nome valutatore"
+msgstr "I valutatori rispondono"
 
 msgid "Blik sends each reviewer a link and reminds those who have not answered."
-msgstr ""
+msgstr "Blik invia un link a ogni valutatore e ricorda di rispondere a chi non lo ha ancora fatto."
 
-#, fuzzy
-#| msgid "Review cycle access"
 msgid "The cycle closes"
-msgstr "Accesso al ciclo di valutazione"
+msgstr "Il ciclo si chiude"
 
 msgid "You close it when you expect no more answers. It closes by itself when all reviewers invited by email have answered."
-msgstr ""
+msgstr "Lo chiudi quando non prevedi altre risposte. Si chiude automaticamente quando tutti i valutatori invitati via e-mail hanno risposto."
 
 #, python-format
 msgid "Blik makes the report and sends it to the person. A group with fewer than %(counter)s answer stays hidden."
 msgid_plural "Blik makes the report and sends it to the person. A group with fewer than %(counter)s answers stays hidden."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Blik crea il report e lo invia alla persona. Un gruppo con meno di %(counter)s risposta rimane nascosto."
+msgstr[1] "Blik crea il report e lo invia alla persona. Un gruppo con meno di %(counter)s risposte rimane nascosto."
 
 msgid "The report shows how others see a person, next to how that person sees themselves."
-msgstr ""
+msgstr "Il report confronta il modo in cui gli altri vedono una persona con il modo in cui la persona vede se stessa."
 
 msgid "Scores"
-msgstr ""
+msgstr "Punteggi"
 
 msgid "For each section of the questionnaire: the average of each group of reviewers."
-msgstr ""
+msgstr "Per ogni sezione del questionario: la media di ogni gruppo di valutatori."
 
-#, fuzzy
-#| msgid "Self vs others"
 msgid "Self and others"
-msgstr "Sé contro altri"
+msgstr "Sé e gli altri"
 
 msgid "Where the person rates themselves higher or lower than the others do. A good start for a conversation."
-msgstr ""
+msgstr "Dove la persona si valuta più o meno positivamente rispetto agli altri. Un buon punto di partenza per una conversazione."
 
 msgid "The comments of the reviewers, per group and without names."
-msgstr ""
+msgstr "I commenti dei valutatori, suddivisi per gruppo e senza nomi."
 
-#, fuzzy
-#| msgid "Skill level"
 msgid "Skill level and agency"
-msgstr "Livello di competenza"
+msgstr "Livello di competenza e autonomia"
 
 #, python-format
 msgid "Some questionnaires also place the person on two scales: the skill level, from novice to expert (the <a href=\"%(dreyfus_url)s\" target=\"_blank\" rel=\"noopener\">Dreyfus model</a>), and the <a href=\"%(agency_url)s\" target=\"_blank\" rel=\"noopener\">level of agency</a>: how much a person acts on their own initiative. The report then gives steps to the next level."
-msgstr ""
+msgstr "Alcuni questionari posizionano inoltre la persona su due scale: il livello di competenza, da principiante a esperto (il <a href=\"%(dreyfus_url)s\" target=\"_blank\" rel=\"noopener\">modello di Dreyfus</a>), e il <a href=\"%(agency_url)s\" target=\"_blank\" rel=\"noopener\">livello di autonomia</a>, che indica quanto una persona agisce di propria iniziativa. Il report suggerisce quindi i passaggi per raggiungere il livello successivo."
 
 msgid "When a cycle closes, Blik makes the report. The reviewee gets a link by email. A PDF is also available."
-msgstr ""
+msgstr "Quando un ciclo si chiude, Blik crea il report. La persona valutata riceve un link via e-mail. È disponibile anche un PDF."
 
 msgid "An account starts as a member. A role or a permission adds to that."
-msgstr ""
+msgstr "Un account inizia come membro. Un ruolo o un’autorizzazione aggiunge ulteriori permessi."
 
-#, fuzzy
-#| msgid "Feedback Report"
 msgid "Own feedback and report"
-msgstr "Rapporto di feedback"
+msgstr "Il proprio feedback e report"
 
-#, fuzzy
-#| msgid "Report Not Ready"
 msgid "Reports of their team"
-msgstr "Rapporto Non Pronto"
+msgstr "Report del proprio team"
 
-#, fuzzy
-#| msgid "Can create review cycles for others"
 msgid "Create and run cycles for their team"
-msgstr "Può creare cicli di valutazione per altri"
+msgstr "Creare e gestire cicli per il proprio team"
 
-#, fuzzy
-#| msgid "All reports"
 msgid "All cycles and reports"
-msgstr "Tutti i rapporti"
+msgstr "Tutti i cicli e i report"
 
-#, fuzzy
-#| msgid "People, review cycles, questionnaires, feedback and reports"
 msgid "People, questionnaires, team and settings"
-msgstr "Persone, cicli di valutazione, questionari, feedback e report"
+msgstr "Persone, questionari, team e impostazioni"
 
 msgid "Member"
 msgstr "Membro"
 
-#, fuzzy
-#| msgid "Find a person who is not in a unit"
 msgid "Each person with an account"
-msgstr "Trova una persona che non è in nessuna unità"
+msgstr "Ogni persona con un account"
 
 msgid "Yes"
-msgstr ""
+msgstr "Sì"
 
-#, fuzzy
-#| msgctxt "weight level"
-#| msgid "None"
 msgid "No"
-msgstr "Nessuna"
+msgstr "No"
 
 msgid "Member who manages a unit"
-msgstr ""
+msgstr "Membro che gestisce un’unità"
 
 msgid "From the org chart"
-msgstr ""
+msgstr "Dall’organigramma"
 
-#, fuzzy
-#| msgid "Can create review cycles for others"
 msgid "With “Can create review cycles for others”"
-msgstr "Può creare cicli di valutazione per altri"
+msgstr "Con «Può creare cicli di valutazione per altri»"
 
-#, fuzzy
-#| msgid "You do not have permission to manage organization members."
 msgid "A permission on Organization → Team"
-msgstr "Non hai il permesso di gestire i membri dell’organizzazione."
+msgstr "Un’autorizzazione in Organizzazione → Team"
 
-#, fuzzy
-#| msgid "Can view all reports and cycles"
 msgid "With “Can view all reports and cycles”"
-msgstr "Può visualizzare tutti i report e i cicli"
+msgstr "Con «Può visualizzare tutti i report e i cicli»"
 
 msgid "Organization Admin"
 msgstr "Amministrazione dell'organizzazione"
 
-#, fuzzy
-#| msgid "Organization Name"
 msgid "A role on Organization → Team"
-msgstr "Nome dell'organizzazione"
+msgstr "Un ruolo in Organizzazione → Team"
 
 msgid "A person who only gets or gives feedback is not in this table: that person needs no account."
-msgstr ""
+msgstr "Una persona che riceve o fornisce soltanto feedback non compare in questa tabella: non ha bisogno di un account."
 
 #, python-format
 msgid "API access is a separate permission on <a href=\"%(team_url)s\">Organization → Team</a>. Without it, a person sees nothing about the API in Blik."
-msgstr ""
+msgstr "L’accesso all’API è un’autorizzazione separata in <a href=\"%(team_url)s\">Organizzazione → Team</a>. Senza questa autorizzazione, la persona non vede alcun riferimento all’API in Blik."
 
 msgid "All feedback is anonymous. Nobody can see who gave which answer."
 msgstr "Tutti i feedback sono anonimi. Nessuno può vedere chi ha dato quale risposta."
 
-#, fuzzy
-#| msgid "reviewee"
 msgid "The reviewee"
-msgstr "persona valutata"
+msgstr "La persona valutata"
 
 msgid "Sees the report. It shows the answers of each group together. No name is with an answer."
-msgstr ""
+msgstr "Visualizza il report. Le risposte di ogni gruppo sono mostrate insieme. Nessun nome è associato a una risposta."
 
-#, fuzzy
-#| msgid "Admin"
 msgid "An admin"
-msgstr "Amministrazione"
+msgstr "Un amministratore"
 
 msgid "Sees which invited email has answered. Never what that person answered."
-msgstr ""
+msgstr "Vede quali indirizzi e-mail invitati hanno risposto, ma mai cosa ha risposto la persona."
 
-#, fuzzy, python-format
-#| msgid "Viewed %(counter)s time"
-#| msgid_plural "Viewed %(counter)s times"
+#, python-format
 msgid "Fewer than %(counter)s answer: hidden"
 msgid_plural "Fewer than %(counter)s answers: hidden"
-msgstr[0] "Visualizzato %(counter)s volta"
-msgstr[1] "Visualizzato %(counter)s volte"
+msgstr[0] "Meno di %(counter)s risposta: nascosto"
+msgstr[1] "Meno di %(counter)s risposte: nascosto"
 
 #, python-format
 msgid "With few answers it is easy to guess who wrote what. So the report shows peers and direct reports only from %(counter)s answer."
 msgid_plural "With few answers it is easy to guess who wrote what. So the report shows peers and direct reports only from %(counter)s answers."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Con poche risposte è facile capire chi ha scritto cosa. Il report mostra quindi pari e collaboratori diretti solo a partire da %(counter)s risposta."
+msgstr[1] "Con poche risposte è facile capire chi ha scritto cosa. Il report mostra quindi pari e collaboratori diretti solo a partire da %(counter)s risposte."
 
 #, python-format
 msgid "You change this number on <a href=\"%(settings_url)s\">Organization → Settings</a>, under Report Settings."
-msgstr ""
+msgstr "Puoi modificare questo numero in <a href=\"%(settings_url)s\">Organizzazione → Impostazioni</a>, nella sezione Impostazioni report."
 
-#, fuzzy
-#| msgid "Organization Admins always have this."
 msgid "An organization admin can change this number."
-msgstr "Gli amministratori organizzativi hanno sempre questo."
+msgstr "Un amministratore dell’organizzazione può modificare questo numero."
 
 msgid "A lower number shows more feedback, but reviewers are easier to guess."
-msgstr ""
+msgstr "Un numero più basso mostra più feedback, ma rende più facile identificare i valutatori."
 
 msgid "The answers of the manager and the self-assessment are always in the report, when the cycle has them: there is only one of each."
-msgstr ""
+msgstr "Le risposte del responsabile e dell’autovalutazione sono sempre incluse nel report quando il ciclo le prevede: ce n’è una sola per ciascuna."
 
 msgid "A person who leaves is deactivated, not deleted. Their feedback and their reports stay."
-msgstr ""
+msgstr "Una persona che lascia l’organizzazione viene disattivata, non eliminata. Il feedback fornito e i suoi report vengono conservati."
 
-#, fuzzy
-#| msgid "Reactivate"
 msgid "How to deactivate"
-msgstr "Riattivazione"
+msgstr "Come disattivare"
 
 #, python-format
 msgid "On the <a href=\"%(reviewees_url)s\">Reviewees</a> page, “Delete” deactivates a person. A CSV import of the org chart deactivates the people who are not in the file, unless you keep them. It never deactivates an admin."
-msgstr ""
+msgstr "Nella pagina <a href=\"%(reviewees_url)s\">Persone valutate</a>, «Elimina» disattiva una persona. Un’importazione CSV dell’organigramma disattiva le persone non presenti nel file, a meno che tu non scelga di mantenerle. Non disattiva mai un amministratore."
 
 msgid "An organization admin deactivates a person on the Reviewees page, or with a CSV import of the org chart."
-msgstr ""
+msgstr "Un amministratore dell’organizzazione disattiva una persona nella pagina Persone valutate oppure tramite un’importazione CSV dell’organigramma."
 
 msgid "What stays"
-msgstr ""
+msgstr "Cosa rimane"
 
 msgid "Nothing is deleted. The feedback the person gave still counts in the reports of other people. Their own cycles and reports stay too."
-msgstr ""
+msgstr "Non viene eliminato nulla. Il feedback fornito dalla persona continua a essere conteggiato nei report delle altre persone. Anche i suoi cicli e report vengono conservati."
 
 msgid "What stops"
-msgstr ""
+msgstr "Cosa si interrompe"
 
 msgid "The person gets no new cycles. Blik does not add them as a reviewer to a new cycle. An invitation that is already open stays open."
-msgstr ""
+msgstr "La persona non riceve nuovi cicli. Blik non la aggiunge come valutatore a nuovi cicli. Un invito già aperto rimane aperto."
 
-#, fuzzy
-#| msgid "View the cycle"
 msgid "Where their cycles are"
-msgstr "Guarda il ciclo"
+msgstr "Dove si trovano i suoi cicli"
 
 #, python-format
 msgid "The dashboard and the list of cycles leave them out. On the <a href=\"%(cycles_url)s\">Cycles</a> page, “Show deactivated people” brings them back."
-msgstr ""
+msgstr "La dashboard e l’elenco dei cicli non mostrano queste persone. Nella pagina <a href=\"%(cycles_url)s\">Cicli</a>, «Mostra persone disattivate» le rende nuovamente visibili."
 
 msgid "To make a person active again, add them again with the same email address, or import a file that has them."
-msgstr ""
+msgstr "Per riattivare una persona, aggiungila nuovamente con lo stesso indirizzo e-mail oppure importa un file che la contenga."
 
-#, fuzzy
-#| msgid "One credit is one reviewee with one questionnaire."
 msgid "A cycle for one reviewee with one questionnaire costs one credit. Reviewers are free."
-msgstr "Un credito è un valutato con un questionario."
+msgstr "Un ciclo per una persona valutata con un questionario costa un credito. I valutatori sono gratuiti."
 
-#, fuzzy
-#| msgid "Buy credits"
 msgid "Credits"
-msgstr "Acquista crediti"
+msgstr "Crediti"
 
 #, python-format
 msgid "Credits come in packs of %(count)s and do not expire. A person who is skipped in a bulk run costs no credit."
-msgstr ""
+msgstr "I crediti sono disponibili in pacchetti da %(count)s e non scadono. Una persona ignorata durante una creazione in massa non utilizza alcun credito."
 
 msgid "Subscription"
 msgstr "Abbonamento"
 
 msgid "With a subscription you do not use credits. You can run as many cycles as you want, for the number of reviewees in your plan."
-msgstr ""
+msgstr "Con un abbonamento non utilizzi crediti. Puoi eseguire tutti i cicli che desideri entro il numero di persone valutate previsto dal tuo piano."
 
-#, fuzzy
-#| msgid "Your organization was deleted"
 msgid "Your organization now"
-msgstr "La tua organizzazione è stata cancellata"
+msgstr "La tua organizzazione ora"
 
-#, fuzzy, python-format
-#| msgid "Switch to %(name)s: €%(price)s/month, up to %(max)s reviewees"
+#, python-format
 msgid "Subscription %(plan)s: %(current)s of %(max)s reviewees."
-msgstr "Passa a %(name)s: €%(price)s/mese, fino a %(max)s persone valutate"
+msgstr "Abbonamento %(plan)s: %(current)s persone valutate su %(max)s."
 
-#, fuzzy
-#| msgid "Your subscription is not active. Please update your payment information."
 msgid "The subscription is not active. New cycles are not possible."
-msgstr "Il tuo abbonamento non è attivo. Aggiorna le informazioni di pagamento."
+msgstr "L’abbonamento non è attivo. Non è possibile creare nuovi cicli."
 
-#, fuzzy, python-format
-#| msgid "%(count)s credits left"
+#, python-format
 msgid "%(counter)s credit left."
 msgid_plural "%(counter)s credits left."
-msgstr[0] "%(count)s crediti rimanenti"
-msgstr[1] "%(count)s crediti rimanenti"
+msgstr[0] "%(counter)s credito rimanente."
+msgstr[1] "%(counter)s crediti rimanenti."
 
 #, python-format
 msgid "You find the prices and your invoices on <a href=\"%(billing_url)s\">Organization → Billing</a>."
-msgstr ""
+msgstr "Trovi i prezzi e le fatture in <a href=\"%(billing_url)s\">Organizzazione → Fatturazione</a>."
 
 msgid "Next"
 msgstr "Prossimo"
@@ -5270,117 +5005,98 @@ msgstr "Invia recensione"
 
 #, python-format
 msgid "Advice for: \"%(text)s\""
-msgstr ""
+msgstr "Suggerimenti per: «%(text)s»"
 
-#, fuzzy
-#| msgid "How It Works"
 msgid "How advice works"
-msgstr "Come funziona"
+msgstr "Come funzionano i suggerimenti"
 
 msgid "Show advice when the score is below"
-msgstr ""
+msgstr "Mostra i suggerimenti quando il punteggio è inferiore a"
 
-#, fuzzy
-#| msgid "Rating scale: 1 to 5"
 msgid "(scale of 1 to 5)"
-msgstr "Scala di valutazione: da 1 a 5"
+msgstr "(scala da 1 a 5)"
 
 msgid "One number for all advice of this question. With 3, the advice shows for a score of 2.9 and not for a score of 3."
-msgstr ""
+msgstr "Un’unica soglia per tutti i suggerimenti di questa domanda. Con 3, il suggerimento viene mostrato per un punteggio di 2,9 ma non per un punteggio di 3."
 
 msgid "Stage"
-msgstr ""
+msgstr "Fase"
 
-#, fuzzy
-#| msgid "Review the report"
 msgid "Advice the report gives"
-msgstr "Esamina il rapporto"
+msgstr "Suggerimenti forniti dal report"
 
-#, fuzzy
-#| msgid "Add Review"
 msgid "Add advice"
-msgstr "Aggiungi recensione"
+msgstr "Aggiungi suggerimento"
 
-#, fuzzy
-#| msgid "Try again"
 msgid "Try it"
-msgstr "Riprova"
+msgstr "Prova"
 
-#, fuzzy
-#| msgid "Start the next round"
 msgid "Stage of the person"
-msgstr "Inizio del turno successivo"
+msgstr "Fase della persona"
 
-#, fuzzy
-#| msgid "Delete this question?"
 msgid "Score of this question"
-msgstr "Cancella questa domanda?"
+msgstr "Punteggio di questa domanda"
 
 msgid "Write a score from 1 to 5 to try it."
-msgstr ""
+msgstr "Inserisci un punteggio da 1 a 5 per provarlo."
 
 msgid "Done"
 msgstr "Fatto"
 
 msgid "Advice is a tip for the person who gets the report. The report shows it only when reviewers give this question a low score."
-msgstr ""
+msgstr "Un suggerimento è un consiglio per la persona che riceve il report. Il report lo mostra solo quando i valutatori attribuiscono un punteggio basso a questa domanda."
 
 msgid "Where it shows"
-msgstr ""
+msgstr "Dove viene mostrato"
 
 msgid "In the report, in the part \"Skill level\", under \"Action Items\". So advice shows only in a report that has a skill level."
-msgstr ""
+msgstr "Nel report, nella sezione «Livello di competenza», sotto «Azioni». I suggerimenti vengono quindi mostrati solo nei report che includono un livello di competenza."
 
 msgid "How to write it"
-msgstr ""
+msgstr "Come scriverlo"
 
 msgid "Write to the person who reads the report, as one thing to do. Example: \"Ask a colleague to read your next proposal before you send it.\""
-msgstr ""
+msgstr "Rivolgiti direttamente alla persona che legge il report proponendo un’azione concreta. Esempio: «Chiedi a un collega di rileggere la tua prossima proposta prima di inviarla»."
 
 msgid "Keep it short: one sentence."
-msgstr ""
+msgstr "Mantienilo breve: una sola frase."
 
-#, fuzzy, python-brace-format
-#| msgid "{name} stands for the first name of the person reviewed."
+#, python-brace-format
 msgid "You can use {name} for the first name of the person."
-msgstr "{name} sta per il nome di battesimo della persona esaminata."
+msgstr "Puoi usare {name} per inserire il nome della persona."
 
-#, fuzzy
-#| msgid "Open the report"
 msgid "When the report shows it"
-msgstr "Apri il rapporto"
+msgstr "Quando il report lo mostra"
 
 msgid "The score of this question is the average of what the others answered, on a scale of 1 to 5. The own answer of the person does not count."
-msgstr ""
+msgstr "Il punteggio di questa domanda è la media delle risposte degli altri, su una scala da 1 a 5. La risposta della persona stessa non viene conteggiata."
 
 msgid "The report shows the advice when that score is below the number you choose for this question. With 3, the advice shows for a score of 2.9 and not for a score of 3."
-msgstr ""
+msgstr "Il report mostra il suggerimento quando il punteggio è inferiore alla soglia scelta per questa domanda. Con 3, il suggerimento viene mostrato per 2,9 ma non per 3."
 
 msgid "Every answer type counts on the scale of 1 to 5 here, also a slider from 1 to 10."
-msgstr ""
+msgstr "Qui ogni tipo di risposta viene riportato su una scala da 1 a 5, incluso un cursore da 1 a 10."
 
 msgid "Advice per stage"
-msgstr ""
+msgstr "Suggerimenti per fase"
 
 msgid "Advice in the row \"Every stage\" goes to every person. Advice in the row of a stage, for example Novice, goes only to a person at that stage."
-msgstr ""
+msgstr "I suggerimenti nella riga «Tutte le fasi» vengono mostrati a tutti. I suggerimenti nella riga di una fase specifica, ad esempio Principiante, vengono mostrati solo alle persone in quella fase."
 
 msgid "A person gets the advice of \"Every stage\" and the advice of their own stage."
-msgstr ""
+msgstr "Una persona riceve i suggerimenti di «Tutte le fasi» e quelli della propria fase."
 
 msgid "To move advice to another stage, drag it by its handle to that row. Or choose the stage in \"Move to...\"."
-msgstr ""
+msgstr "Per spostare un suggerimento in un’altra fase, trascinalo tramite la maniglia nella riga corrispondente oppure scegli la fase in «Sposta in...»."
 
 msgid "Pay attention"
-msgstr ""
+msgstr "Presta attenzione"
 
 msgid "The report has room for three lines under \"Action Items\". With advice on many questions, only the first ones show. So give advice for the questions that matter most, not for every question."
-msgstr ""
+msgstr "Il report dispone di tre righe sotto «Azioni». Se molte domande hanno suggerimenti, vengono mostrati solo i primi. Inserisci quindi suggerimenti per le domande più importanti, non per tutte."
 
-#, fuzzy
-#| msgid "The language the questionnaire is written in. Translations into other languages are made from its texts."
 msgid "Advice is a text of the questionnaire: it is translated on the language tabs, like the questions."
-msgstr "La lingua in cui è scritto il questionario. Dalle sue traduzioni in altre lingue vengono effettuate dai suoi testi."
+msgstr "I suggerimenti fanno parte del testo del questionario e vengono tradotti nelle schede delle lingue, come le domande."
 
 msgid "Close"
 msgstr "Chiudi"
@@ -5389,117 +5105,97 @@ msgid "Drag to move"
 msgstr "Resistenza per muoversi"
 
 msgid "Ask a senior colleague to review your next proposal"
-msgstr ""
+msgstr "Chiedi a un collega esperto di rivedere la tua prossima proposta"
 
 msgid "Move this advice to another stage"
-msgstr ""
+msgstr "Sposta questo suggerimento in un’altra fase"
 
-#, fuzzy
-#| msgid "Move down"
 msgid "Move to..."
-msgstr "Scenditi"
+msgstr "Sposta in..."
 
 msgid "Remove this advice"
-msgstr ""
+msgstr "Rimuovi questo suggerimento"
 
-#, fuzzy
-#| msgid "There are no pending reviews for this cycle."
 msgid "There is no advice for this stage yet."
-msgstr "Non ci sono revisioni in sospeso per questo ciclo."
+msgstr "Non ci sono ancora suggerimenti per questa fase."
 
 msgid "With this score the report gives no advice for this question."
-msgstr ""
+msgstr "Con questo punteggio il report non fornisce alcun suggerimento per questa domanda."
 
 #, python-format
 msgid "A person at the stage %(stage)s with a score of %(score)s reads:"
-msgstr ""
+msgstr "Una persona nella fase %(stage)s con un punteggio di %(score)s legge:"
 
-#, fuzzy, python-format
-#| msgid "%(count)s of %(max)s"
+#, python-format
 msgid "counts as %(score)s"
-msgstr "%(count)s di %(max)s"
+msgstr "conta come %(score)s"
 
-#, fuzzy
-#| msgid "Remove option"
 msgid "Remove this answer"
-msgstr "Opzione di rimozione"
+msgstr "Rimuovi questa risposta"
 
 msgid "Offer \"Did not observe\" in every question with a score"
-msgstr ""
+msgstr "Proponi «Non osservato» in ogni domanda con un punteggio"
 
-#, fuzzy
-#| msgid "No questions in this section yet."
 msgid "Now some questions offer it and others do not."
-msgstr "Nessuna domanda in questa sezione per ora."
+msgstr "Al momento alcune domande lo propongono e altre no."
 
 msgid "Sets all questions at once. You can still change one question afterwards."
-msgstr ""
+msgstr "Configura tutte le domande contemporaneamente. Puoi comunque modificare una singola domanda in seguito."
 
-#, fuzzy, python-format
-#| msgid "Stages (optional)"
+#, python-format
 msgid "%(language)s (original)"
-msgstr "Fasi (opzionali)"
+msgstr "%(language)s (originale)"
 
-#, fuzzy, python-format
-#| msgid "%(counter)s text missing"
-#| msgid_plural "%(counter)s texts missing"
+#, python-format
 msgid "%(counter)s text is missing or outdated"
 msgid_plural "%(counter)s texts are missing or outdated"
-msgstr[0] "%(counter)s testo mancante"
-msgstr[1] "%(counter)s messaggi mancanti"
+msgstr[0] "%(counter)s testo è mancante o non aggiornato"
+msgstr[1] "%(counter)s testi sono mancanti o non aggiornati"
 
-#, fuzzy, python-format
-#| msgid "%(counter)s review cycle is still open."
-#| msgid_plural "%(counter)s review cycles are still open."
+#, python-format
 msgid "%(counter)s reviewer already answered this question."
 msgid_plural "%(counter)s reviewers already answered this question."
-msgstr[0] "%(counter)s ciclo di revisione è ancora aperto."
-msgstr[1] "%(counter)s cicli di revisione sono ancora aperti."
+msgstr[0] "%(counter)s valutatore ha già risposto a questa domanda."
+msgstr[1] "%(counter)s valutatori hanno già risposto a questa domanda."
 
 msgid "With another answer type, their answers no longer count in reports."
-msgstr ""
+msgstr "Con un altro tipo di risposta, le loro risposte non vengono più conteggiate nei report."
 
-#, fuzzy
-#| msgid "The questions could not be loaded. Please try again."
 msgid "This question cannot become a Score again."
-msgstr "Le domande non potevano essere caricate. Riprova."
+msgstr "Questa domanda non può più diventare una domanda con punteggio."
 
-#, fuzzy
-#| msgid "The questions could not be loaded. Please try again."
 msgid "This question cannot become a Slider again."
-msgstr "Le domande non potevano essere caricate. Riprova."
+msgstr "Questa domanda non può più diventare un cursore."
 
 #, python-format
 msgid "The translations of its answers (%(languages)s) are removed."
-msgstr ""
+msgstr "Le traduzioni delle risposte (%(languages)s) vengono rimosse."
 
 msgid "Change the answer type"
-msgstr ""
+msgstr "Cambia il tipo di risposta"
 
 msgid "Keep \"<span data-fill=\"type\"></span>\""
-msgstr ""
+msgstr "Mantieni «<span data-fill=\"type\"></span>»"
 
 msgid "Reviewers who picked \"<span data-fill=\"label\"></span>\" stay in the report, but that answer no longer counts."
-msgstr ""
+msgstr "I valutatori che hanno scelto «<span data-fill=\"label\"></span>» rimangono nel report, ma questa risposta non viene più conteggiata."
 
 #, python-format
 msgid "Its translation is removed, if it has one (%(languages)s)."
-msgstr ""
+msgstr "La relativa traduzione viene rimossa, se presente (%(languages)s)."
 
-#, fuzzy
-#| msgid "Select one answer"
 msgid "Remove the answer"
-msgstr "Seleziona una risposta"
+msgstr "Rimuovi la risposta"
 
 msgid "Keep it"
-msgstr ""
+msgstr "Mantienila"
 
 #, python-format
 msgid "The options above <span data-fill=\"count\"></span> are removed, with their translations (%(languages)s)."
-msgstr ""
+msgstr "Le opzioni oltre <span data-fill=\"count\"></span> vengono rimosse insieme alle relative traduzioni (%(languages)s)."
 
 msgid "Change the number"
-msgstr ""
+msgstr "Cambia il numero"
 
 msgid "Delete this question?"
 msgstr "Cancella questa domanda?"
@@ -5507,492 +5203,408 @@ msgstr "Cancella questa domanda?"
 #, python-format
 msgid "%(counter)s reviewer already answered it. That answer is deleted with it."
 msgid_plural "%(counter)s reviewers already answered it. Their answers are deleted with it."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%(counter)s valutatore ha già risposto. Anche questa risposta verrà eliminata."
+msgstr[1] "%(counter)s valutatori hanno già risposto. Anche le loro risposte verranno eliminate."
 
-#, fuzzy
-#| msgid "Delete this question?"
 msgid "Delete the question"
-msgstr "Cancella questa domanda?"
+msgstr "Elimina la domanda"
 
 msgid "You can change the texts. The page asks you first before a change that makes their answers unusable."
-msgstr ""
+msgstr "Puoi modificare i testi. La pagina ti chiede prima conferma per una modifica che renderebbe inutilizzabili le risposte esistenti."
 
 #, python-format
 msgid "Translated into %(languages)s. When you change a text here, its translation is marked as outdated, so the translator sees it."
-msgstr ""
+msgstr "Tradotto in %(languages)s. Quando modifichi un testo qui, la traduzione viene contrassegnata come non aggiornata, in modo che il traduttore possa individuarla."
 
 #, python-brace-format
 msgid "How well does {name} ...?"
-msgstr ""
+msgstr "Quanto bene {name} ...?"
 
 msgid "Insert the person's name"
-msgstr ""
+msgstr "Inserisci il nome della persona"
 
-#, fuzzy
-#| msgid "Reviewer:"
 msgid "Reviewers read:"
-msgstr "valutatore:"
+msgstr "I valutatori leggono:"
 
 msgid "Tip: a question with the name reads better than \"this person\". Reviewers then see \"Alex\"."
-msgstr ""
+msgstr "Suggerimento: una domanda con il nome è più naturale di «questa persona». I valutatori vedranno, ad esempio, «Alex»."
 
 msgid "Reviewers already answered this question, so it cannot become a Score or a Slider. Add a new question for that."
-msgstr ""
+msgstr "I valutatori hanno già risposto a questa domanda, quindi non può diventare una domanda con punteggio né un cursore. Aggiungi una nuova domanda."
 
 msgid "Reviewers already answered this question, so it cannot become a Slider. Add a new question for that."
-msgstr ""
+msgstr "I valutatori hanno già risposto a questa domanda, quindi non può diventare un cursore. Aggiungi una nuova domanda."
 
 msgid "Reviewers already answered this question, so it cannot become a Score. Add a new question for that."
-msgstr ""
+msgstr "I valutatori hanno già risposto a questa domanda, quindi non può diventare una domanda con punteggio. Aggiungi una nuova domanda."
 
-#, fuzzy
-#| msgid "Reviewer Name"
 msgid "Reviewers pick a number."
-msgstr "Nome valutatore"
+msgstr "I valutatori scelgono un numero."
 
 msgid "Reviewers pick one answer in words, from low to high."
-msgstr ""
+msgstr "I valutatori scelgono una risposta espressa a parole, dalla più bassa alla più alta."
 
-#, fuzzy
-#| msgid "Reviewer token not found."
 msgid "Reviewers type their answer."
-msgstr "Token valutatore non trovato."
+msgstr "I valutatori digitano la propria risposta."
 
 msgid "Reviewers pick one answer from a list."
-msgstr ""
+msgstr "I valutatori scelgono una risposta da un elenco."
 
 msgid "Reviewers tick all answers that fit."
-msgstr ""
+msgstr "I valutatori selezionano tutte le risposte applicabili."
 
 msgid "Reviewers move a slider between two numbers."
-msgstr ""
+msgstr "I valutatori spostano un cursore tra due numeri."
 
 msgid "The example on the right shows how it looks."
-msgstr ""
+msgstr "L’esempio a destra mostra come apparirà."
 
-#, fuzzy
-#| msgid "Delete this question?"
 msgid "Delete question"
-msgstr "Cancella questa domanda?"
+msgstr "Elimina domanda"
 
-#, fuzzy
-#| msgid "Delete this question?"
 msgid "Done with this question"
-msgstr "Cancella questa domanda?"
+msgstr "Termina questa domanda"
 
-#, fuzzy
-#| msgid "Remove option"
 msgid "More options"
-msgstr "Opzione di rimozione"
+msgstr "Altre opzioni"
 
-#, fuzzy
-#| msgid "Delete this question?"
 msgid "Reviewers must answer this question"
-msgstr "Cancella questa domanda?"
+msgstr "I valutatori devono rispondere a questa domanda"
 
-#, fuzzy
-#| msgid "Did not observe"
 msgid "Offer \"Did not observe\""
-msgstr "Non ho osservato"
+msgstr "Proponi «Non osservato»"
 
 msgid "For reviewers who cannot judge this. The answer does not count in the score."
-msgstr ""
+msgstr "Per i valutatori che non possono esprimere un giudizio. La risposta non viene conteggiata nel punteggio."
 
 msgid "Describe what each score means"
 msgstr "Descrivi cosa significa ogni punteggio"
 
-#, fuzzy
-#| msgid "Reviewers can open the descriptions below the question."
 msgid "Reviewers can open the descriptions under the question. Example for 1: \"Needs help with every step\"."
-msgstr "I valutatori possono aprire le descrizioni sotto la domanda."
+msgstr "I valutatori possono aprire le descrizioni sotto la domanda. Esempio per 1: «Ha bisogno di aiuto in ogni passaggio»."
 
 msgid "Step of the slider"
-msgstr ""
+msgstr "Incremento del cursore"
 
 msgid "With a step of 5 on a slider from 0 to 100, reviewers can pick 0, 5, 10 and so on. A step below 1 works too: with 0.5 on a slider from 1 to 5 they can pick 1, 1.5, 2 and so on."
-msgstr ""
+msgstr "Con un incremento di 5 su un cursore da 0 a 100, i valutatori possono scegliere 0, 5, 10 e così via. È possibile anche un incremento inferiore a 1: con 0,5 su un cursore da 1 a 5 possono scegliere 1, 1,5, 2 e così via."
 
 msgid "The report gives advice when this question scores low. You can write other advice for each skill stage."
-msgstr ""
+msgstr "Il report fornisce suggerimenti quando questa domanda ottiene un punteggio basso. Puoi scrivere suggerimenti diversi per ogni fase di competenza."
 
 msgid "Write advice per stage"
-msgstr ""
+msgstr "Scrivi suggerimenti per fase"
 
 msgid "First write the question. Then you can add advice."
-msgstr ""
+msgstr "Prima scrivi la domanda. Poi potrai aggiungere suggerimenti."
 
-#, fuzzy
-#| msgid "Open the report"
 msgid "In the report"
-msgstr "Apri il rapporto"
+msgstr "Nel report"
 
 #, python-format
 msgid "The score is included on the axis \"%(topic)s\"."
-msgstr ""
+msgstr "Il punteggio è incluso nell’asse «%(topic)s»."
 
 msgid "Written answers show as text in the report. They have no score."
-msgstr ""
+msgstr "Le risposte scritte vengono visualizzate come testo nel report. Non hanno un punteggio."
 
 msgid "The score of this question is not included on an axis. It was set that way when the questionnaire was made."
-msgstr ""
+msgstr "Il punteggio di questa domanda non è incluso in alcun asse. È stato configurato così quando è stato creato il questionario."
 
 msgid "A Likert question needs at least two answers to have a score."
-msgstr ""
+msgstr "Una domanda Likert richiede almeno due risposte per avere un punteggio."
 
 msgid "The report shows how often each answer was picked. Without a score per answer, this question has no score for an axis."
-msgstr ""
+msgstr "Il report mostra quante volte è stata scelta ogni risposta. Senza un punteggio per risposta, questa domanda non ha un punteggio per un asse."
 
 msgid "Give each answer a score"
-msgstr ""
+msgstr "Assegna un punteggio a ogni risposta"
 
 msgid "Then the score of this question is included on the axis of its topic. You type the scores next to the answers above."
-msgstr ""
+msgstr "Il punteggio di questa domanda viene quindi incluso nell’asse del relativo argomento. Inserisci i punteggi accanto alle risposte qui sopra."
 
 #, python-format
 msgid "%(low)s counts as 1, %(high)s counts as 5. The report uses one scale of 1 to 5 for all questions."
-msgstr ""
+msgstr "%(low)s conta come 1 e %(high)s come 5. Il report utilizza un’unica scala da 1 a 5 per tutte le domande."
 
 #, python-format
 msgid "The score of a reviewer is the sum of the answers they tick. The lowest sum, %(low)s, counts as 1. The highest sum, %(high)s, counts as 5."
-msgstr ""
+msgstr "Il punteggio di un valutatore è la somma delle risposte selezionate. La somma più bassa, %(low)s, conta come 1. La più alta, %(high)s, conta come 5."
 
 msgid "Skill level and initiative are off for this questionnaire. You turn them on in \"The report\" at the top of this page."
-msgstr ""
+msgstr "Il livello di competenza e l’iniziativa sono disattivati per questo questionario. Puoi attivarli in «Il report» nella parte superiore della pagina."
 
-#, fuzzy
-#| msgid "name"
 msgctxt "placeholder for the name of the person reviewed"
 msgid "name"
-msgstr "Nome"
+msgstr "nome"
 
-#, fuzzy, python-format
-#| msgid "%(counter)s question"
-#| msgid_plural "%(counter)s questions"
+#, python-format
 msgid "%(counter)s option"
 msgid_plural "%(counter)s options"
-msgstr[0] "%(counter)s domanda"
-msgstr[1] "%(counter)s domande"
+msgstr[0] "%(counter)s opzione"
+msgstr[1] "%(counter)s opzioni"
 
 #, python-format
 msgid "%(low)s to %(high)s"
-msgstr ""
+msgstr "da %(low)s a %(high)s"
 
-#, fuzzy, python-format
-#| msgid "%(count)s manager"
-#| msgid_plural "%(count)s managers"
+#, python-format
 msgid "%(counter)s answer"
 msgid_plural "%(counter)s answers"
-msgstr[0] "%(count)s manager"
-msgstr[1] "%(count)s manager"
+msgstr[0] "%(counter)s risposta"
+msgstr[1] "%(counter)s risposte"
 
 msgid "not on the radar"
-msgstr ""
+msgstr "non presente nel radar"
 
-#, fuzzy
-#| msgid "This score:"
 msgid "no score"
-msgstr "Questo punteggio:"
+msgstr "nessun punteggio"
 
 msgid "Edit"
 msgstr "Modifica"
 
-#, fuzzy
-#| msgid "answer options"
 msgid "Number of options"
-msgstr "Opzioni di risposta"
+msgstr "Numero di opzioni"
 
 msgid "Reviewers already answered this question, so the number of options cannot change. Add a new question if you need another number."
-msgstr ""
+msgstr "I valutatori hanno già risposto a questa domanda, quindi il numero di opzioni non può essere modificato. Aggiungi una nuova domanda se hai bisogno di un numero diverso."
 
-#, fuzzy
-#| msgid "What does each score mean?"
 msgid "What each number means"
-msgstr "Cosa significa ogni punteggio?"
+msgstr "Cosa significa ogni numero"
 
 msgid "Answers, from low to high"
-msgstr ""
+msgstr "Risposte, dalla più bassa alla più alta"
 
-#, fuzzy
-#| msgid "Add manager"
 msgid "Add an answer"
-msgstr "Aggiungi manager"
+msgstr "Aggiungi una risposta"
 
 msgid "Add or remove answers as you want. \"Counts as\" is the score each answer gets in the report, on its scale of 1 to 5."
-msgstr ""
+msgstr "Aggiungi o rimuovi le risposte secondo necessità. «Conta come» indica il punteggio attribuito a ogni risposta nel report, sulla scala da 1 a 5."
 
 msgid "This is a negative statement"
-msgstr ""
+msgstr "Questa è un’affermazione negativa"
 
 msgid "Example: \"Alex often misses deadlines\". To agree is then bad, so the scores turn around: the first answer counts as 5 and the last as 1. Tick it and look at \"counts as\" above."
-msgstr ""
+msgstr "Esempio: «Alex spesso non rispetta le scadenze». In questo caso essere d’accordo è negativo, quindi i punteggi vengono invertiti: la prima risposta conta come 5 e l’ultima come 1. Seleziona questa opzione e osserva «Conta come» qui sopra."
 
-#, fuzzy
-#| msgid "Answer option"
 msgid "Answers"
-msgstr "Opzione risposta"
+msgstr "Risposte"
 
 msgid "The number next to each answer is its score. A higher number is a better answer."
-msgstr ""
+msgstr "Il numero accanto a ogni risposta è il relativo punteggio. Un numero più alto indica una risposta migliore."
 
 msgid "Show all answers as a list"
-msgstr ""
+msgstr "Mostra tutte le risposte come elenco"
 
 msgid "Off: reviewers open a short list and pick one answer from it."
-msgstr ""
+msgstr "Disattivato: i valutatori aprono un breve elenco e scelgono una risposta."
 
-#, fuzzy
-#| msgid "Last name"
 msgid "Lowest number"
-msgstr "Cognome"
+msgstr "Numero più basso"
 
 msgid "Highest number"
-msgstr ""
+msgstr "Numero più alto"
 
-#, fuzzy
-#| msgid "What this score means (optional)"
 msgid "Text at the low end (optional)"
-msgstr "Cosa significa questo punteggio (opzionale)"
+msgstr "Testo all’estremità inferiore (facoltativo)"
 
-#, fuzzy
-#| msgid "What this score means (optional)"
 msgid "Text at the high end (optional)"
-msgstr "Cosa significa questo punteggio (opzionale)"
+msgstr "Testo all’estremità superiore (facoltativo)"
 
 msgid "The report uses one scale of 1 to 5 for all questions. \"Counts as\" shows where each option lands on it."
-msgstr ""
+msgstr "Il report utilizza un’unica scala da 1 a 5 per tutte le domande. «Conta come» mostra dove si colloca ogni opzione sulla scala."
 
 msgid "The numbers are examples. The shape is real."
-msgstr ""
+msgstr "I numeri sono esempi. La forma è reale."
 
 #, python-format
 msgid "%(counter)s topic has a question with a score, so the radar has %(counter)s axis."
 msgid_plural "%(counter)s topics have a question with a score, so the radar has %(counter)s axes."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%(counter)s argomento ha una domanda con punteggio, quindi il radar ha %(counter)s asse."
+msgstr[1] "%(counter)s argomenti hanno una domanda con punteggio, quindi il radar ha %(counter)s assi."
 
 msgid "Two topics have a question with a score. The radar gets a third axis, \"Overall\". A third topic makes it a full radar."
-msgstr ""
+msgstr "Due argomenti hanno una domanda con un punteggio. Il radar riceve un terzo asse, «Generale». Un terzo argomento crea un radar completo."
 
 msgid "The report shows bars, not a radar. Three topics with a question with a score give a radar."
-msgstr ""
+msgstr "Il report mostra barre, non un radar. Tre argomenti con una domanda con punteggio generano un radar."
 
 msgid "No question has a score yet, so the report has no chart. Each topic with a question with a score gets its own axis on the radar."
-msgstr ""
+msgstr "Nessuna domanda ha ancora un punteggio, quindi il report non contiene un grafico. Ogni argomento con una domanda con punteggio ottiene il proprio asse nel radar."
 
 #, python-format
 msgid "The score of %(counting)s of %(counter)s question is included."
 msgid_plural "The score of %(counting)s of %(counter)s questions is included."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "È incluso il punteggio di %(counting)s domanda su %(counter)s."
+msgstr[1] "È incluso il punteggio di %(counting)s domande su %(counter)s."
 
-#, fuzzy
-#| msgid "No questionnaires yet"
 msgid "No questions yet."
-msgstr "Nessun questionario ancora"
+msgstr "Nessuna domanda per ora."
 
-#, fuzzy
-#| msgid "Open the report"
 msgid "On the radar"
-msgstr "Apri il rapporto"
+msgstr "Nel radar"
 
-#, fuzzy
-#| msgid "Not in the file"
 msgid "Not on the radar"
-msgstr "Non nel file"
+msgstr "Non nel radar"
 
 #, python-format
 msgid "Level %(level)s/5.0"
 msgstr "Livello %(level)s/5.0"
 
 msgid "How this level is made"
-msgstr ""
+msgstr "Come viene calcolato questo livello"
 
 msgid "The scores are examples. The way they make the level is real."
-msgstr ""
+msgstr "I punteggi sono esempi. Il modo in cui determinano il livello è reale."
 
-#, fuzzy
-#| msgid "Example Report"
 msgid "Example score"
-msgstr "Esempio di rapporto"
+msgstr "Punteggio di esempio"
 
 msgid "How much it counts"
-msgstr ""
+msgstr "Quanto conta"
 
 msgid "The level is the average of the scores. Each score is multiplied by how much it counts (\"Counts double\" is x 2, \"Counts half\" is x 0.5), and the total is divided by the sum of how much they count:"
-msgstr ""
+msgstr "Il livello è la media dei punteggi. Ogni punteggio viene moltiplicato per la propria ponderazione («Conta il doppio» = x 2, «Conta la metà» = x 0,5) e il totale viene diviso per la somma delle ponderazioni:"
 
 #, python-format
 msgid "A level from %(low)s to %(high)s is stage %(stage)s of 5, \"%(name)s\". The diagram marks step %(stage)s of its five steps."
-msgstr ""
+msgstr "Un livello da %(low)s a %(high)s corrisponde alla fase %(stage)s su 5, «%(name)s». Il diagramma evidenzia la fase %(stage)s delle cinque."
 
 #, python-format
 msgid "No question counts toward \"%(name)s\" yet. Choose the questions in the card \"The report\" on the left."
-msgstr ""
+msgstr "Nessuna domanda contribuisce ancora a «%(name)s». Scegli le domande nella scheda «Il report» a sinistra."
 
-#, fuzzy
-#| msgid "Preview sample report"
 msgid "See the full sample report"
-msgstr "Esempio di rapporto"
+msgstr "Visualizza il report di esempio completo"
 
 msgid "Choose what the report shows. The example on the right follows your choices."
-msgstr ""
+msgstr "Scegli cosa mostra il report. L’esempio a destra riflette le tue scelte."
 
 msgid "Scores per topic (radar)"
-msgstr ""
+msgstr "Punteggi per argomento (radar)"
 
 msgid "Always there. Each topic with a scored question gets its own axis on the radar."
-msgstr ""
+msgstr "Sempre presente. Ogni argomento con una domanda con punteggio ottiene il proprio asse nel radar."
 
 #, python-format
 msgid "%(counter)s question counts toward \"%(name)s\" now. If you switch it off, the report no longer shows it and this question no longer counts toward it."
 msgid_plural "%(counter)s questions count toward \"%(name)s\" now. If you switch it off, the report no longer shows it and these questions no longer count toward it."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%(counter)s domanda contribuisce ora a «%(name)s». Se la disattivi, il report non la mostra più e questa domanda non contribuisce più."
+msgstr[1] "%(counter)s domande contribuiscono ora a «%(name)s». Se le disattivi, il report non le mostra più e queste domande non contribuiscono più."
 
 msgid "Switch it off"
-msgstr ""
+msgstr "Disattivalo"
 
-#, fuzzy
-#| msgid "Keep my subscription"
 msgid "Keep it on"
-msgstr "Tieni il mio abbonamento"
+msgstr "Mantienilo attivo"
 
 msgid "Which questions count, and how much?"
-msgstr ""
+msgstr "Quali domande contano e con quale ponderazione?"
 
-#, fuzzy, python-format
-#| msgid "%(counter)s question"
-#| msgid_plural "%(counter)s questions"
+#, python-format
 msgid "%(name)s: %(counter)s question"
 msgid_plural "%(name)s: %(counter)s questions"
-msgstr[0] "%(counter)s domanda"
-msgstr[1] "%(counter)s domande"
+msgstr[0] "%(name)s: %(counter)s domanda"
+msgstr[1] "%(name)s: %(counter)s domande"
 
-#, fuzzy, python-format
-#| msgid "%(counter)s question"
-#| msgid_plural "%(counter)s questions"
+#, python-format
 msgid "%(name)s: no question yet"
-msgstr "%(counter)s domanda"
+msgstr "%(name)s: nessuna domanda per ora"
 
 msgid "A level in the report is the average score of the questions you choose here. A question that \"Counts double\" weighs twice as much in that average."
-msgstr ""
+msgstr "Un livello nel report è il punteggio medio delle domande scelte qui. Una domanda che «Conta il doppio» pesa due volte tanto nella media."
 
-#, fuzzy, python-format
-#| msgid "Reviewees (%(count)s)"
+#, python-format
 msgid "Advice (%(count)s)"
-msgstr "persona valutata (%(count)s)"
+msgstr "Suggerimenti (%(count)s)"
 
 msgid "A question without a score, such as a written answer, cannot count toward a level. So it is not in this list."
-msgstr ""
+msgstr "Una domanda senza punteggio, come una risposta scritta, non può contribuire a un livello. Per questo non compare nell’elenco."
 
 msgid "No question has a score yet. Add a question with a score first; then you choose here how much it counts."
-msgstr ""
+msgstr "Nessuna domanda ha ancora un punteggio. Aggiungi prima una domanda con punteggio; poi potrai scegliere qui quanto conta."
 
 #, python-format
 msgid "The page a reviewer gets for the topic \"%(title)s\". Example name: Alex. You can click the answers."
-msgstr ""
+msgstr "La pagina che riceve un valutatore per l’argomento «%(title)s». Nome di esempio: Alex. Puoi fare clic sulle risposte."
 
 msgid "Add a topic to start."
-msgstr ""
+msgstr "Aggiungi un argomento per iniziare."
 
-#, fuzzy
-#| msgid "Latest questionnaire"
 msgid "Name of the questionnaire"
-msgstr "Ultimo questionario"
+msgstr "Nome del questionario"
 
-#, fuzzy
-#| msgid "Description (Optional)"
 msgid "Description (optional)"
-msgstr "Descrizione (Opzionale)"
+msgstr "Descrizione (facoltativa)"
 
 msgid "Reviewers do not see this text."
-msgstr ""
+msgstr "I valutatori non vedono questo testo."
 
-#, fuzzy
-#| msgid "default language"
 msgid "Original language"
-msgstr "Linguaggio predefinito"
+msgstr "Lingua originale"
 
-#, fuzzy
-#| msgid "The language the questionnaire is written in. Translations into other languages are made from its texts."
 msgid "The language you write the questions in. Translations are made from these texts."
-msgstr "La lingua in cui è scritto il questionario. Dalle sue traduzioni in altre lingue vengono effettuate dai suoi testi."
+msgstr "La lingua in cui scrivi le domande. Le traduzioni vengono realizzate a partire da questi testi."
 
-#, fuzzy
-#| msgid "Delete Questionnaire"
 msgid "Default questionnaire"
-msgstr "Elimina il questionario"
+msgstr "Questionario predefinito"
 
 msgid "It comes first when you choose a questionnaire for a review."
-msgstr ""
+msgstr "Compare per primo quando scegli un questionario per una valutazione."
 
 msgid "Topic"
-msgstr ""
+msgstr "Argomento"
 
-#, fuzzy
-#| msgid "Poor Communication"
 msgid "For example: Communication"
-msgstr "Comunicazione Scarsa"
+msgstr "Ad esempio: Comunicazione"
 
-#, fuzzy
-#| msgid "Invite Reviewers (Optional)"
 msgid "One line for the reviewer (optional)"
-msgstr "valutatori invitati (Opzionale)"
+msgstr "Una riga per il valutatore (facoltativa)"
 
 msgid "Reviewers see it under the title of the topic."
-msgstr ""
+msgstr "I valutatori la vedono sotto il titolo dell’argomento."
 
-#, fuzzy
-#| msgid "Delete Data"
 msgid "Delete topic"
-msgstr "Elimina i dati"
+msgstr "Elimina argomento"
 
-#, fuzzy
-#| msgid "Add Question"
 msgid "Add a question"
-msgstr "Aggiungi domanda"
+msgstr "Aggiungi una domanda"
 
 msgid "This topic has no question with a score, so it is not on the radar. That is fine for written feedback."
-msgstr ""
+msgstr "Questo argomento non contiene domande con un punteggio, quindi non compare nel radar. Va bene per il feedback scritto."
 
-#, fuzzy, python-format
-#| msgid "Delete section and all its questions?"
+#, python-format
 msgid "Delete the topic \"%(title)s\" and its question?"
 msgid_plural "Delete the topic \"%(title)s\" and its %(counter)s questions?"
-msgstr[0] "Eliminare la sezione e tutte le sue domande?"
-msgstr[1] "Eliminare la sezione e tutte le sue domande?"
+msgstr[0] "Eliminare l’argomento «%(title)s» e la relativa domanda?"
+msgstr[1] "Eliminare l’argomento «%(title)s» e le relative %(counter)s domande?"
 
 #, python-format
 msgid "Delete the topic \"%(title)s\"?"
-msgstr ""
+msgstr "Eliminare l’argomento «%(title)s»?"
 
 #, python-format
 msgid "Reviewers gave %(counter)s answer to it. That answer is deleted too."
 msgid_plural "Reviewers gave %(counter)s answers to it. These answers are deleted too."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "I valutatori hanno fornito %(counter)s risposta. Anche questa risposta verrà eliminata."
+msgstr[1] "I valutatori hanno fornito %(counter)s risposte. Anche queste risposte verranno eliminate."
 
-#, fuzzy
-#| msgid "Delete Section"
 msgid "Delete the topic"
-msgstr "Elimina sezione"
+msgstr "Elimina l’argomento"
 
 #, python-format
 msgid "You translate into %(language)s. Each row has the original text on the left and your translation on the right. The example on the right of the page shows the form in %(language)s."
-msgstr ""
+msgstr "Stai traducendo in %(language)s. Ogni riga mostra il testo originale a sinistra e la traduzione a destra. L’esempio a destra della pagina mostra il modulo in %(language)s."
 
 #, python-format
 msgid "You change topics, questions, answer types and the report choices in %(source)s, the first tab above. A text without a translation shows in %(source)s to reviewers."
-msgstr ""
+msgstr "Modifichi argomenti, domande, tipi di risposta e opzioni del report in %(source)s, la prima scheda in alto. Un testo senza traduzione viene mostrato ai valutatori in %(source)s."
 
-#, fuzzy
-#| msgid "How to handle items that already exist in your organization"
 msgid "Show only texts that are missing or outdated"
-msgstr "Come gestire gli elementi già presenti nella tua organizzazione"
+msgstr "Mostra solo i testi mancanti o non aggiornati"
 
 msgid "Everything is translated."
-msgstr ""
+msgstr "Tutto è tradotto."
 
 msgid "Missing"
 msgstr "Scomparso"
@@ -6001,7 +5613,7 @@ msgid "Outdated"
 msgstr "Obsoleto"
 
 msgid "The original text changed after this translation."
-msgstr ""
+msgstr "Il testo originale è cambiato dopo questa traduzione."
 
 msgid "Still correct"
 msgstr "Ancora corretta"
@@ -6021,25 +5633,17 @@ msgstr "<strong>Cancellazione morbida (Anonimizzazione):</strong> Rimuove le inf
 msgid "<strong>Hard Delete (Complete Removal):</strong> Permanently removes all data including related records. Use only when legally required or explicitly requested."
 msgstr "<strong>Cancellazione Forzata (Rimozione Completa):</strong> Rimuove permanentemente tutti i dati, inclusi i documenti correlati. Utilizzare solo quando legalmente richiesto o richiesto esplicitamente."
 
-#, fuzzy
-#| msgid "Search reviewee name or email"
 msgid "Search name or email"
-msgstr "Cerca nome o email della persona persona valutata"
+msgstr "Cerca nome o e-mail"
 
-#, fuzzy
-#| msgid "status"
 msgid "All statuses"
-msgstr "Stato"
+msgstr "Tutti gli stati"
 
-#, fuzzy
-#| msgid "Reactivate"
 msgid "Deactivated"
-msgstr "Riattivazione"
+msgstr "Disattivato"
 
-#, fuzzy
-#| msgid "Anonymity"
 msgid "Anonymized"
-msgstr "Anonimato"
+msgstr "Anonimizzato"
 
 msgid "Clear filters"
 msgstr "Filtri trasparenti"
@@ -6217,10 +5821,8 @@ msgstr "Salva senza inviare"
 msgid "Reviewer Response Status"
 msgstr "Stato della risposta del valutatore"
 
-#, fuzzy
-#| msgid "Reviewer"
 msgid "Reviewers"
-msgstr "Valutatore"
+msgstr "Valutatori"
 
 msgid "Privacy Notice"
 msgstr "Avviso sulla privacy"
@@ -6267,7 +5869,7 @@ msgstr "Torna ai dettagli del ciclo"
 
 msgctxt "mark in the org chart"
 msgid "New"
-msgstr ""
+msgstr "Nuovo"
 
 msgid "Members"
 msgstr "Membri"
@@ -6315,16 +5917,12 @@ msgstr[1] "%(counter)s unità"
 msgid "Also in: %(units)s"
 msgstr "Anche in: %(units)s"
 
-#, fuzzy
-#| msgid "New Users"
 msgctxt "mark in the org chart"
 msgid "New here"
-msgstr "Nuovi utenti"
+msgstr "Nuovo qui"
 
-#, fuzzy
-#| msgid "Active"
 msgid "Active again"
-msgstr "Attivo"
+msgstr "Nuovamente attivo"
 
 #, python-format
 msgid "Remove %(name)s from %(unit)s"
@@ -6361,10 +5959,10 @@ msgid "Everyone is in a unit. Drag a person here to take them out of a unit."
 msgstr "Tutti sono in un'unità. Trascina una persona qui per toglierla da un'unità."
 
 msgid "Step 2 of 2: check the changes"
-msgstr ""
+msgstr "Passaggio 2 di 2: controlla le modifiche"
 
 msgid "Step 1 of 2: choose the columns"
-msgstr ""
+msgstr "Passaggio 1 di 2: scegli le colonne"
 
 #, python-format
 msgid "%(filename)s · %(counter)s person"
@@ -6400,180 +5998,148 @@ msgstr[0] "E %(counter)s altro errore."
 msgstr[1] "E altri %(counter)s errori."
 
 msgid "What the import changes"
-msgstr ""
+msgstr "Cosa modifica l’importazione"
 
 msgid "Nothing is saved yet. Each row shows one person: where they are now, and where they are after the import."
-msgstr ""
+msgstr "Non è ancora stato salvato nulla. Ogni riga mostra una persona: dove si trova ora e dove si troverà dopo l’importazione."
 
-#, fuzzy
-#| msgid "Not in the file"
 msgid "In the file"
-msgstr "Non nel file"
+msgstr "Nel file"
 
 msgid "No change"
-msgstr ""
+msgstr "Nessuna modifica"
 
-#, fuzzy
-#| msgid "Save Changes"
 msgctxt "number of people who change"
 msgid "Changes"
-msgstr "Modifiche ai salvataggi"
+msgstr "Modifiche"
 
-#, fuzzy
-#| msgid "Not in the file"
 msgid "In Blik, not in the file"
-msgstr "Non nel file"
+msgstr "In Blik, non nel file"
 
 msgid "The file is the same as the org chart. Nothing changes."
-msgstr ""
+msgstr "Il file corrisponde all’organigramma. Non cambia nulla."
 
 msgid "The org chart after the import"
-msgstr ""
+msgstr "L’organigramma dopo l’importazione"
 
 msgid "New units have a mark, and so have the people who are new in Blik or new in a unit. The members of a unit with a change are shown."
-msgstr ""
+msgstr "Le nuove unità sono contrassegnate, così come le persone nuove in Blik o nuove in un’unità. Vengono mostrati i membri delle unità interessate da una modifica."
 
 msgid "People who change"
-msgstr ""
+msgstr "Persone interessate da una modifica"
 
 msgid "Person"
 msgstr "Persona"
 
-#, fuzzy
-#| msgid "Save Changes"
 msgid "What changes"
-msgstr "Modifiche ai salvataggi"
+msgstr "Cosa cambia"
 
-#, fuzzy
-#| msgid "Low"
 msgctxt "column: before the import"
 msgid "Now"
-msgstr "Basso"
+msgstr "Ora"
 
-#, fuzzy
-#| msgid "Open the report"
 msgid "After the import"
-msgstr "Apri il rapporto"
+msgstr "Dopo l’importazione"
 
-#, fuzzy
-#| msgid "New unit"
 msgid "New in Blik"
-msgstr "Nuova unità"
+msgstr "Nuovo in Blik"
 
 msgid "Other place in the chart"
-msgstr ""
+msgstr "Altra posizione nell’organigramma"
 
-#, fuzzy
-#| msgid "your manager"
 msgid "Other manager"
-msgstr "il tuo manager"
+msgstr "Altro responsabile"
 
-#, fuzzy
-#| msgid "Name, email or department"
 msgid "Other name or department"
-msgstr "Nome, email o dipartimento"
+msgstr "Altro nome o reparto"
 
-#, fuzzy
-#| msgid "Not in a unit"
 msgid "Not in Blik"
-msgstr "Senza unità"
+msgstr "Non in Blik"
 
 msgid "Units"
-msgstr ""
+msgstr "Unità"
 
-#, fuzzy, python-format
-#| msgid "by <strong>%(name)s</strong>"
+#, python-format
 msgid "<strong>%(unit)s</strong> is new."
-msgstr "di <strong>%(name)s</strong>"
+msgstr "<strong>%(unit)s</strong> è nuova."
 
 #, python-format
 msgid "<strong>%(unit)s</strong> is removed: after the import nobody reports to its manager."
-msgstr ""
+msgstr "<strong>%(unit)s</strong> viene rimossa: dopo l’importazione nessuno riporta al suo responsabile."
 
 msgid "All other units keep their name, their place and their people."
-msgstr ""
+msgstr "Tutte le altre unità mantengono il proprio nome, la propria posizione e le proprie persone."
 
-#, fuzzy, python-format
-#| msgid "%(counter)s pending invitation"
-#| msgid_plural "%(counter)s pending invitations"
+#, python-format
 msgid "%(counter)s person is not in the file"
 msgid_plural "%(counter)s people are not in the file"
-msgstr[0] "%(counter)s invito in attesa"
-msgstr[1] "%(counter)s inviti in attesa"
+msgstr[0] "%(counter)s persona non è presente nel file"
+msgstr[1] "%(counter)s persone non sono presenti nel file"
 
 msgid "They are in Blik, but the file does not have them. The import deactivates them when the checkbox below is ticked. If not, they stay active."
-msgstr ""
+msgstr "Queste persone sono in Blik, ma non sono presenti nel file. L’importazione le disattiva se la casella qui sotto è selezionata. In caso contrario, rimangono attive."
 
-#, fuzzy
-#| msgid "People who report to this reviewee"
 msgid "People who are not in the file"
-msgstr "Persone che riportano a questa persona valutata"
+msgstr "Persone non presenti nel file"
 
 msgid "After the import, if they stay active"
-msgstr ""
+msgstr "Dopo l’importazione, se rimangono attive"
 
-#, fuzzy, python-format
-#| msgid "Delete this question?"
+#, python-format
 msgid "Deactivate this person"
 msgid_plural "Deactivate these %(counter)s people"
-msgstr[0] "Cancella questa domanda?"
-msgstr[1] "Cancella questa domanda?"
+msgstr[0] "Disattiva questa persona"
+msgstr[1] "Disattiva queste %(counter)s persone"
 
 msgid "Changed this choice? Then Blik shows the changes again first."
-msgstr ""
+msgstr "Hai modificato questa scelta? Blik mostra nuovamente le modifiche prima di procedere."
 
 msgid "Deactivated people leave the org chart and get no new cycles. Nothing is deleted: the feedback they gave and their own reports stay."
-msgstr ""
+msgstr "Le persone disattivate vengono rimosse dall’organigramma e non ricevono nuovi cicli. Nulla viene eliminato: il feedback fornito e i loro report vengono conservati."
 
-#, fuzzy
-#| msgid "What happens to your data"
 msgid "What happens to a deactivated person"
-msgstr "Cosa succede ai tuoi dati"
+msgstr "Cosa succede a una persona disattivata"
 
-#, fuzzy
-#| msgid "Question deleted."
 msgid "Nothing is deleted."
-msgstr "Domanda eliminata."
+msgstr "Non viene eliminato nulla."
 
 msgid "The feedback they gave to other people stays, and still counts in the reports of those people."
-msgstr ""
+msgstr "Il feedback fornito ad altre persone viene conservato e continua a essere conteggiato nei loro report."
 
 msgid "Open invitations to give feedback stay open. No answer counts as no response."
-msgstr ""
+msgstr "Gli inviti aperti a fornire feedback rimangono aperti. Nessuna risposta viene considerata come mancata risposta."
 
 msgid "They get no new cycles and are no longer in the org chart or the lists of people."
-msgstr ""
+msgstr "Non ricevono nuovi cicli e non compaiono più nell’organigramma o negli elenchi delle persone."
 
 msgid "Their own cycles and reports stay. The list of review cycles shows them when \"Show deactivated people\" is ticked."
-msgstr ""
+msgstr "I loro cicli e report vengono conservati. L’elenco dei cicli li mostra quando è selezionato «Mostra persone disattivate»."
 
 msgid "To make them active again, import a file that has them in it."
-msgstr ""
+msgstr "Per riattivarle, importa un file che le contenga."
 
 msgid "How this affects your plan"
-msgstr ""
+msgstr "Impatto sul tuo piano"
 
 #, python-format
 msgid "Active people your plan allows: %(max)s. Active now: %(now)s. Active after this import: %(after)s."
-msgstr ""
+msgstr "Persone attive consentite dal piano: %(max)s. Attive ora: %(now)s. Attive dopo questa importazione: %(after)s."
 
 #, python-format
 msgid "Active after this import, with the people who are not in the file deactivated: %(after)s."
-msgstr ""
+msgstr "Persone attive dopo questa importazione, disattivando quelle non presenti nel file: %(after)s."
 
 msgid "Only active people count. The import does not change your plan or its price."
-msgstr ""
+msgstr "Contano solo le persone attive. L’importazione non modifica il piano né il relativo prezzo."
 
 msgid "You pay per review cycle, not per person. The import starts no cycles and uses no credits."
-msgstr ""
+msgstr "Paghi per ciclo di valutazione, non per persona. L’importazione non avvia cicli e non utilizza crediti."
 
 msgid "Your plan has no limit on the number of people. The import costs nothing."
-msgstr ""
+msgstr "Il tuo piano non prevede limiti al numero di persone. L’importazione non costa nulla."
 
-#, fuzzy
-#| msgid "First rows of the file"
 msgid "Columns and first rows of the file"
-msgstr "Prime righe del file"
+msgstr "Colonne e prime righe del file"
 
 msgid "Which column is which?"
 msgstr "Quale colonna è cosa?"
@@ -6591,7 +6157,7 @@ msgid "Each manager gets a unit with the people who report to them."
 msgstr "Ogni manager riceve un'unità con le persone che riportano a lui o a lei."
 
 msgid "People with the same manager and different departments get a unit per department."
-msgstr ""
+msgstr "Le persone con lo stesso responsabile ma in reparti diversi vengono inserite in un’unità per reparto."
 
 msgid "First rows"
 msgstr "Prime righe"
@@ -6600,62 +6166,54 @@ msgid "First rows of the file"
 msgstr "Prime righe del file"
 
 msgid "Changed a column? Then Blik shows the changes again first."
-msgstr ""
+msgstr "Hai modificato una colonna? Blik mostra nuovamente le modifiche prima di procedere."
 
 msgid "Blik shows what the import changes before anything is saved."
-msgstr ""
+msgstr "Blik mostra cosa verrà modificato dall’importazione prima che venga salvato qualcosa."
 
 msgid "Import"
 msgstr "Importa"
 
-#, fuzzy
-#| msgid "Save Changes"
 msgid "Show changes"
-msgstr "Modifiche ai salvataggi"
+msgstr "Mostra modifiche"
 
 msgid "Who is in which unit, and who manages it. Blik uses this to suggest managers, peers and direct reports for each review."
 msgstr "Chi è in quale unità e chi la gestisce. Blik lo usa per suggerire manager, colleghi e collaboratori diretti per ogni revisione."
 
-#, fuzzy, python-format
-#| msgid "%(count)s manager"
-#| msgid_plural "%(count)s managers"
+#, python-format
 msgid "%(counter)s manager without an account"
 msgid_plural "%(counter)s managers without an account"
-msgstr[0] "%(count)s manager"
-msgstr[1] "%(count)s manager"
+msgstr[0] "%(counter)s responsabile senza account"
+msgstr[1] "%(counter)s responsabili senza account"
 
-#, fuzzy, python-format
-#| msgid "You do not have permission to edit the org chart."
+#, python-format
 msgid "%(counter)s person is not in the org chart"
 msgid_plural "%(counter)s people are not in the org chart"
-msgstr[0] "Non hai il permesso di modificare l’organigramma."
-msgstr[1] "Non hai il permesso di modificare l’organigramma."
+msgstr[0] "%(counter)s persona non è nell’organigramma"
+msgstr[1] "%(counter)s persone non sono nell’organigramma"
 
 msgid "Their reviewer list names a manager. A manager in the org chart can read the reports of the people in their unit."
-msgstr ""
+msgstr "Il loro elenco di valutatori indica un responsabile. Un responsabile nell’organigramma può leggere i report delle persone nella propria unità."
 
 #, python-format
 msgid "Under %(manager)s, in a new unit %(unit)s"
-msgstr ""
+msgstr "Sotto %(manager)s, in una nuova unità %(unit)s"
 
 #, python-format
 msgid "Under %(manager)s, in the unit %(unit)s"
-msgstr ""
+msgstr "Sotto %(manager)s, nell’unità %(unit)s"
 
-#, fuzzy, python-format
-#| msgid "%(name)s is already in this unit."
+#, python-format
 msgid "%(names)s also manages this unit."
 msgid_plural "%(names)s also manage this unit."
-msgstr[0] "%(name)s è già in questa unità."
-msgstr[1] "%(name)s è già in questa unità."
+msgstr[0] "%(names)s gestisce anche questa unità."
+msgstr[1] "%(names)s gestiscono anche questa unità."
 
 msgid "You can move people in the chart afterwards."
-msgstr ""
+msgstr "Puoi spostare le persone nell’organigramma in seguito."
 
-#, fuzzy
-#| msgid "Collapse all"
 msgid "Place all"
-msgstr "Comprimi tutto"
+msgstr "Posiziona tutti"
 
 msgid "Chart"
 msgstr "Diagramma"
@@ -6709,35 +6267,29 @@ msgid "The people in this unit stay in Blik. People who are in no other unit mov
 msgstr "Le persone di questa unità restano in Blik. Quelle che non sono in nessun'altra unità passano a \"Senza unità\"."
 
 msgid "A manager can read the reports of the people in the units they manage. For this, the manager must log in with an account that has the same email address as in the org chart."
-msgstr ""
+msgstr "Un responsabile può leggere i report delle persone nelle unità che gestisce. Per farlo, deve accedere con un account che utilizzi lo stesso indirizzo e-mail presente nell’organigramma."
 
 msgid "A manager sees only these reports. A manager cannot change a cycle, and does not see the reports of people further down the chart. The report settings control if a manager sees the answers below the anonymity threshold."
-msgstr ""
+msgstr "Un responsabile vede solo questi report. Non può modificare un ciclo e non vede i report delle persone più in basso nell’organigramma. Le impostazioni del report determinano se può vedere le risposte sotto la soglia di anonimato."
 
 msgid "These managers have no account yet. An invitation lets them make one. An invitation is valid for 7 days."
-msgstr ""
+msgstr "Questi responsabili non hanno ancora un account. Un invito consente loro di crearne uno. L’invito è valido per 7 giorni."
 
-#, fuzzy
-#| msgid "Your Review (Optional)"
 msgid "Your message (optional)"
-msgstr "La tua recensione (opzionale)"
+msgstr "Il tuo messaggio (facoltativo)"
 
-#, fuzzy
-#| msgid "Language of the invitation email"
 msgid "The message is added to each invitation email."
-msgstr "Testo dell'email di invito"
+msgstr "Il messaggio viene aggiunto a ogni e-mail di invito."
 
 msgid "The email that each selected manager gets"
-msgstr ""
+msgstr "L’e-mail ricevuta da ogni responsabile selezionato"
 
 #, python-format
 msgid "The email goes out in the language set for each person. For a person without one that is %(language)s, the language of the organization, as shown here."
-msgstr ""
+msgstr "L’e-mail viene inviata nella lingua impostata per ogni persona. Se una persona non ha una lingua impostata, viene utilizzato %(language)s, la lingua dell’organizzazione mostrata qui."
 
-#, fuzzy
-#| msgid "Not selected yet"
 msgid "Invite selected managers"
-msgstr "Non ancora selezionato"
+msgstr "Invita i responsabili selezionati"
 
 msgid "A CSV file with one row per person: name, email, and optionally department and manager. Any column names work: in the next step you choose which column is which."
 msgstr "Un file CSV con una riga per persona: nome, e-mail e, facoltativamente, dipartimento e manager. I nomi delle colonne possono essere qualsiasi: nel passo successivo scegli quale colonna è cosa."
@@ -6745,136 +6297,105 @@ msgstr "Un file CSV con una riga per persona: nome, e-mail e, facoltativamente, 
 msgid "File"
 msgstr "File"
 
-#, fuzzy, python-format
-#| msgid "%(counter)s response"
-#| msgid_plural "%(counter)s responses"
+#, python-format
 msgid "%(counter)s answer so far"
 msgid_plural "%(counter)s answers so far"
-msgstr[0] "%(counter)s risposta"
-msgstr[1] "%(counter)s risposte"
+msgstr[0] "%(counter)s risposta finora"
+msgstr[1] "%(counter)s risposte finora"
 
-#, fuzzy
-#| msgid "Your self-assessment"
 msgid "Answer your self-assessment"
-msgstr "La tua autovalutazione"
+msgstr "Rispondi alla tua autovalutazione"
 
-#, fuzzy, python-format
-#| msgid "Accepted on %(date)s"
+#, python-format
 msgid "closed on %(date)s"
-msgstr "Accettato il %(date)s"
+msgstr "chiuso il %(date)s"
 
 #, python-format
 msgid "hidden for fewer than %(counter)s answer: %(groups)s"
 msgid_plural "hidden for fewer than %(counter)s answers: %(groups)s"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "nascosto con meno di %(counter)s risposta: %(groups)s"
+msgstr[1] "nascosto con meno di %(counter)s risposte: %(groups)s"
 
-#, fuzzy
-#| msgid "Written feedback"
 msgid "Give feedback"
-msgstr "Feedback scritto"
+msgstr "Fornisci feedback"
 
 msgid "Subject:"
-msgstr ""
+msgstr "Oggetto:"
 
 msgid "The email as it goes out"
-msgstr ""
+msgstr "L’e-mail così come verrà inviata"
 
-#, fuzzy
-#| msgid "Send Invitation"
 msgid "Send again"
-msgstr "Invia Invito"
+msgstr "Invia di nuovo"
 
 #, python-format
 msgid "Withdraw the invitation to %(email)s? The link in the email stops working."
-msgstr ""
+msgstr "Revocare l’invito inviato a %(email)s? Il link nell’e-mail smetterà di funzionare."
 
 msgid "Withdraw"
-msgstr ""
+msgstr "Revoca"
 
-#, fuzzy
-#| msgid "Not used yet"
 msgid "Not sent"
-msgstr "Non ancora usato"
+msgstr "Non inviato"
 
 msgid "Queued"
 msgstr "In coda"
 
 msgid "Before the emails go out"
-msgstr ""
+msgstr "Prima dell’invio delle e-mail"
 
-#, fuzzy
-#| msgid "The new order could not be saved. Reload the page and try again."
 msgid "The names are not saved. Try again."
-msgstr "Il nuovo ordine non poteva essere salvato. Ricarica la pagina e riprova."
+msgstr "I nomi non sono stati salvati. Riprova."
 
-#, fuzzy
-#| msgid "Save Translation"
 msgid "Save and continue"
-msgstr "Salva la traduzione"
+msgstr "Salva e continua"
 
 msgid "The email shows who sends it. Now it shows an email address where a name must be. Give the names, so that people see that the email is real."
-msgstr ""
+msgstr "L’e-mail mostra chi la invia. Attualmente viene visualizzato un indirizzo e-mail dove dovrebbe esserci un nome. Inserisci i nomi affinché le persone possano vedere che l’e-mail è autentica."
 
-#, fuzzy
-#| msgid "First name"
 msgid "Your first name"
-msgstr "Nome di battesimo"
+msgstr "Il tuo nome"
 
-#, fuzzy
-#| msgid "Last name"
 msgid "Your last name"
-msgstr "Cognome"
+msgstr "Il tuo cognome"
 
-#, fuzzy
-#| msgid "The name of the organization to create"
 msgid "Name of your organization or team"
-msgstr "Il nome dell'organizzazione da creare"
+msgstr "Nome della tua organizzazione o del tuo team"
 
-#, fuzzy
-#| msgid "Ask an organization administrator to buy another round."
 msgid "Ask an organization administrator to buy credits."
-msgstr "Chiedi a un amministratore di un'organizzazione di offrire un altro giro."
+msgstr "Chiedi a un amministratore dell’organizzazione di acquistare crediti."
 
 msgid "Category"
 msgstr "Categoria"
 
-#, fuzzy
-#| msgid "Open the report"
 msgid "Expected in the report"
-msgstr "Apri il rapporto"
+msgstr "Previsto nel report"
 
-#, fuzzy, python-format
-#| msgid "And %(counter)s more error."
-#| msgid_plural "And %(counter)s more errors."
+#, python-format
 msgid "Not yet: %(counter)s more answer needed"
 msgid_plural "Not yet: %(counter)s more answers needed"
-msgstr[0] "E %(counter)s altro errore."
-msgstr[1] "E altri %(counter)s errori."
+msgstr[0] "Non ancora: serve %(counter)s risposta in più"
+msgstr[1] "Non ancora: servono %(counter)s risposte in più"
 
 msgid "No: too few people invited, so the report will not show this group"
-msgstr ""
+msgstr "No: sono state invitate troppo poche persone, quindi il report non mostrerà questo gruppo"
 
 #, python-format
 msgid "The report shows peers and direct reports only when %(threshold)s or more of them answered."
-msgstr ""
+msgstr "Il report mostra pari e collaboratori diretti solo quando hanno risposto %(threshold)s persone o più."
 
 #, python-format
 msgid "€%(amount)s"
 msgstr "%(amount)s €"
 
-#, fuzzy
-#| msgid "Move section up"
 msgid "Move topic up"
-msgstr "Spostate la sezione verso l'alto"
+msgstr "Sposta l’argomento verso l’alto"
 
 msgid "Move question up"
 msgstr "Sposta la domanda in alto"
 
-#, fuzzy
-#| msgid "Move section down"
 msgid "Move topic down"
-msgstr "Sposta la sezione verso il basso"
+msgstr "Sposta l’argomento verso il basso"
 
 msgid "Move question down"
 msgstr "Sposta la domanda in basso"
@@ -6989,84 +6510,79 @@ msgstr "Elimina"
 #, python-format
 msgid "%(names)s also manages the unit %(unit)s and can read the reports of %(person)s too."
 msgid_plural "%(names)s also manage the unit %(unit)s and can read the reports of %(person)s too."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%(names)s gestisce anche l’unità %(unit)s e può leggere anche i report di %(person)s."
+msgstr[1] "%(names)s gestiscono anche l’unità %(unit)s e possono leggere anche i report di %(person)s."
 
 #. Translators: managers is a list of names that is already joined, for example "Sara Koster and Tom Bakker".
 #, python-format
 msgid "The org chart names %(managers)s as the manager of %(person)s."
 msgid_plural "The org chart names %(managers)s as the managers of %(person)s."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "L’organigramma indica %(managers)s come responsabile di %(person)s."
+msgstr[1] "L’organigramma indica %(managers)s come responsabili di %(person)s."
 
 #. Translators: managers is a list of names that is already joined, for example "Sara Koster and Tom Bakker".
 #, python-format
 msgid "%(manager)s can then read the reports of %(person)s. %(managers)s can no longer read them."
 msgid_plural "%(manager)s can then read the reports of %(person)s. %(managers)s can no longer read them."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%(manager)s può quindi leggere i report di %(person)s. %(managers)s non può più leggerli."
+msgstr[1] "%(manager)s può quindi leggere i report di %(person)s. %(managers)s non possono più leggerli."
 
 #. Translators: managers is a list of names that is already joined, for example "Sara Koster and Tom Bakker".
 #, python-format
 msgid "%(manager)s and %(managers)s can both read the reports of %(person)s."
 msgid_plural "%(manager)s, %(managers)s can all read the reports of %(person)s."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Sia %(manager)s sia %(managers)s possono leggere i report di %(person)s."
+msgstr[1] "%(manager)s e %(managers)s possono tutti leggere i report di %(person)s."
 
 #, python-format
 msgid "Blik makes a new unit %(unit)s and puts %(person)s in it."
-msgstr ""
+msgstr "Blik crea una nuova unità %(unit)s e inserisce %(person)s al suo interno."
 
 #, python-format
 msgid "%(person)s goes into the unit %(unit)s."
-msgstr ""
+msgstr "%(person)s entra nell’unità %(unit)s."
 
 #, python-format
 msgid "%(manager)s becomes the manager of %(person)s in the org chart."
-msgstr ""
+msgstr "%(manager)s diventa il responsabile di %(person)s nell’organigramma."
 
 #, python-format
 msgid "Also make %(manager)s the manager of %(person)s in the org chart."
-msgstr ""
+msgstr "Imposta anche %(manager)s come responsabile di %(person)s nell’organigramma."
 
 #, python-format
 msgid "%(manager)s can then read the reports of %(person)s."
-msgstr ""
+msgstr "%(manager)s può quindi leggere i report di %(person)s."
 
-#, fuzzy
-#| msgid "You do not have permission to edit the org chart."
 msgid "Do not change the org chart."
-msgstr "Non hai il permesso di modificare l’organigramma."
+msgstr "Non modificare l’organigramma."
 
 #, python-format
 msgid "%(name)s gets an invitation as a manager in this list only."
-msgstr ""
+msgstr "%(name)s riceve un invito come responsabile solo in questo elenco."
 
 #, python-format
 msgid "%(name)s gets an invitation as a direct report in this list only."
-msgstr ""
+msgstr "%(name)s riceve un invito come collaboratore diretto solo in questo elenco."
 
 #, python-format
 msgid "%(person)s moves to %(manager)s in the org chart."
-msgstr ""
+msgstr "%(person)s passa sotto la responsabilità di %(manager)s nell’organigramma."
 
-#, fuzzy, python-format
-#| msgid "You do not have permission to edit the org chart."
+#, python-format
 msgid "Move %(person)s to %(manager)s in the org chart."
-msgstr "Non hai il permesso di modificare l’organigramma."
+msgstr "Sposta %(person)s sotto la responsabilità di %(manager)s nell’organigramma."
 
 #, python-format
 msgid "%(manager)s also becomes a manager of %(person)s in the org chart."
-msgstr ""
+msgstr "%(manager)s diventa anche responsabile di %(person)s nell’organigramma."
 
 #, python-format
 msgid "Make %(manager)s a manager of %(person)s too."
-msgstr ""
+msgstr "Imposta anche %(manager)s come responsabile di %(person)s."
 
-#, fuzzy
-#| msgid "Create Review"
 msgid "Current review"
-msgstr "Create Review"
+msgstr "Valutazione attuale"
 
 #, python-format
 msgid "Created on %(date)s"
@@ -7079,13 +6595,13 @@ msgid "Close Cycle & Generate Report"
 msgstr "Chiudi il ciclo e genera report"
 
 msgid "Latest review in figures"
-msgstr ""
+msgstr "Ultima valutazione in cifre"
 
 msgid "Overall score (excluding self-assessment)"
 msgstr "Punteggio complessivo (esclusa l'autovalutazione)"
 
 msgid "of 5"
-msgstr ""
+msgstr "su 5"
 
 msgid "Self vs others"
 msgstr "Sé contro altri"
@@ -7102,72 +6618,55 @@ msgstr "Si autovaluta più bassi rispetto agli altri"
 msgid "Same as others"
 msgstr "Come gli altri"
 
-#, fuzzy, python-format
-#| msgid "Invite Reviewers - %(name)s"
+#, python-format
 msgid "In the review of %(date)s"
-msgstr "valutatori invitati - %(name)s"
+msgstr "Nella valutazione del %(date)s"
 
 msgid "Results"
-msgstr ""
+msgstr "Risultati"
 
-#, fuzzy
-#| msgid "No units yet"
 msgid "No results yet"
-msgstr "Nessuna unità presente"
+msgstr "Nessun risultato per ora"
 
 msgid "After the first review, the scores show here. After two reviews with the same questionnaire, you see where the scores went up or down."
-msgstr ""
+msgstr "Dopo la prima valutazione, i punteggi vengono mostrati qui. Dopo due valutazioni con lo stesso questionario, puoi vedere dove i punteggi sono aumentati o diminuiti."
 
 msgctxt "the overall score of a review, as a column head"
 msgid "Score"
-msgstr ""
+msgstr "Punteggio"
 
 msgid "Fill from org chart"
-msgstr ""
+msgstr "Compila dall’organigramma"
 
 msgid "Fill from the previous review"
-msgstr ""
+msgstr "Compila dalla valutazione precedente"
 
-#, fuzzy
-#| msgid "All feedback is anonymous. Nobody can see who gave which answer."
 msgid "These people get an invitation when you start a review. Nobody can see who gave which answer."
-msgstr "Tutti i feedback sono anonimi. Nessuno può vedere chi ha dato quale risposta."
+msgstr "Queste persone ricevono un invito quando avvii una valutazione. Nessuno può vedere chi ha dato una determinata risposta."
 
 msgid "A change in this list applies to the next review. A review in progress keeps its reviewers."
-msgstr ""
+msgstr "Una modifica a questo elenco si applica alla prossima valutazione. Una valutazione in corso mantiene i propri valutatori."
 
-#, fuzzy
-#| msgid "For reviewers who are not in Blik yet. Separate multiple emails with commas or newlines."
 msgid "Separate multiple emails with commas or newlines."
-msgstr "Per i valutatori che non sono ancora in Blik. Separa più indirizzi email con virgole o interruzioni di riga."
+msgstr "Separa più indirizzi e-mail con virgole o interruzioni di riga."
 
-#, fuzzy
-#| msgid "Start the review"
 msgid "From the previous review"
-msgstr "Avvia la valutazione"
+msgstr "Dalla valutazione precedente"
 
-#, fuzzy
-#| msgid "The questions could not be loaded. Please try again."
 msgid "The reviewers could not be loaded. Try again."
-msgstr "Le domande non potevano essere caricate. Riprova."
+msgstr "Impossibile caricare i valutatori. Riprova."
 
-#, fuzzy, python-format
-#| msgid "Fewer than %(counter)s reviewer responded. To keep the answers anonymous, the report does not show them."
-#| msgid_plural "Fewer than %(counter)s reviewers responded. To keep the answers anonymous, the report does not show them."
+#, python-format
 msgid "Fewer than %(counter)s person. The report does not show this group."
 msgid_plural "Fewer than %(counter)s people. The report does not show this group."
-msgstr[0] "Meno di %(counter)s revisore ha risposto. Per mantenere anonime le risposte, il rapporto non le mostra."
-msgstr[1] "Meno di %(counter)s revisori hanno risposto. Per mantenere le risposte anonime, il rapporto non le mostra."
+msgstr[0] "Meno di %(counter)s persona. Il report non mostra questo gruppo."
+msgstr[1] "Meno di %(counter)s persone. Il report non mostra questo gruppo."
 
-#, fuzzy
-#| msgid "For reviewers who are not in Blik yet. Separate multiple emails with commas or newlines."
 msgid "Use this only for reviewers who aren't yet in Blik and you don't want to create a profile for. Separate multiple emails with commas or newlines."
-msgstr "Per i valutatori che non sono ancora in Blik. Separa più indirizzi email con virgole o interruzioni di riga."
+msgstr "Utilizza questa opzione solo per i valutatori che non sono ancora in Blik e per i quali non vuoi creare un profilo. Separa più indirizzi e-mail con virgole o interruzioni di riga."
 
-#, fuzzy
-#| msgid "Invite reviewers"
 msgid "Save reviewers"
-msgstr "Invita i valutatori"
+msgstr "Salva valutatori"
 
 msgid "Start a review"
 msgstr "Avvia una valutazione"
@@ -7181,13 +6680,11 @@ msgstr "Il questionario precedente è archiviato. È stato selezionato un questi
 msgid "Feedback Categories"
 msgstr "Categorie di feedback"
 
-#, fuzzy
-#| msgid "Reviewers can open the descriptions below the question."
 msgid "Reviewers come from the list on the person's page."
-msgstr "I valutatori possono aprire le descrizioni sotto la domanda."
+msgstr "I valutatori provengono dall’elenco nella pagina della persona."
 
 msgid "Reviewers come from the org chart."
-msgstr ""
+msgstr "I valutatori provengono dall’organigramma."
 
 msgid "Reviewers are copied from the previous cycle. Reviewers with an email address get their invitation within about five minutes."
 msgstr "I valutatori vengono copiati dal ciclo di valutazione precedente. I valutatori con un indirizzo email riceveranno l’invito entro circa cinque minuti."
@@ -7211,8 +6708,8 @@ msgstr "Non riuscito"
 #, python-format
 msgid "Given up after %(attempts)s attempt. Send the invitation again when the mail server works."
 msgid_plural "Given up after %(attempts)s attempts. Send the invitation again when the mail server works."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Tentativi interrotti dopo %(attempts)s tentativo. Invia nuovamente l’invito quando il server di posta funziona."
+msgstr[1] "Tentativi interrotti dopo %(attempts)s tentativi. Invia nuovamente l’invito quando il server di posta funziona."
 
 msgid "Blik tries again within about five minutes."
 msgstr "Blik riprova entro circa cinque minuti."
@@ -7543,40 +7040,28 @@ msgid "Saving..."
 msgstr "Salvando..."
 
 msgid "All changes saved"
-msgstr ""
+msgstr "Tutte le modifiche salvate"
 
-#, fuzzy
-#| msgid "Export failed. Please try again."
 msgid "Not saved. Trying again."
-msgstr "Esportazione fallita. Riprova."
+msgstr "Non salvato. Nuovo tentativo in corso."
 
 msgid "You are logged out. Log in again in another tab. This page then saves by itself."
-msgstr ""
+msgstr "La sessione è terminata. Accedi di nuovo in un’altra scheda. Questa pagina verrà quindi salvata automaticamente."
 
-#, fuzzy
-#| msgid "Latest questionnaire"
 msgid "Try the whole questionnaire"
-msgstr "Ultimo questionario"
+msgstr "Prova l’intero questionario"
 
-#, fuzzy
-#| msgid "Language"
 msgid "Languages"
-msgstr "Lingua"
+msgstr "Lingue"
 
-#, fuzzy
-#| msgid "Add option"
 msgid "Add a topic"
-msgstr "Aggiungi opzione"
+msgstr "Aggiungi un argomento"
 
-#, fuzzy
-#| msgid "Start the review"
 msgid "What the reviewer sees"
-msgstr "Avvia la valutazione"
+msgstr "Cosa vede il valutatore"
 
-#, fuzzy
-#| msgid "attach report PDF"
 msgid "What the report shows"
-msgstr "allegare il rapporto in PDF"
+msgstr "Cosa mostra il report"
 
 msgid "Create Questionnaire"
 msgstr "Crea un questionario"
@@ -7621,10 +7106,8 @@ msgstr "Un amministratore non ha ancora creato un questionario"
 msgid "Preview: %(name)s"
 msgstr "Anteprima: %(name)s"
 
-#, fuzzy
-#| msgid "Back to Editor"
 msgid "Back to the editor"
-msgstr "Torna all'editore"
+msgstr "Torna all’editor"
 
 #, python-format
 msgid "Sample Report — %(name)s"
@@ -7835,10 +7318,8 @@ msgstr "L'email con questi link a %(email)s è in coda e parte entro circa cinqu
 msgid "Resend the links to the reviewee"
 msgstr "Invia nuovamente i link alla persona valutata"
 
-#, fuzzy
-#| msgid "Answer option"
 msgid "Answers per category"
-msgstr "Opzione risposta"
+msgstr "Risposte per categoria"
 
 #, python-format
 msgid "%(counter)s reviewer"
@@ -7867,8 +7348,8 @@ msgstr "Ricorda a tutti i valutatori in attesa"
 #, python-format
 msgid "%(counter)s invitation is queued and goes out within about five minutes."
 msgid_plural "%(counter)s invitations are queued and go out within about five minutes, one email per reviewer."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%(counter)s invito è in coda e verrà inviato entro circa cinque minuti."
+msgstr[1] "%(counter)s inviti sono in coda e verranno inviati entro circa cinque minuti, un’e-mail per valutatore."
 
 #, python-format
 msgid "%(counter)s unfinished review"
@@ -7921,20 +7402,15 @@ msgstr "Sei sicuro di voler rimuovere questo valutatore dal ciclo?"
 msgid "Set up a new 360-degree feedback review cycle"
 msgstr "Impostare un nuovo ciclo di valutazione a 360 gradi di feedback"
 
-#, fuzzy
-#| msgid "You have no review cycles left."
 msgid "You have no credits left."
-msgstr "Non vi sono più rimasti cicli di valutazione."
+msgstr "Non hai più crediti."
 
-#, fuzzy
-#| msgid "Cycles in progress continue and your reports stay available. To start a new cycle, buy another round or start a subscription."
 msgid "Cycles in progress continue and your reports stay available. To start a new cycle, buy credits or start a subscription."
-msgstr "I cicli in corso continuano e i tuoi report restano disponibili. Per iniziare un nuovo ciclo, acquista un altro round o avvia un abbonamento."
+msgstr "I cicli in corso continuano e i report rimangono disponibili. Per avviare un nuovo ciclo, acquista crediti o attiva un abbonamento."
 
-#, fuzzy, python-format
-#| msgid "Review cycles remaining: <strong>%(cycle_credits)s</strong>. Each cycle you create uses one."
+#, python-format
 msgid "Credits left: <strong>%(cycle_credits)s</strong>. Each cycle you create uses one credit."
-msgstr "cicli di valutazione rimanenti: <strong>%(cycle_credits)s</strong>. Ogni ciclo che crei ne utilizza uno."
+msgstr "Crediti rimanenti: <strong>%(cycle_credits)s</strong>. Ogni ciclo creato utilizza un credito."
 
 msgid "Creation Mode"
 msgstr "Modalità Creazione"
@@ -7951,94 +7427,78 @@ msgstr "Creazione in massa"
 msgid "Create for all active reviewees"
 msgstr "Crea per tutti le persone valutate attivi"
 
-#, fuzzy
-#| msgid "Search for a direct report…"
 msgid "Create for you and your direct reports"
-msgstr "Cerca un collaboratore diretto…"
+msgstr "Crea per te e i tuoi collaboratori diretti"
 
-#, fuzzy
-#| msgid "Department"
 msgid "Departments"
-msgstr "Dipartimento"
+msgstr "Reparti"
 
 msgid "Only the managers and members of the selected departments get a cycle. Select none to create cycles for everyone."
-msgstr ""
+msgstr "Solo i responsabili e i membri dei reparti selezionati ricevono un ciclo. Non selezionare alcun reparto per creare cicli per tutti."
 
-#, fuzzy
-#| msgid "review cycle"
 msgid "Reviewers per cycle"
-msgstr "ciclo di valutazione"
+msgstr "Valutatori per ciclo"
 
 msgid "Derive from org chart"
-msgstr ""
+msgstr "Ricava dall’organigramma"
 
-#, fuzzy
-#| msgid "No units yet"
 msgid "(no units yet)"
-msgstr "Nessuna unità presente"
+msgstr "(nessuna unità per ora)"
 
 msgid "Auto-assign managers, peers, and direct reports based on each reviewee's team memberships. You'll confirm before invitations send."
-msgstr ""
+msgstr "Assegna automaticamente responsabili, pari e collaboratori diretti in base alle appartenenze al team di ogni persona valutata. Confermerai prima dell’invio degli inviti."
 
 msgid "A person's saved list is used when there is one."
-msgstr ""
+msgstr "Viene utilizzato l’elenco salvato della persona, se disponibile."
 
 msgid "Reuse previous settings per cycle"
-msgstr ""
+msgstr "Riutilizza le impostazioni precedenti per ogni ciclo"
 
 msgid "Reuse previous settings per cycle <span style=\"color: var(--text-tertiary); font-weight: normal;\">(no cycles yet)</span>"
-msgstr ""
+msgstr "Riutilizza le impostazioni precedenti per ogni ciclo <span style=\"color: var(--text-tertiary); font-weight: normal;\">(nessun ciclo per ora)</span>"
 
 msgid "Copy the questionnaire, the categories and the reviewer emails of the previous cycle of each person. People without a previous cycle are skipped."
-msgstr ""
+msgstr "Copia il questionario, le categorie e gli indirizzi e-mail dei valutatori dal ciclo precedente di ogni persona. Le persone senza un ciclo precedente vengono ignorate."
 
 msgid "Leave empty"
-msgstr ""
+msgstr "Lascia vuoto"
 
 msgid "Create cycles with no reviewers. You'll assign them per-cycle afterwards."
-msgstr ""
+msgstr "Crea cicli senza valutatori. Li assegnerai successivamente per ciascun ciclo."
 
 #, python-format
 msgid "Build an <a href=\"%(org_chart_url)s\">org chart</a> to unlock one-click bulk cycles in the future."
-msgstr ""
+msgstr "Crea un <a href=\"%(org_chart_url)s\">organigramma</a> per abilitare in futuro la creazione in massa dei cicli con un solo clic."
 
-#, fuzzy
-#| msgid "Bulk creation does not send any emails. You'll review the new cycles and send invitations in the next step."
 msgid "Bulk creation does not send any emails yet. You'll review the new cycles and send invitations in the next step."
-msgstr "La creazione di blocco non invia email. Rivedrai i nuovi cicli e invierai gli inviti nella fase successiva."
+msgstr "La creazione in massa non invia ancora e-mail. Controllerai i nuovi cicli e invierai gli inviti nel passaggio successivo."
 
 msgid "You can only create review cycles for yourself. Contact an administrator to create cycles for other team members."
 msgstr "Puoi creare cicli di valutazione solo per te stesso. Contatta un amministratore per creare cicli per gli altri membri del team."
 
 msgid "Your manager, your peers and your direct reports in the org chart are the reviewers. You confirm before the invitations go out."
-msgstr ""
+msgstr "Il tuo responsabile, i tuoi pari e i tuoi collaboratori diretti presenti nell’organigramma sono i valutatori. Confermerai la selezione prima dell’invio degli inviti."
 
 msgid "The org chart gives you no reviewers."
-msgstr ""
+msgstr "L’organigramma non fornisce alcun valutatore."
 
 msgid "Reuse the settings of your previous cycle"
-msgstr ""
+msgstr "Riutilizza le impostazioni del ciclo precedente"
 
 msgid "Copy the questionnaire, the categories and the reviewer emails of your previous cycle. You confirm before the invitations go out."
-msgstr ""
+msgstr "Copia il questionario, le categorie e gli indirizzi e-mail dei valutatori del ciclo precedente. Confermerai prima dell’invio degli inviti."
 
-#, fuzzy
-#| msgid "You have no review cycles left."
 msgid "You have no previous cycle with reviewers."
-msgstr "Non vi sono più rimasti cicli di valutazione."
+msgstr "Non hai alcun ciclo precedente con valutatori."
 
-#, fuzzy
-#| msgid "Select a reviewee..."
 msgid "Select the reviewers yourself"
-msgstr "Seleziona una persona valutata..."
+msgstr "Seleziona manualmente i valutatori"
 
 msgid "Select the questionnaire and the categories, and invite the reviewers below or later."
-msgstr ""
+msgstr "Seleziona il questionario e le categorie, quindi invita i valutatori qui sotto o in un secondo momento."
 
-#, fuzzy
-#| msgid "Select a questionnaire..."
 msgid "Reviewee and questionnaire"
-msgstr "Seleziona un questionario..."
+msgstr "Persona valutata e questionario"
 
 msgid "Select a reviewee..."
 msgstr "Seleziona una persona valutata..."
@@ -8067,22 +7527,18 @@ msgstr "Seleziona almeno una categoria."
 msgid "Invite Reviewers (Optional)"
 msgstr "valutatori invitati (Opzionale)"
 
-#, fuzzy
-#| msgid "Pick reviewers from your existing people, or add someone new. The system makes anonymous tokens and sends invitations. Names of reviewers are never stored with their responses."
 msgid "Pick reviewers from your existing people, or add a new one. You can also enter raw email addresses at the bottom if the person isn't in Blik yet."
-msgstr "Scegli i revisori tra le persone già presenti, oppure aggiungi qualcuno di nuovo. Il sistema crea token anonimi e invia gli inviti. I nomi dei revisori non vengono mai salvati insieme alle loro risposte."
+msgstr "Scegli i valutatori tra le persone esistenti oppure aggiungine una nuova. Puoi anche inserire direttamente gli indirizzi e-mail in fondo se la persona non è ancora in Blik."
 
 #, python-format
 msgid "This person isn't in the <a href=\"%(org_chart_url)s\">org chart</a> yet, so we can't auto-fill their reviewers. Add them to a unit to make future cycles one-click."
-msgstr ""
+msgstr "Questa persona non è ancora presente nell’<a href=\"%(org_chart_url)s\">organigramma</a>, quindi non possiamo compilare automaticamente i suoi valutatori. Aggiungila a un’unità per semplificare i cicli futuri."
 
-#, fuzzy
-#| msgid "Automatically send email to reviewee when their report is generated"
 msgid "Auto-filled with the reviewee when you pick one above"
-msgstr "Invia automaticamente email alla persona valutata quando viene generato il loro report"
+msgstr "Compilato automaticamente con la persona valutata quando ne selezioni una qui sopra"
 
 msgid "Also save these reviewers as the list on the person's page. It replaces the list that is saved there now."
-msgstr ""
+msgstr "Salva anche questi valutatori come elenco nella pagina della persona. Sostituisce l’elenco attualmente salvato."
 
 msgid "Send invitation emails immediately after creating cycle"
 msgstr "Invia email di invito immediatamente dopo il ciclo di creazione"
@@ -8115,12 +7571,11 @@ msgid "Sort"
 msgstr "Ordina"
 
 msgid "Show deactivated people"
-msgstr ""
+msgstr "Mostra persone disattivate"
 
-#, fuzzy, python-format
-#| msgid "Clear filters"
+#, python-format
 msgid "%(label)s: clear filters"
-msgstr "Filtri trasparenti"
+msgstr "%(label)s: cancella filtri"
 
 msgid "No review cycles match these filters."
 msgstr "Nessun ciclo di valutazione corrisponde a questi filtri."
@@ -8201,7 +7656,7 @@ msgid "<strong>Warning:</strong> This will deactivate the reviewee. Their past r
 msgstr "<strong>Attenzione:</strong> Questo disattiverà la persona valutata. I cicli di valutazione passati rimarranno accessibili, ma non appariranno nelle liste attive."
 
 msgid "If this person has an account, they can then only view their own profile page and their own reports. This does not apply to organization administrators."
-msgstr ""
+msgstr "Se questa persona ha un account, potrà visualizzare solo la propria pagina del profilo e i propri report. Questo non si applica agli amministratori dell’organizzazione."
 
 msgid "Email:"
 msgstr "E-mail:"
@@ -8218,44 +7673,32 @@ msgstr "Dettagli modifica"
 msgid "Start review"
 msgstr "Avvia la valutazione"
 
-#, fuzzy
-#| msgid "Review Details"
 msgid "Details"
-msgstr "Dettagli della recensione"
+msgstr "Dettagli"
 
-#, fuzzy
-#| msgid "Name, email or department"
 msgid "Name, email and department are set."
-msgstr "Nome, email o dipartimento"
+msgstr "Nome, e-mail e reparto sono impostati."
 
-#, fuzzy
-#| msgid "Name and email are required."
 msgid "Name and email are set."
-msgstr "Sono richiesti nome ed email."
+msgstr "Nome ed e-mail sono impostati."
 
-#, fuzzy
-#| msgid "Select at least one feedback category."
 msgid "Select the people who give feedback."
-msgstr "Seleziona almeno una categoria di feedback."
+msgstr "Seleziona le persone che forniscono feedback."
 
 msgid "Blik sends the invitations. You follow the answers here."
-msgstr ""
+msgstr "Blik invia gli inviti. Qui puoi seguire le risposte."
 
 msgid "Read the combined results when the review is closed."
-msgstr ""
+msgstr "Leggi i risultati combinati quando la valutazione è chiusa."
 
-#, fuzzy
-#| msgid "Start the review"
 msgid "For the next review"
-msgstr "Avvia la valutazione"
+msgstr "Per la prossima valutazione"
 
-#, fuzzy, python-format
-#| msgid "%(counter)s pending invitation"
-#| msgid_plural "%(counter)s pending invitations"
+#, python-format
 msgid "%(counter)s reviewer gets an invitation."
 msgid_plural "%(counter)s reviewers get an invitation."
-msgstr[0] "%(counter)s invito in attesa"
-msgstr[1] "%(counter)s inviti in attesa"
+msgstr[0] "%(counter)s valutatore riceve un invito."
+msgstr[1] "%(counter)s valutatori ricevono un invito."
 
 msgid "Edit Reviewee"
 msgstr "Modifica persona valutata"
@@ -8282,13 +7725,11 @@ msgstr "Dipartimento (Opzionale)"
 msgid "Engineering, Marketing, etc."
 msgstr "Ingegneria, Marketing, ecc."
 
-#, fuzzy
-#| msgid "department"
 msgid "New department"
-msgstr "Dipartimento"
+msgstr "Nuovo reparto"
 
 msgid "The person joins this department in the org chart."
-msgstr ""
+msgstr "La persona entra in questo reparto nell’organigramma."
 
 msgid "Language of the emails to this person and of their self-assessment."
 msgstr "Linguaggio delle email a questa persona e della sua autovalutazione."
@@ -8297,22 +7738,20 @@ msgid "Update Reviewee"
 msgstr "Aggiorna persona valutata"
 
 msgid "The new person manages this department"
-msgstr ""
+msgstr "La nuova persona gestisce questo reparto"
 
-#, fuzzy
-#| msgid "Stages (optional)"
 msgid "Manager (optional)"
-msgstr "Fasi (opzionali)"
+msgstr "Responsabile (facoltativo)"
 
 msgid "A new department, managed by this person."
-msgstr ""
+msgstr "Un nuovo reparto gestito da questa persona."
 
 #, python-format
 msgid "A new department, managed by %(name)s."
-msgstr ""
+msgstr "Un nuovo reparto gestito da %(name)s."
 
 msgid "A new department, without a manager yet."
-msgstr ""
+msgstr "Un nuovo reparto senza ancora un responsabile."
 
 msgid "Find people, follow their feedback, and plan the next review."
 msgstr "Trova le persone, monitora i loro feedback e pianifica la prossima valutazione."
@@ -8364,7 +7803,7 @@ msgid "About self vs others"
 msgstr "Su se stessi contro gli altri"
 
 msgid "From the saved list"
-msgstr ""
+msgstr "Dall’elenco salvato"
 
 msgid "Not selected yet"
 msgstr "Non ancora selezionato"
@@ -8497,10 +7936,10 @@ msgid "Minimum responses required to display results. Set to 1 for small teams, 
 msgstr "Risposte minime richieste per mostrare i risultati. Imposta a 1 per i team piccoli, 3+ per i team più grandi. Le autovalutazioni sono sempre mostrate."
 
 msgid "Hide answers below the threshold from managers"
-msgstr ""
+msgstr "Nascondi ai responsabili le risposte sotto la soglia"
 
 msgid "When disabled, managers see all answers in their view of the report. The report of the reviewee always hides the groups below the threshold."
-msgstr ""
+msgstr "Quando questa opzione è disattivata, i responsabili vedono tutte le risposte nella propria vista del report. Il report della persona valutata nasconde sempre i gruppi sotto la soglia."
 
 msgid "Automatically send report email when generated"
 msgstr "Invia automaticamente l'email del report quando viene generata"
@@ -8527,40 +7966,34 @@ msgid "New users can create cycles for others"
 msgstr "I nuovi utenti possono creare cicli per altri"
 
 msgid "New users can then create and run cycles for the people in the units they manage. If disabled, new users can only create cycles for themselves."
-msgstr ""
+msgstr "I nuovi utenti possono quindi creare e gestire cicli per le persone nelle unità che dirigono. Se questa opzione è disattivata, possono creare cicli solo per se stessi."
 
-#, fuzzy
-#| msgid "Review the report"
 msgid "Reviewers from the org chart"
-msgstr "Esamina il rapporto"
+msgstr "Valutatori dall’organigramma"
 
-#, fuzzy
-#| msgid "Aggregated across peer, manager, and direct-report feedback."
 msgid "Levels below a person that give direct-report feedback"
-msgstr "Aggregato tra pari, manager e feedback diretti."
+msgstr "Livelli sotto una persona che forniscono feedback dai collaboratori diretti"
 
 msgid "All the way down"
-msgstr ""
+msgstr "Fino al livello più basso"
 
 msgid "With 1 level, a manager gets feedback from the people in the units they manage. Each more level adds the units below those people."
-msgstr ""
+msgstr "Con 1 livello, un responsabile riceve feedback dalle persone nelle unità che gestisce. Ogni livello aggiuntivo include le unità sotto tali persone."
 
 msgid "Below the first level: only managers"
-msgstr ""
+msgstr "Sotto il primo livello: solo responsabili"
 
 msgid "Below the first level: entire teams"
-msgstr ""
+msgstr "Sotto il primo livello: interi team"
 
 msgid "The first level is always the full team. This choice applies to the levels below it."
-msgstr ""
+msgstr "Il primo livello comprende sempre l’intero team. Questa scelta si applica ai livelli inferiori."
 
 msgid "Entire teams over more than one level give many feedback requests. Example: in a chart of 300 people with \"All the way down\", the person at the top gets 299 reviewers, and each person gets one request for each manager above them."
-msgstr ""
+msgstr "Includere interi team su più livelli genera molte richieste di feedback. Esempio: in un organigramma di 300 persone con «Fino al livello più basso», la persona al vertice riceve 299 valutatori e ogni persona riceve una richiesta per ciascun responsabile sopra di lei."
 
-#, fuzzy
-#| msgid "Your plan, payment method, invoices and review credits."
 msgid "Your plan, payment method, invoices and credits."
-msgstr "Il tuo piano, metodo di pagamento, fatture e crediti di revisione."
+msgstr "Il tuo piano, metodo di pagamento, fatture e crediti."
 
 msgid "Email (SMTP) Settings"
 msgstr "Impostazioni email (SMTP)"
@@ -8996,7 +8429,7 @@ msgid "Can create review cycles for others"
 msgstr "Può creare cicli di valutazione per altri"
 
 msgid "An admin creates cycles for everyone. A member creates and runs cycles for themselves and for the people in the units they manage. Without this, a user can only create cycles for themselves."
-msgstr ""
+msgstr "Un amministratore crea cicli per tutti. Un membro crea e gestisce cicli per se stesso e per le persone nelle unità che dirige. Senza questa autorizzazione, un utente può creare cicli solo per se stesso."
 
 msgid "Can view all reports and cycles"
 msgstr "Può visualizzare tutti i report e i cicli"
@@ -9008,7 +8441,7 @@ msgid "Organization Admins always have this."
 msgstr "Gli amministratori organizzativi hanno sempre questo."
 
 msgid "Shows the API identifiers of review cycles and, for an Organization Admin, the API tokens in the settings. Without this, the interface does not mention the API."
-msgstr ""
+msgstr "Mostra gli identificatori API dei cicli di valutazione e, per un amministratore dell’organizzazione, i token API nelle impostazioni. Senza questa autorizzazione, l’interfaccia non fa riferimento all’API."
 
 msgid "Update Permissions"
 msgstr "Permessi di aggiornamento"
@@ -10539,10 +9972,9 @@ msgstr "Scopri di più sulla Performance Matrix"
 msgid "Question Format:"
 msgstr "Formato della domanda:"
 
-#, fuzzy, python-format
-#| msgid "Rating scale: 1 to 5"
+#, python-format
 msgid "Rating scale: 1 to %(max)s"
-msgstr "Scala di valutazione: da 1 a 5"
+msgstr "Scala di valutazione: da 1 a %(max)s"
 
 msgid "Likert scale options:"
 msgstr "Opzioni di scala Likert:"
@@ -10670,7 +10102,7 @@ msgid "Visual comparison of your performance across all competency areas"
 msgstr "Confronto visivo delle tue prestazioni in tutte le aree di competenza"
 
 msgid "“Overall” is the average of the sections, added so that the chart has three points."
-msgstr ""
+msgstr "«Generale» è la media delle sezioni, aggiunta affinché il grafico abbia tre punti."
 
 msgid "How self-assessment compares to others' feedback (sorted by gap size)"
 msgstr "Come l'autovalutazione si confronta con il feedback degli altri (ordinato per dimensione del divario)"
@@ -11027,7 +10459,7 @@ msgid "Want to explore first?"
 msgstr "Vuoi esplorare prima?"
 
 msgid "This adds 15 example people with review cycles to your organization, so you can look around. They stay in your organization until you delete them."
-msgstr ""
+msgstr "Questo aggiunge alla tua organizzazione 15 persone di esempio con cicli di valutazione, così puoi esplorare Blik. Rimangono nella tua organizzazione finché non le elimini."
 
 msgid "Generate Test Data"
 msgstr "Generazione dei dati di test"

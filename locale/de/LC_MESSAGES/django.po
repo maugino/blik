@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-28 08:32+0000\n"
+"POT-Creation-Date: 2026-12-02 19:04+0000\n"
 "Language: de\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
@@ -918,7 +918,7 @@ msgid "Invalid email skipped in %(category)s: %(email)s"
 msgstr "Ungültige E-Mail-Adresse übersprungen (%(category)s): %(email)s"
 
 msgid "You do not have permission to manage user permissions."
-msgstr "Keine Berechtigung, die Berechtigungen von Benutzer:innen zu verwalten."
+msgstr "Sie haben keine Berechtigung, Benutzerberechtigungen zu verwalten."
 
 msgid "Invalid request: missing required fields."
 msgstr "Ungültige Anfrage: Pflichtfelder fehlen."
