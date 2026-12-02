@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 19:04+0000\n"
+"POT-Creation-Date: 2026-12-02 19:06+0000\n"
 "Language: de\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
@@ -917,8 +917,8 @@ msgstr "Zur Abrechnung"
 msgid "Invalid email skipped in %(category)s: %(email)s"
 msgstr "Ungültige E-Mail-Adresse übersprungen (%(category)s): %(email)s"
 
-msgid "You do not have permission to manage user permissions."
-msgstr "Sie haben keine Berechtigung, Benutzerberechtigungen zu verwalten."
+msgid "You do not have permission to manage organization members."
+msgstr "Sie haben keine Berechtigung, Mitglieder der Organisation zu verwalten."
 
 msgid "Invalid request: missing required fields."
 msgstr "Ungültige Anfrage: Pflichtfelder fehlen."
@@ -936,6 +936,10 @@ msgstr "Herabstufen nicht möglich: Es muss mindestens ein Organisations-Admin b
 #, python-format
 msgid "Successfully promoted %(username)s to Organization Admin."
 msgstr "%(username)s ist jetzt Organisations-Admin."
+
+#, python-format
+msgid "Successfully updated %(username)s to HR/L&D Admin."
+msgstr "%(username)s wurde erfolgreich zum HR/L&D-Administrator aktualisiert."
 
 #, python-format
 msgid "Successfully updated %(username)s to Member role."
@@ -8375,6 +8379,9 @@ msgstr "Rolle"
 msgid "Super Admin"
 msgstr "Super-Admin"
 
+msgid "HR/L&D Admin"
+msgstr "HR/L&D-Administrator"
+
 msgid "Can manage cycles"
 msgstr "Darf Feedbackrunden verwalten"
 
@@ -8413,6 +8420,9 @@ msgstr "Berechtigungen ändern für <strong id=\"%(username_id)s\"></strong>"
 msgid "Can invite members, manage organization settings, and delete organization"
 msgstr "Darf Mitglieder einladen, die Einstellungen der Organisation verwalten und die Organisation löschen"
 
+msgid "Can manage users, questionnaires, review cycles, and reports"
+msgstr "Kann Benutzer, Fragebögen, Bewertungszyklen und Berichte verwalten"
+
 msgid "Regular team member with limited permissions"
 msgstr "Normales Teammitglied mit eingeschränkten Berechtigungen"
 
@@ -8436,6 +8446,12 @@ msgstr "Organisations-Admins haben diese Berechtigung immer."
 
 msgid "Shows the API identifiers of review cycles and, for an Organization Admin, the API tokens in the settings. Without this, the interface does not mention the API."
 msgstr "Zeigt die API-Kennungen der Feedbackrunden und, für Organisations-Admins, die API-Tokens in den Einstellungen. Ohne diese Berechtigung erwähnt die Oberfläche die API nicht."
+
+msgid "Send a password reset email to this user?"
+msgstr "E-Mail zum Zurücksetzen des Passworts an diesen Benutzer senden?"
+
+msgid "Send Password Reset"
+msgstr "Passwort-Zurücksetzung senden"
 
 msgid "Update Permissions"
 msgstr "Berechtigungen aktualisieren"

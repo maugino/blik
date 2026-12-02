@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 19:03+0000\n"
+"POT-Creation-Date: 2026-12-02 19:05+0000\n"
 "Language: de_Informal\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
@@ -917,7 +917,7 @@ msgstr ""
 msgid "Invalid email skipped in %(category)s: %(email)s"
 msgstr ""
 
-msgid "You do not have permission to manage user permissions."
+msgid "You do not have permission to manage organization members."
 msgstr ""
 
 msgid "Invalid request: missing required fields."
@@ -935,6 +935,10 @@ msgstr ""
 
 #, python-format
 msgid "Successfully promoted %(username)s to Organization Admin."
+msgstr ""
+
+#, python-format
+msgid "Successfully updated %(username)s to HR/L&D Admin."
 msgstr ""
 
 #, python-format
@@ -8376,6 +8380,9 @@ msgstr ""
 msgid "Super Admin"
 msgstr ""
 
+msgid "HR/L&D Admin"
+msgstr ""
+
 msgid "Can manage cycles"
 msgstr ""
 
@@ -8414,6 +8421,9 @@ msgstr ""
 msgid "Can invite members, manage organization settings, and delete organization"
 msgstr ""
 
+msgid "Can manage users, questionnaires, review cycles, and reports"
+msgstr ""
+
 msgid "Regular team member with limited permissions"
 msgstr ""
 
@@ -8436,6 +8446,12 @@ msgid "Organization Admins always have this."
 msgstr ""
 
 msgid "Shows the API identifiers of review cycles and, for an Organization Admin, the API tokens in the settings. Without this, the interface does not mention the API."
+msgstr ""
+
+msgid "Send a password reset email to this user?"
+msgstr ""
+
+msgid "Send Password Reset"
 msgstr ""
 
 msgid "Update Permissions"

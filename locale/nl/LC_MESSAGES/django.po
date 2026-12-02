@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 19:04+0000\n"
+"POT-Creation-Date: 2026-12-02 19:06+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -928,8 +928,8 @@ msgstr "Naar facturering"
 msgid "Invalid email skipped in %(category)s: %(email)s"
 msgstr "Ongeldig e-mailadres overgeslagen bij %(category)s: %(email)s"
 
-msgid "You do not have permission to manage user permissions."
-msgstr "Je hebt geen toestemming om gebruikersrechten te beheren."
+msgid "You do not have permission to manage organization members."
+msgstr "Je hebt geen toestemming om leden van de organisatie te beheren."
 
 msgid "Invalid request: missing required fields."
 msgstr "Ongeldig verzoek: verplichte velden ontbreken."
@@ -947,6 +947,10 @@ msgstr "De laatste organisatiebeheerder kan geen lagere rol krijgen."
 #, python-format
 msgid "Successfully promoted %(username)s to Organization Admin."
 msgstr "%(username)s is nu organisatiebeheerder."
+
+#, python-format
+msgid "Successfully updated %(username)s to HR/L&D Admin."
+msgstr "%(username)s is bijgewerkt naar HR/L&D-beheerder."
 
 #, python-format
 msgid "Successfully updated %(username)s to Member role."
@@ -8382,6 +8386,9 @@ msgstr "Rol"
 msgid "Super Admin"
 msgstr "Superbeheerder"
 
+msgid "HR/L&D Admin"
+msgstr "HR/L&D-beheerder"
+
 msgid "Can manage cycles"
 msgstr "Mag feedbackrondes beheren"
 
@@ -8420,6 +8427,9 @@ msgstr "Rechten bijwerken van <strong id=\"%(username_id)s\"></strong>"
 msgid "Can invite members, manage organization settings, and delete organization"
 msgstr "Mag leden uitnodigen, de instellingen van de organisatie beheren en de organisatie verwijderen"
 
+msgid "Can manage users, questionnaires, review cycles, and reports"
+msgstr "Kan gebruikers, vragenlijsten, beoordelingscycli en rapporten beheren"
+
 msgid "Regular team member with limited permissions"
 msgstr "Gewoon teamlid met beperkte rechten"
 
@@ -8443,6 +8453,12 @@ msgstr "Organisatiebeheerders hebben dit recht altijd."
 
 msgid "Shows the API identifiers of review cycles and, for an Organization Admin, the API tokens in the settings. Without this, the interface does not mention the API."
 msgstr "Toont de API-ID's van feedbackrondes en, voor een organisatiebeheerder, de API-tokens in de instellingen. Zonder dit recht noemt de interface de API niet."
+
+msgid "Send a password reset email to this user?"
+msgstr "Een e-mail voor het opnieuw instellen van het wachtwoord naar deze gebruiker sturen?"
+
+msgid "Send Password Reset"
+msgstr "Wachtwoordreset verzenden"
 
 msgid "Update Permissions"
 msgstr "Rechten bijwerken"
