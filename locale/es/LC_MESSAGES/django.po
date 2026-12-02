@@ -1403,7 +1403,7 @@ msgid "Organization details updated successfully."
 msgstr "Los detalles de la organización se actualizaron con éxito."
 
 msgid "Branding updated successfully."
-msgstr "La configuración del correo electrónico se actualizó con éxito."
+msgstr "La identidad visual se ha actualizado correctamente."
 
 msgid "New user settings updated successfully."
 msgstr "Configuración de nuevos usuarios actualizada con éxito."
@@ -1752,7 +1752,7 @@ msgid "Core"
 msgstr "Núcleo"
 
 msgid "The logo file is empty."
-msgstr "El archivo es demasiado grande."
+msgstr "El archivo del logotipo está vacío."
 
 msgid "The logo file must be 2 MB or smaller."
 msgstr "El archivo del logotipo debe tener un tamaño máximo de 2 MB."
@@ -8179,7 +8179,7 @@ msgid "Emails and feedback forms use this language unless a person has their own
 msgstr "Los correos electrónicos y formularios de comentarios usan este lenguaje a menos que la persona tenga el suyo propio."
 
 msgid "Branding"
-msgstr "Pendiente"
+msgstr "Identidad visual"
 
 msgid "Add your organization logo to Blik and to generated reports."
 msgstr "Añade el logotipo de tu organización a Blik y a los informes generados."
@@ -8197,7 +8197,7 @@ msgid "PNG, WebP or SVG. Maximum 2 MB. A transparent background is recommended."
 msgstr "PNG, WebP o SVG. Máximo 2 MB. Se recomienda un fondo transparente."
 
 msgid "Save Branding"
-msgstr "Autoevaluación y los demás"
+msgstr "Guardar identidad visual"
 
 msgid "Remove uploaded logos"
 msgstr "Eliminar los logotipos cargados"
