@@ -19,7 +19,7 @@ from django.db import transaction
 from django.db.models import ProtectedError
 from django.db.models import Avg, Count, Exists, F, Max, OuterRef, Q, Subquery
 from django.db.models.functions import Lower
-from django.http import Http404, HttpResponse, HttpResponseRedirect, JsonResponse
+from django.http import FileResponse, Http404, HttpResponse, HttpResponseRedirect, JsonResponse
 from django.shortcuts import render, redirect, get_object_or_404
 from django.template.loader import render_to_string
 from django.urls import reverse
@@ -3326,6 +3326,43 @@ def send_report_email(request, cycle_uuid):
 
 
 @login_required
+def organization_brand_logo(request, theme):
+    """Serve the signed-in user's organization logo without exposing MEDIA_ROOT."""
+    from core.branding import logo_content_type
+
+    organization = request.organization
+    if not organization:
+        raise Http404
+
+    if theme == 'light':
+        logo = organization.brand_logo_light
+    elif theme == 'dark':
+        logo = organization.brand_logo_dark or organization.brand_logo_light
+    else:
+        raise Http404
+
+    if not logo:
+        raise Http404
+
+    content_type = logo_content_type(logo.name)
+    if not content_type:
+        raise Http404
+
+    try:
+        handle = logo.open('rb')
+    except (FileNotFoundError, OSError, ValueError):
+        raise Http404
+
+    response = FileResponse(
+        handle,
+        content_type=content_type,
+    )
+    response['Cache-Control'] = 'private, max-age=3600'
+    response['X-Content-Type-Options'] = 'nosniff'
+    return response
+
+
+@login_required
 @can_manage_organization_required
 def settings_view(request):
     """Organization and SMTP settings page"""
@@ -3364,6 +3401,81 @@ def settings_view(request):
                     organization.default_language = request.POST['default_language']
                 organization.save()
                 messages.success(request, _('Organization details updated successfully.'))
+
+            elif section == 'branding':
+                from core.branding import validate_brand_logo
+
+                light_upload = request.FILES.get('brand_logo_light')
+                dark_upload = request.FILES.get('brand_logo_dark')
+                same_for_dark = request.POST.get('same_logo_for_dark') == 'on'
+                remove_all = request.POST.get('remove_brand_logos') == '1'
+
+                # Validate both uploads before changing either field.
+                if light_upload:
+                    validate_brand_logo(light_upload)
+                if dark_upload and not same_for_dark:
+                    validate_brand_logo(dark_upload)
+
+                old_light = (
+                    organization.brand_logo_light.name
+                    if organization.brand_logo_light
+                    else ''
+                )
+                old_dark = (
+                    organization.brand_logo_dark.name
+                    if organization.brand_logo_dark
+                    else ''
+                )
+
+                if remove_all:
+                    organization.brand_logo_light = ''
+                    organization.brand_logo_dark = ''
+                else:
+                    if light_upload:
+                        organization.brand_logo_light = light_upload
+
+                    # An empty dark field means use the light logo for both.
+                    if same_for_dark:
+                        organization.brand_logo_dark = ''
+                    elif dark_upload:
+                        organization.brand_logo_dark = dark_upload
+
+                organization.save(
+                    update_fields=[
+                        'brand_logo_light',
+                        'brand_logo_dark',
+                        'updated_at',
+                    ]
+                )
+
+                new_light = (
+                    organization.brand_logo_light.name
+                    if organization.brand_logo_light
+                    else ''
+                )
+                new_dark = (
+                    organization.brand_logo_dark.name
+                    if organization.brand_logo_dark
+                    else ''
+                )
+
+                storage = organization._meta.get_field(
+                    'brand_logo_light'
+                ).storage
+
+                # Delete replaced files only after the database references have
+                # been saved successfully.
+                for old_name in {old_light, old_dark}:
+                    if (
+                        old_name
+                        and old_name not in {new_light, new_dark}
+                    ):
+                        storage.delete(old_name)
+
+                messages.success(
+                    request,
+                    _('Branding updated successfully.')
+                )
 
             elif section == 'registration':
                 # New user settings

@@ -1,7 +1,13 @@
 """
 Context processors for making settings available in templates.
 """
+from pathlib import Path
+
 from django.conf import settings
+from django.templatetags.static import static
+from django.urls import reverse
+
+from core.branding import organization_logo_urls
 
 
 def stripe_settings(request):
@@ -38,6 +44,7 @@ def billing(request):
     }
 
 
+
 def sender_identity(request):
     """The names a user must give before an invitation goes out: see accounts/sender_identity.py."""
     from accounts.sender_identity import missing
@@ -47,3 +54,44 @@ def sender_identity(request):
     if not organization or user is None or not user.is_authenticated:
         return {}
     return {'sender_identity_missing': missing(user, organization)}
+
+
+def branding(request):
+    """Resolve organization branding with deployment assets as fallback."""
+    organization = getattr(request, 'organization', None)
+    light, dark = organization_logo_urls(organization)
+
+    if light == 'light':
+        light = reverse(
+            'organization_brand_logo',
+            kwargs={'theme': 'light'},
+        )
+
+    if dark == 'dark':
+        dark = reverse(
+            'organization_brand_logo',
+            kwargs={'theme': 'dark'},
+        )
+    elif dark == 'light':
+        dark = light
+
+    # Existing deployment-specific Enovis assets remain a backwards-compatible
+    # fallback. They are intentionally ignored by Git and may not exist.
+    static_img = Path(settings.BASE_DIR) / 'static' / 'img' / 'logos'
+    deployment_light = static_img / 'enovis-logo-color.svg'
+    deployment_dark = static_img / 'enovis-logo-white.svg'
+
+    if not light and deployment_light.is_file():
+        light = static('img/logos/enovis-logo-color.svg')
+
+    if not dark:
+        if deployment_dark.is_file():
+            dark = static('img/logos/enovis-logo-white.svg')
+        else:
+            dark = light
+
+    return {
+        'cobranding_enabled': bool(light),
+        'cobrand_logo_light': light,
+        'cobrand_logo_dark': dark or light,
+    }
