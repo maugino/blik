@@ -2,7 +2,11 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: \n"
+<<<<<<< HEAD
 "POT-Creation-Date: 2026-12-02 19:06+0000\n"
+=======
+"POT-Creation-Date: 2026-12-02 19:08+0000\n"
+>>>>>>> feature/manager-report-visibility
 "Language: de\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
@@ -1833,6 +1837,12 @@ msgstr "Unterhalb der ersten Ebene geben nur Personen Feedback, die eine Einheit
 
 msgid "only managers below the first level"
 msgstr "nur Führungskräfte unterhalb der ersten Ebene"
+
+msgid "Allow managers to view feedback reports for people in the units they manage."
+msgstr "Führungskräfte dürfen Feedbackberichte für Personen in den von ihnen geleiteten Einheiten einsehen."
+
+msgid "managers can view direct-report feedback reports"
+msgstr "Führungskräfte können Feedbackberichte direkt unterstellter Mitarbeitender einsehen"
 
 msgid "The dashboard no longer offers to build an org chart"
 msgstr "Das Dashboard schlägt kein Organigramm mehr vor"
@@ -7986,6 +7996,12 @@ msgstr "Unterhalb der ersten Ebene: ganze Teams"
 
 msgid "The first level is always the full team. This choice applies to the levels below it."
 msgstr "Die erste Ebene ist immer das ganze Team. Diese Auswahl gilt für die Ebenen darunter."
+
+msgid "Allow managers to view feedback reports for people in the units they manage"
+msgstr "Führungskräften erlauben, Feedbackberichte für Personen in den von ihnen geleiteten Einheiten einzusehen"
+
+msgid "Turn this off when feedback is purely developmental and should only be available to the participant and authorized report readers."
+msgstr "Deaktivieren Sie diese Option, wenn das Feedback ausschließlich der Entwicklung dient und nur für den Teilnehmer und autorisierte Leser des Berichts verfügbar sein soll."
 
 msgid "Entire teams over more than one level give many feedback requests. Example: in a chart of 300 people with \"All the way down\", the person at the top gets 299 reviewers, and each person gets one request for each manager above them."
 msgstr "Ganze Teams über mehr als eine Ebene führen zu vielen Feedbackanfragen. Beispiel: In einem Organigramm mit 300 Personen und „Bis ganz nach unten“ erhält die Person an der Spitze 299 Feedbackgebende, und jede Person erhält eine Anfrage für jede Führungskraft über ihr."

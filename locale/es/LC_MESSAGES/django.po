@@ -7,7 +7,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
+<<<<<<< HEAD
 "POT-Creation-Date: 2026-12-02 19:06+0000\n"
+=======
+"POT-Creation-Date: 2026-12-02 19:08+0000\n"
+>>>>>>> feature/manager-report-visibility
 "PO-Revision-Date: 2026-11-14 12:08+0000\n"
 "Last-Translator: Chris Maugino <maugino@gmail.com>\n"
 "Language-Team: Spanish\n"
@@ -1843,6 +1847,12 @@ msgstr "Por debajo del primer nivel, solo proporcionan feedback las personas res
 
 msgid "only managers below the first level"
 msgstr "solo responsables por debajo del primer nivel"
+
+msgid "Allow managers to view feedback reports for people in the units they manage."
+msgstr "Permitir que los responsables vean los informes de feedback de las personas de las unidades que gestionan."
+
+msgid "managers can view direct-report feedback reports"
+msgstr "los responsables pueden ver los informes de feedback de sus colaboradores directos"
 
 msgid "The dashboard no longer offers to build an org chart"
 msgstr "El panel de control ya no ofrece crear un organigrama"
@@ -7992,6 +8002,12 @@ msgstr "Por debajo del primer nivel: equipos completos"
 
 msgid "The first level is always the full team. This choice applies to the levels below it."
 msgstr "El primer nivel siempre incluye al equipo completo. Esta opción se aplica a los niveles inferiores."
+
+msgid "Allow managers to view feedback reports for people in the units they manage"
+msgstr "Permitir que los responsables vean los informes de feedback de las personas de las unidades que gestionan"
+
+msgid "Turn this off when feedback is purely developmental and should only be available to the participant and authorized report readers."
+msgstr "Desactiva esta opción cuando el feedback sea exclusivamente para desarrollo y solo deba estar disponible para el participante y los lectores de informes autorizados."
 
 msgid "Entire teams over more than one level give many feedback requests. Example: in a chart of 300 people with \"All the way down\", the person at the top gets 299 reviewers, and each person gets one request for each manager above them."
 msgstr "Los equipos completos en más de un nivel generan muchas solicitudes de feedback. Por ejemplo, en un organigrama de 300 personas con \"Todos los niveles inferiores\", la persona situada en la parte superior recibe feedback de 299 evaluadores y cada persona recibe una solicitud por cada responsable que tenga por encima."

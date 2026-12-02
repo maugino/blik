@@ -2,7 +2,11 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: \n"
+<<<<<<< HEAD
 "POT-Creation-Date: 2026-12-02 19:05+0000\n"
+=======
+"POT-Creation-Date: 2026-12-02 19:07+0000\n"
+>>>>>>> feature/manager-report-visibility
 "Language: de_Informal\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
@@ -1832,6 +1836,12 @@ msgid "Below the first level, only people who manage a unit give feedback"
 msgstr ""
 
 msgid "only managers below the first level"
+msgstr ""
+
+msgid "Allow managers to view feedback reports for people in the units they manage."
+msgstr ""
+
+msgid "managers can view direct-report feedback reports"
 msgstr ""
 
 msgid "The dashboard no longer offers to build an org chart"
@@ -7986,6 +7996,12 @@ msgid "Below the first level: entire teams"
 msgstr ""
 
 msgid "The first level is always the full team. This choice applies to the levels below it."
+msgstr ""
+
+msgid "Allow managers to view feedback reports for people in the units they manage"
+msgstr ""
+
+msgid "Turn this off when feedback is purely developmental and should only be available to the participant and authorized report readers."
 msgstr ""
 
 msgid "Entire teams over more than one level give many feedback requests. Example: in a chart of 300 people with \"All the way down\", the person at the top gets 299 reviewers, and each person gets one request for each manager above them."
