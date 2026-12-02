@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 19:04+0000\n"
+"POT-Creation-Date: 2026-12-02 19:06+0000\n"
 "PO-Revision-Date: 2026-11-09 17:08+0000\n"
 "Last-Translator: Chris Maugino <maugino@gmail.com>\n"
 "Language-Team: Italian\n"
@@ -927,8 +927,8 @@ msgstr "Vai a Fatturazione"
 msgid "Invalid email skipped in %(category)s: %(email)s"
 msgstr "Email non valida saltata in %(category)s: %(email)s"
 
-msgid "You do not have permission to manage user permissions."
-msgstr "Non hai l’autorizzazione per gestire le autorizzazioni degli utenti."
+msgid "You do not have permission to manage organization members."
+msgstr "Non hai l’autorizzazione per gestire i membri dell’organizzazione."
 
 msgid "Invalid request: missing required fields."
 msgstr "Richiesta non valida: campi richiesti mancanti."
@@ -946,6 +946,10 @@ msgstr "Non si può retrocedere l'ultimo amministratore dell'organizzazione."
 #, python-format
 msgid "Successfully promoted %(username)s to Organization Admin."
 msgstr "Promosso con successo %(username)s a Amministratore Organizzativo."
+
+#, python-format
+msgid "Successfully updated %(username)s to HR/L&D Admin."
+msgstr "%(username)s è stato aggiornato correttamente al ruolo di Amministratore HR/L&D."
 
 #, python-format
 msgid "Successfully updated %(username)s to Member role."
@@ -8381,6 +8385,9 @@ msgstr "Ruolo"
 msgid "Super Admin"
 msgstr "Super Admin"
 
+msgid "HR/L&D Admin"
+msgstr "Amministratore HR/L&D"
+
 msgid "Can manage cycles"
 msgstr "Può gestire i cicli"
 
@@ -8419,6 +8426,9 @@ msgstr "Aggiorna i permessi per <strong id=\"%(username_id)s\"></strong>"
 msgid "Can invite members, manage organization settings, and delete organization"
 msgstr "Può invitare i membri, gestire le impostazioni dell'organizzazione ed eliminare l'organizzazione"
 
+msgid "Can manage users, questionnaires, review cycles, and reports"
+msgstr "Può gestire utenti, questionari, cicli di valutazione e report"
+
 msgid "Regular team member with limited permissions"
 msgstr "Membro regolare del team con permessi limitati"
 
@@ -8442,6 +8452,12 @@ msgstr "Gli amministratori organizzativi hanno sempre questo."
 
 msgid "Shows the API identifiers of review cycles and, for an Organization Admin, the API tokens in the settings. Without this, the interface does not mention the API."
 msgstr "Mostra gli identificatori API dei cicli di valutazione e, per un amministratore dell’organizzazione, i token API nelle impostazioni. Senza questa autorizzazione, l’interfaccia non fa riferimento all’API."
+
+msgid "Send a password reset email to this user?"
+msgstr "Inviare un’e-mail per reimpostare la password a questo utente?"
+
+msgid "Send Password Reset"
+msgstr "Invia reimpostazione password"
 
 msgid "Update Permissions"
 msgstr "Permessi di aggiornamento"
