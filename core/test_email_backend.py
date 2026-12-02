@@ -111,6 +111,8 @@ class PowerAutomateBackendTests(TestCase):
                 'html_body': '',
                 'from_email': 'blik@example.com',
                 'attachments': [],
+                'action_url': '',
+                'action_title': '',
             },
         )
 

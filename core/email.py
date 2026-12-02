@@ -68,7 +68,7 @@ def get_from_email():
 
 
 def send_email(subject, message, recipient_list, html_message=None, from_email=None, attachments=None,
-               connection=None):
+               connection=None, action_url=None, action_title=None):
     """
     Send email using Organization SMTP settings.
 
@@ -81,6 +81,8 @@ def send_email(subject, message, recipient_list, html_message=None, from_email=N
         attachments: Optional list of (filename, content, mimetype)
         connection: Optional open email backend, so a batch reuses one SMTP connection
             (defaults to a new connection from get_email_backend())
+        action_url: Optional URL for the primary notification action
+        action_title: Optional localized label for the primary notification action
 
     Returns:
         Number of emails sent (0 or 1)
@@ -97,6 +99,9 @@ def send_email(subject, message, recipient_list, html_message=None, from_email=N
         to=recipient_list,
         connection=backend,
     )
+
+    email.action_url = action_url
+    email.action_title = action_title
 
     if html_message:
         email.attach_alternative(html_message, 'text/html')

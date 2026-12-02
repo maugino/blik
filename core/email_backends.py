@@ -56,6 +56,8 @@ class PowerAutomateBackend(BaseEmailBackend):
                 'html_body': html_body or '',
                 'from_email': message.from_email,
                 'attachments': attachments,
+                'action_url': getattr(message, 'action_url', None) or '',
+                'action_title': getattr(message, 'action_title', None) or '',
             }
 
             try:
