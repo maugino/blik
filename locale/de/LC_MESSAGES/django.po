@@ -13795,3 +13795,28 @@ msgstr "E-Mail zum Zurücksetzen des Passworts an diesen Benutzer senden?"
 
 msgid "Send Password Reset"
 msgstr "Passwort-Zurücksetzung senden"
+
+msgid ""
+"Allow managers to view feedback reports for people in the units they manage."
+msgstr ""
+"Führungskräfte dürfen Feedbackberichte für Personen in den von ihnen "
+"geleiteten Einheiten einsehen."
+
+msgid "managers can view direct-report feedback reports"
+msgstr ""
+"Führungskräfte können Feedbackberichte direkt unterstellter Mitarbeitender "
+"einsehen"
+
+msgid ""
+"Allow managers to view feedback reports for people in the units they manage"
+msgstr ""
+"Führungskräften erlauben, Feedbackberichte für Personen in den von ihnen "
+"geleiteten Einheiten einzusehen"
+
+msgid ""
+"Turn this off when feedback is purely developmental and should only be "
+"available to the participant and authorized report readers."
+msgstr ""
+"Deaktivieren Sie diese Option, wenn das Feedback ausschließlich der "
+"Entwicklung dient und nur für den Teilnehmer und autorisierte Leser des "
+"Berichts verfügbar sein soll."

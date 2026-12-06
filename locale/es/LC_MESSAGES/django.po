@@ -14106,3 +14106,28 @@ msgstr "¿Enviar un correo para restablecer la contraseña a este usuario?"
 
 msgid "Send Password Reset"
 msgstr "Enviar restablecimiento de contraseña"
+
+msgid ""
+"Allow managers to view feedback reports for people in the units they manage."
+msgstr ""
+"Permitir que los responsables vean los informes de feedback de las personas "
+"de las unidades que gestionan."
+
+msgid "managers can view direct-report feedback reports"
+msgstr ""
+"los responsables pueden ver los informes de feedback de sus colaboradores "
+"directos"
+
+msgid ""
+"Allow managers to view feedback reports for people in the units they manage"
+msgstr ""
+"Permitir que los responsables vean los informes de feedback de las personas "
+"de las unidades que gestionan"
+
+msgid ""
+"Turn this off when feedback is purely developmental and should only be "
+"available to the participant and authorized report readers."
+msgstr ""
+"Desactiva esta opción cuando el feedback sea exclusivamente para desarrollo "
+"y solo deba estar disponible para el participante y los lectores de informes"
+" autorizados."

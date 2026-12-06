@@ -12578,3 +12578,19 @@ msgstr ""
 
 msgid "Send Password Reset"
 msgstr ""
+
+msgid ""
+"Allow managers to view feedback reports for people in the units they manage."
+msgstr ""
+
+msgid "managers can view direct-report feedback reports"
+msgstr ""
+
+msgid ""
+"Allow managers to view feedback reports for people in the units they manage"
+msgstr ""
+
+msgid ""
+"Turn this off when feedback is purely developmental and should only be "
+"available to the participant and authorized report readers."
+msgstr ""

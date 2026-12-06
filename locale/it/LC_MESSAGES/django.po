@@ -14294,3 +14294,28 @@ msgstr "Inviare un’e-mail per reimpostare la password a questo utente?"
 
 msgid "Send Password Reset"
 msgstr "Invia reimpostazione password"
+
+msgid ""
+"Allow managers to view feedback reports for people in the units they manage."
+msgstr ""
+"Consenti ai responsabili di visualizzare i report di feedback delle persone "
+"nelle unità che gestiscono."
+
+msgid "managers can view direct-report feedback reports"
+msgstr ""
+"i responsabili possono visualizzare i report di feedback dei collaboratori "
+"diretti"
+
+msgid ""
+"Allow managers to view feedback reports for people in the units they manage"
+msgstr ""
+"Consenti ai responsabili di visualizzare i report di feedback delle persone "
+"nelle unità che gestiscono"
+
+msgid ""
+"Turn this off when feedback is purely developmental and should only be "
+"available to the participant and authorized report readers."
+msgstr ""
+"Disattiva questa opzione quando il feedback è esclusivamente finalizzato "
+"allo sviluppo e deve essere disponibile solo al partecipante e ai lettori "
+"autorizzati del report."

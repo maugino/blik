@@ -13707,3 +13707,26 @@ msgstr ""
 
 msgid "Send Password Reset"
 msgstr "Wachtwoordreset verzenden"
+
+msgid ""
+"Allow managers to view feedback reports for people in the units they manage."
+msgstr ""
+"Sta managers toe feedbackrapporten te bekijken van personen in de units die "
+"zij aansturen."
+
+msgid "managers can view direct-report feedback reports"
+msgstr "managers kunnen feedbackrapporten van direct reports bekijken"
+
+msgid ""
+"Allow managers to view feedback reports for people in the units they manage"
+msgstr ""
+"Managers toestaan feedbackrapporten te bekijken van personen in de units die"
+" zij aansturen"
+
+msgid ""
+"Turn this off when feedback is purely developmental and should only be "
+"available to the participant and authorized report readers."
+msgstr ""
+"Schakel dit uit wanneer de feedback uitsluitend voor ontwikkeling bedoeld is"
+" en alleen beschikbaar mag zijn voor de deelnemer en geautoriseerde lezers "
+"van het rapport."
