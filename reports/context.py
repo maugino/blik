@@ -6,6 +6,16 @@ from .services import (
     get_report_summary,
     radar_axes,
 )
+from reviews.groups import collected, exempt_codes, groups_for, others
+from reviews.palette import PALETTE
+
+
+def report_group_data(groups):
+    return [
+        {'code': group.code, 'label': str(group.label),
+         'colour': 'self' if group.is_self else group.colour if group.colour in PALETTE else 'none'}
+        for group in groups
+    ]
 
 
 def display_report_data(report):
@@ -15,7 +25,9 @@ def display_report_data(report):
     """
     cycle = report.cycle
     threshold = cycle.organization.min_responses_for_anonymity
-    anonymized = apply_display_anonymization(report.report_data, min_threshold=threshold)
+    groups = groups_for(cycle)
+    anonymized = apply_display_anonymization(
+        report.report_data, min_threshold=threshold, exempt_categories=exempt_codes(groups), groups=groups)
     _leave_out_trends_from_hidden_previous(anonymized, cycle, threshold)
     return with_texts(anonymized, cycle.questionnaire, cycle.reviewee.name)
 
@@ -36,7 +48,15 @@ def build_report_context(report, *, is_admin_view):
 
     # From the data the reader may see, so the axis added for two sections holds no hidden group
     section_scores = (display_data.get('charts') or {}).get('section_scores') or {}
-    axes = radar_axes(section_scores)
+    groups = groups_for(cycle)
+    axes = radar_axes(section_scores, groups)
+    summary = get_report_summary(report)
+    report_groups = report_group_data(groups)
+    known = {group.code for group in groups}
+    report_groups.extend(
+        {'code': code, 'label': code, 'colour': 'none'}
+        for code in summary['by_category'] if code not in known
+    )
 
     return {
         'radar_axes': axes,
@@ -45,9 +65,12 @@ def build_report_context(report, *, is_admin_view):
         'report': report,
         'report_data': display_data,
         'display_data': display_data,
-        'summary': get_report_summary(report),
+        'summary': summary,
         'questionnaire': cycle.questionnaire.translated(),
         'is_admin_view': is_admin_view,
+        'report_groups_list': groups,
+        'report_groups': report_groups,
+        'report_others': others(collected(cycle)),
     }
 
 
@@ -60,6 +83,6 @@ def _leave_out_trends_from_hidden_previous(display_data, cycle, threshold):
     if 'overall_trend' not in comparison and 'section_trends' not in comparison:
         return
     previous = _get_previous_cycle_report(cycle)
-    if previous and _hidden_groups(previous.report_data, threshold, ['self', 'manager']):
+    if previous and _hidden_groups(previous.report_data, threshold, exempt_codes(groups_for(previous.cycle))):
         comparison.pop('overall_trend', None)
         comparison.pop('section_trends', None)
