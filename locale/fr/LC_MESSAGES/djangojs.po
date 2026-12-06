@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 12:48+0000\n"
+"POT-Creation-Date: 2026-12-03 22:53+0000\n"
 "PO-Revision-Date: 2026-11-14 12:03:00+0000\n"
 "Last-Translator: Chris Maugino <maugino@gmail.com>\n"
 "Language-Team: French\n"
@@ -19,8 +19,10 @@ msgstr ""
 
 msgid "Restored %(count)s draft answer (Step %(step)s)"
 msgid_plural "Restored %(count)s draft answers (Step %(step)s)"
-msgstr[0] "%(count)s réponse enregistrée en brouillon restaurée (étape %(step)s)"
-msgstr[1] "%(count)s réponses enregistrées en brouillon restaurées (étape %(step)s)"
+msgstr[0] ""
+"%(count)s réponse enregistrée en brouillon restaurée (étape %(step)s)"
+msgstr[1] ""
+"%(count)s réponses enregistrées en brouillon restaurées (étape %(step)s)"
 
 msgid "Restored %(count)s draft answer"
 msgid_plural "Restored %(count)s draft answers"
@@ -31,10 +33,13 @@ msgid "Step %(step)s of %(total)s"
 msgstr "Étape %(step)s sur %(total)s"
 
 msgid "Please answer all required questions before continuing."
-msgstr "Veuillez répondre à toutes les questions obligatoires avant de continuer."
+msgstr ""
+"Veuillez répondre à toutes les questions obligatoires avant de continuer."
 
 msgid "Please complete all required questions. Check step %(step)s."
-msgstr "Veuillez répondre à toutes les questions obligatoires. Vérifiez l’étape %(step)s."
+msgstr ""
+"Veuillez répondre à toutes les questions obligatoires. Vérifiez l’étape "
+"%(step)s."
 
 msgid "Submitting..."
 msgstr "Envoi en cours..."
@@ -50,18 +55,6 @@ msgstr "Erreur réseau. Veuillez vérifier votre connexion et réessayer."
 
 msgid "Please fix the following:"
 msgstr "Merci de corriger les points suivants :"
-
-msgid "Self"
-msgstr "Auto-évaluation"
-
-msgid "Peers"
-msgstr "Pairs"
-
-msgid "Manager"
-msgstr "Manager"
-
-msgid "Direct Reports"
-msgstr "Collaborateurs directs"
 
 msgid "Others Average"
 msgstr "Moyenne des autres"
@@ -100,3 +93,15 @@ msgstr ""
 
 msgid "Remove %(name)s"
 msgstr ""
+
+msgid "Self"
+msgstr "Auto-évaluation"
+
+msgid "Peers"
+msgstr "Pairs"
+
+msgid "Manager"
+msgstr "Manager"
+
+msgid "Direct Reports"
+msgstr "Collaborateurs directs"
