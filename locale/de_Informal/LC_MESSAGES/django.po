@@ -12629,3 +12629,21 @@ msgid ""
 "combined. Scores and written comments from those groups are shown together "
 "and cannot be attributed to either group."
 msgstr ""
+
+msgid "Continue self-assessment"
+msgstr ""
+
+msgid "Start self-assessment"
+msgstr ""
+
+msgid "Continue feedback"
+msgstr ""
+
+msgid "Start feedback"
+msgstr ""
+
+msgid "View your feedback forms"
+msgstr ""
+
+msgid "View your cycle"
+msgstr ""

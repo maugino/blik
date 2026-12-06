@@ -405,6 +405,8 @@ def send_token_email(token, reminder=False, connection=None):
         send_email(
             subject=subject, message=text, recipient_list=[token.reviewer_email], html_message=html,
             connection=connection,
+            action_url=feedback_url,
+            action_title=(_('Continue self-assessment') if reminder and is_self_token(token) else _('Start self-assessment') if is_self_token(token) else _('Continue feedback') if reminder else _('Start feedback')),
         )
 
 
@@ -577,6 +579,8 @@ def send_bundle_email(email, tokens, reminder=False, connection=None):
             key, language, email_texts(organization, key, language), {'organization': organization.name}, context)
         send_email(
             subject=subject, message=text, recipient_list=[email], html_message=html, connection=connection,
+            action_url=context['overview_url'],
+            action_title=_('View your feedback forms'),
         )
 
 
@@ -749,6 +753,8 @@ def send_close_check_emails(dry_run=False):
                     message=render_to_string(f'{template}.txt', context),
                     recipient_list=[recipient],
                     html_message=render_to_string(f'{template}.html', context),
+                    action_url=dashboard_url,
+                    action_title=_('View your cycle'),
                 )
 
             cycle.close_check_sent_at = timezone.now()

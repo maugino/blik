@@ -13775,3 +13775,21 @@ msgstr ""
 "Direct reports gecombineerd. Scores en schriftelijke opmerkingen uit deze "
 "groepen worden samen weergegeven en kunnen niet aan een van beide groepen "
 "worden toegeschreven."
+
+msgid "Continue self-assessment"
+msgstr "Zelfbeoordeling voortzetten"
+
+msgid "Start self-assessment"
+msgstr "Zelfbeoordeling starten"
+
+msgid "Continue feedback"
+msgstr "Feedback voortzetten"
+
+msgid "Start feedback"
+msgstr "Feedback starten"
+
+msgid "View your feedback forms"
+msgstr "Je feedbackformulieren bekijken"
+
+msgid "View your cycle"
+msgstr "Je cyclus bekijken"

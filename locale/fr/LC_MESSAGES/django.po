@@ -14808,3 +14808,21 @@ msgstr ""
 "collaborateurs directs ont été combinés. Les scores et les commentaires "
 "écrits de ces groupes sont présentés ensemble et ne peuvent être attribués à"
 " aucun des deux groupes."
+
+msgid "Continue self-assessment"
+msgstr "Continuer l’auto-évaluation"
+
+msgid "Start self-assessment"
+msgstr "Commencer l’auto-évaluation"
+
+msgid "Continue feedback"
+msgstr "Continuer le feedback"
+
+msgid "Start feedback"
+msgstr "Commencer le feedback"
+
+msgid "View your feedback forms"
+msgstr "Afficher vos formulaires de feedback"
+
+msgid "View your cycle"
+msgstr "Afficher votre cycle"

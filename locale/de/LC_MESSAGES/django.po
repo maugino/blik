@@ -13865,3 +13865,21 @@ msgstr ""
 "direkt unterstellte Mitarbeitende kombiniert. Bewertungen und schriftliche "
 "Kommentare dieser Gruppen werden gemeinsam angezeigt und können keiner der "
 "beiden Gruppen zugeordnet werden."
+
+msgid "Continue self-assessment"
+msgstr "Selbsteinschätzung fortsetzen"
+
+msgid "Start self-assessment"
+msgstr "Selbsteinschätzung starten"
+
+msgid "Continue feedback"
+msgstr "Feedback fortsetzen"
+
+msgid "Start feedback"
+msgstr "Feedback starten"
+
+msgid "View your feedback forms"
+msgstr "Ihre Feedbackformulare anzeigen"
+
+msgid "View your cycle"
+msgstr "Ihren Zyklus anzeigen"

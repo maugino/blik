@@ -1356,6 +1356,8 @@ def send_report_ready_notification(report, request=None, pdf=None):
                 recipient_list=[reviewee.email],
                 html_message=html_message,
                 attachments=[(pdf_filename(report), pdf, 'application/pdf')] if attach else None,
+                action_url=report_url,
+                action_title=_('View your report'),
             )
 
         stats['sent'] += 1

@@ -14364,3 +14364,21 @@ msgstr ""
 "diretti è stato combinato. I punteggi e i commenti scritti di questi gruppi "
 "vengono mostrati insieme e non possono essere attribuiti a uno dei due "
 "gruppi."
+
+msgid "Continue self-assessment"
+msgstr "Continua l’autovalutazione"
+
+msgid "Start self-assessment"
+msgstr "Inizia l’autovalutazione"
+
+msgid "Continue feedback"
+msgstr "Continua il feedback"
+
+msgid "Start feedback"
+msgstr "Inizia il feedback"
+
+msgid "View your feedback forms"
+msgstr "Visualizza i tuoi moduli di feedback"
+
+msgid "View your cycle"
+msgstr "Visualizza il tuo ciclo"
