@@ -54,6 +54,16 @@ urlpatterns = [
     path('dashboard/reviewees/', admin_views.reviewee_list, name='reviewee_list'),
     path('dashboard/reviewees/create/', admin_views.reviewee_create, name='reviewee_create'),
     path('dashboard/reviewees/<uuid:reviewee_uuid>/', admin_views.reviewee_detail, name='reviewee_detail'),
+    path(
+        'dashboard/reviewees/<uuid:reviewee_uuid>/reviewer-nominations/import/',
+        admin_views.reviewee_nomination_import,
+        name='reviewee_nomination_import',
+    ),
+    path(
+        'dashboard/reviewees/<uuid:reviewee_uuid>/reviewer-nominations/confirm/',
+        admin_views.reviewee_nomination_import_confirm,
+        name='reviewee_nomination_import_confirm',
+    ),
     path('dashboard/reviewees/<uuid:reviewee_uuid>/chart-relation/', admin_views.reviewee_chart_relation, name='reviewee_chart_relation'),
     path('dashboard/reviewees/quick-create/', admin_views.reviewee_quick_create, name='reviewee_quick_create'),
     path('dashboard/reviewees/<uuid:reviewee_uuid>/edit/', admin_views.reviewee_edit, name='reviewee_edit'),
@@ -69,7 +79,23 @@ urlpatterns = [
     path('dashboard/questionnaires/<uuid:questionnaire_uuid>/sample-report/', admin_views.questionnaire_sample_report, name='questionnaire_sample_report'),
     # Org chart
     path('dashboard/org-chart/', admin_views.org_chart, name='org_chart'),
+
     path('dashboard/org-chart/place/', admin_views.org_chart_place, name='org_chart_place'),
+    path(
+        'dashboard/org-chart/reviewer-nominations/<uuid:reviewee_uuid>/export/',
+        admin_views.reviewer_nomination_export,
+        name='reviewer_nomination_export',
+    ),
+    path(
+        'dashboard/org-chart/reviewer-nominations/import/preview/',
+        admin_views.reviewer_nomination_import_preview,
+        name='reviewer_nomination_import_preview',
+    ),
+    path(
+        'dashboard/org-chart/reviewer-nominations/import/confirm/',
+        admin_views.reviewer_nomination_import_confirm,
+        name='reviewer_nomination_import_confirm',
+    ),
     path('dashboard/org-chart/import/', admin_views.org_chart_import, name='org_chart_import'),
     path('dashboard/org-chart/import/columns/', admin_views.org_chart_import_map, name='org_chart_import_map'),
     path('dashboard/org-chart/units/create/', admin_views.org_chart_unit_create, name='org_chart_unit_create'),
