@@ -85,7 +85,10 @@ def _group_polygons(section_scores, polygon, dots, groups):
     A group hidden for anonymity has no scores here, or an 'insufficient' marker instead of a number: it gets none.
     """
     polygons = []
-    for category in [group.code for group in groups]:
+    for category in [
+        *[group.code for group in groups],
+        'combined_anonymous',
+    ]:
         scores = [cats.get(category) for cats in section_scores.values()]
         scores = [score if isinstance(score, (int, float)) else None for score in scores]
         if any(score is not None for score in scores):

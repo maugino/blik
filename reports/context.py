@@ -27,7 +27,12 @@ def display_report_data(report):
     threshold = cycle.organization.min_responses_for_anonymity
     groups = groups_for(cycle)
     anonymized = apply_display_anonymization(
-        report.report_data, min_threshold=threshold, exempt_categories=exempt_codes(groups), groups=groups)
+        report.report_data,
+        min_threshold=threshold,
+        exempt_categories=exempt_codes(groups),
+        groups=groups,
+        combine_small_groups=cycle.organization.combine_small_reviewer_groups,
+    )
     _leave_out_trends_from_hidden_previous(anonymized, cycle, threshold)
     return with_texts(anonymized, cycle.questionnaire, cycle.reviewee.name)
 

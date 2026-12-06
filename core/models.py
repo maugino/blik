@@ -39,6 +39,15 @@ class Organization(TimeStampedModel):
         verbose_name=_('hide answers below the threshold from managers')
     )
     # The default for new review cycles. A cycle keeps its own copy: ReviewCycle.send_links_email.
+    combine_small_reviewer_groups = models.BooleanField(
+        default=False,
+        help_text=_(
+            'Combine peer and direct-report feedback when either group is below '
+            'the anonymity threshold but they meet it together.'
+        ),
+        verbose_name=_('combine small reviewer groups')
+    )
+
     send_reviewee_links_email = models.BooleanField(
         default=True,
         help_text=_('Send the reviewee an email with the links to share when a review cycle starts'),

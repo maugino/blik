@@ -31,10 +31,16 @@
     }
 
     const reportGroups = JSON.parse(document.getElementById('report-groups').textContent);
-    const groupCodes = reportGroups.map(group => group.code);
+    const groupCodes = [
+    ...reportGroups.map(group => group.code),
+    'combined_anonymous'
+];
 
     // Category display names
-    const categoryLabels = {'others_avg': gettext('Others Average')};
+    const categoryLabels = {
+    'others_avg': gettext('Others Average'),
+    'combined_anonymous': gettext('Combined Anonymous Feedback')
+};
     reportGroups.forEach(group => { categoryLabels[group.code] = group.label; });
 
     /**

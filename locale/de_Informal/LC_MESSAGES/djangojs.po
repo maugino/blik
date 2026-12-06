@@ -1,3 +1,4 @@
+#
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: \n"
@@ -76,4 +77,19 @@ msgid "Network error. Try again."
 msgstr ""
 
 msgid "Remove %(name)s"
+msgstr ""
+
+msgid "Self"
+msgstr ""
+
+msgid "Peers"
+msgstr ""
+
+msgid "Manager"
+msgstr ""
+
+msgid "Direct Reports"
+msgstr ""
+
+msgid "Combined Anonymous Feedback"
 msgstr ""

@@ -216,6 +216,25 @@ def _feedback_groups(summary, hidden, message, groups=None):
     counts = summary.get('by_category') or {}
     groups = groups or groups_for()
     lines = []
+    combined_code = 'combined_anonymous'
+    combined_count = counts.get(combined_code, 0)
+    if combined_count:
+        if combined_code in hidden:
+            lines.append({
+                'category': combined_code,
+                'hidden': True,
+                'text': message,
+            })
+        else:
+            lines.append({
+                'category': combined_code,
+                'text': ngettext(
+                    '%(count)s combined feedback response',
+                    '%(count)s combined feedback responses',
+                    combined_count,
+                ) % {'count': combined_count},
+            })
+
     for group in [*others(groups), *(group for group in groups if group.is_self)]:
         category = group.code
         if not counts.get(category):
@@ -248,6 +267,12 @@ def _section_table(data, insights, comparison, groups=None):
     groups = groups or groups_for()
     own_code = next((group.code for group in groups if group.is_self), None)
     columns = [g.code for g in others(groups) if any(g.code in cats for cats in summary.values())]
+    if any(
+        'combined_anonymous' in categories
+        for categories in summary.values()
+    ):
+        columns.append('combined_anonymous')
+
     hidden = {}
     rows = []
     for name, categories in summary.items():
@@ -284,7 +309,8 @@ def _section_table(data, insights, comparison, groups=None):
     return {
         'groups': columns,
         'groups_apart': len(columns) > MAX_GROUP_COLUMNS or sum(
-            len(str(label_of(groups, code, 'short'))) for code in columns) > MAX_GROUP_LETTERS,
+            len('Combined Feedback' if code == 'combined_anonymous'
+            else str(label_of(groups, code, 'short'))) for code in columns) > MAX_GROUP_LETTERS,
         'has_self': any(row['self'] is not None for row in rows),
         'rows': rows,
         'hidden': list(hidden.items()),

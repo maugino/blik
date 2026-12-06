@@ -96,3 +96,6 @@ msgstr "Manager"
 
 msgid "Direct Reports"
 msgstr "Collaboratori diretti"
+
+msgid "Combined Anonymous Feedback"
+msgstr ""

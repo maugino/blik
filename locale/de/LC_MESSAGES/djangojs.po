@@ -1,3 +1,4 @@
+#
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: \n"
@@ -35,7 +36,9 @@ msgid "Submit Feedback"
 msgstr "Feedback absenden"
 
 msgid "Network error. Please check your connection and try again."
-msgstr "Netzwerkfehler. Bitte prüfen Sie Ihre Verbindung und versuchen Sie es erneut."
+msgstr ""
+"Netzwerkfehler. Bitte prüfen Sie Ihre Verbindung und versuchen Sie es "
+"erneut."
 
 msgid "Please fix the following:"
 msgstr "Bitte korrigieren Sie Folgendes:"
@@ -77,3 +80,18 @@ msgstr "Netzwerkfehler. Bitte erneut versuchen."
 
 msgid "Remove %(name)s"
 msgstr "%(name)s entfernen"
+
+msgid "Self"
+msgstr "Selbst"
+
+msgid "Peers"
+msgstr "Kolleg:innen"
+
+msgid "Manager"
+msgstr "Führungskraft"
+
+msgid "Direct Reports"
+msgstr "Direkte Mitarbeitende"
+
+msgid "Combined Anonymous Feedback"
+msgstr ""

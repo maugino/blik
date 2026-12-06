@@ -9,7 +9,7 @@ from core.email import send_email
 from core.url import get_absolute_url
 from .models import Report
 from reviews.models import Response, ReviewCycle
-from reviews.groups import SELF, exempt_codes, groups_for, min_valid_for, others, sorted_codes
+from reviews.groups import Group, SELF, exempt_codes, groups_for, min_valid_for, others, sorted_codes
 from core.models import Organization
 from statistics import mean, stdev, median
 import copy
@@ -20,6 +20,11 @@ from .scoring import score_on_five
 
 # Version of report_data's layout: 2 stores codes and numbers where version 1 stored English text
 REPORT_SCHEMA = 2
+
+# Synthetic display category. Never a reviewer invitation group.
+COMBINED_ANONYMOUS_CATEGORY = 'combined_anonymous'
+
+
 
 
 def others_values(scores):
@@ -246,7 +251,251 @@ def _calculate_peer_benchmarks(cycle, section_summary):
     return benchmarks if benchmarks else None
 
 
-def apply_display_anonymization(report_data, min_threshold, exempt_categories=None, groups=None):
+def _combined_category_result(question_data, category_data):
+    """Build display data for a combined reviewer group from its raw responses."""
+    responses = []
+    unmapped = 0
+
+    for data in category_data:
+        responses.extend(data.get('responses') or [])
+        unmapped += data.get('unmapped', 0)
+
+    result = {
+        'count': sum(data.get('count', 0) for data in category_data),
+        'responses': responses,
+    }
+
+    if unmapped:
+        result['unmapped'] = unmapped
+
+    question_type = question_data.get('question_type')
+    config = question_data.get('question_config') or {}
+    options = question_data.get('options') or []
+    weight_by_id = {option['id']: option.get('weight') for option in options}
+
+    if question_type in ('rating', 'scale'):
+        numeric = [r for r in responses if isinstance(r, (int, float))]
+        if numeric:
+            result['avg'] = round(sum(numeric) / len(numeric), 2)
+            if question_type == 'rating':
+                result['distribution'] = {
+                    str(value): count
+                    for value, count in Counter(numeric).items()
+                }
+
+    elif question_type in ('likert', 'single_choice'):
+        values = [r for r in responses if r]
+        if values:
+            result['distribution'] = count_answers(values)
+
+            if question_type == 'single_choice' and config.get('scoring_enabled'):
+                scores = [
+                    weight_by_id[value]
+                    for value in values
+                    if weight_by_id.get(value) is not None
+                ]
+                if scores:
+                    result['avg'] = round(sum(scores) / len(scores), 2)
+
+    elif question_type == 'multiple_choice':
+        selected = []
+
+        for response in responses:
+            if response and isinstance(response, list):
+                selected.extend(response)
+
+        if selected:
+            result['distribution'] = count_answers(selected)
+
+        if config.get('scoring_enabled'):
+            scores = []
+
+            for response in responses:
+                if not response or not isinstance(response, list):
+                    continue
+
+                weights = [
+                    weight_by_id[value]
+                    for value in response
+                    if weight_by_id.get(value) is not None
+                ]
+
+                if weights:
+                    scores.append(sum(weights))
+
+            if scores:
+                result['avg'] = round(sum(scores) / len(scores), 2)
+
+    return result
+
+
+def _combine_small_reviewer_groups(report_data, min_threshold, groups):
+    """
+    Preserve anonymous feedback by pooling reviewer categories when necessary.
+
+    Rules:
+    - self and manager are never pooled;
+    - two or more below-threshold anonymous groups are pooled when their total
+      reaches the threshold;
+    - otherwise, a below-threshold group is rescued with one category that
+      already meets the threshold;
+    - the rescue partner is chosen by relationship proximity;
+    - a category that already meets the threshold stays separate unless it is
+      needed to rescue feedback that would otherwise be hidden.
+    """
+
+    # Use active configured groups, retaining the original anonymity rules.
+    eligible = [
+        group for group in groups
+        if not group.is_self and group.kind != 'manager'
+    ]
+
+    eligible_codes = tuple(group.code for group in eligible)
+    kind_by_code = {
+        group.code: group.kind for group in eligible
+    }
+
+    # Original proximity rules, expressed in group kinds.
+    kind_priority = {
+        'direct_report': ('peer', 'other'),
+        'peer': ('direct_report', 'other'),
+        'other': ('peer', 'direct_report'),
+    }
+
+    rescue_priority = {}
+
+    for group in eligible:
+        preferred = kind_priority.get(group.kind, ())
+
+        rescue_priority[group.code] = tuple(
+            candidate.code
+            for kind in preferred
+            for candidate in eligible
+            if candidate.kind == kind
+            and candidate.code != group.code
+        )
+
+    counts = reviewer_counts(report_data)
+    present = {
+        category: counts.get(category, 0)
+        for category in eligible_codes
+        if counts.get(category, 0) > 0
+    }
+    small = {
+        category: count
+        for category, count in present.items()
+        if count < min_threshold
+    }
+
+    if not small:
+        return copy.deepcopy(report_data), False
+
+    categories_to_combine = tuple(small)
+
+    # First preference: combine only the small groups, preserving every group
+    # that already meets the threshold as a separate category.
+    if len(small) >= 2 and sum(small.values()) >= min_threshold:
+        pass
+    else:
+        safe = {
+            category: count
+            for category, count in present.items()
+            if category not in small and count >= min_threshold
+        }
+        if not safe:
+            return copy.deepcopy(report_data), False
+
+        # Pick one safe partner. For a single small group this follows its
+        # explicit relationship priority. For several small groups whose total
+        # is still too low, choose the partner with the best combined ranking.
+        def partner_rank(candidate):
+            ranks = []
+            for category in small:
+                priority = rescue_priority.get(
+                    category,
+                    eligible_codes,
+                )
+                try:
+                    ranks.append(priority.index(candidate))
+                except ValueError:
+                    ranks.append(len(priority))
+            return (sum(ranks), safe[candidate], candidate)
+
+        partner = min(safe, key=partner_rank)
+        categories_to_combine = (*small, partner)
+
+        if sum(present[category] for category in categories_to_combine) < min_threshold:
+            return copy.deepcopy(report_data), False
+
+    combined_data = copy.deepcopy(report_data)
+
+    for section_data in combined_data.get('by_section', {}).values():
+        for question_data in section_data.get('questions', {}).values():
+            by_category = question_data.get('by_category', {})
+
+            sources = [
+                by_category[category]
+                for category in categories_to_combine
+                if category in by_category
+            ]
+
+            if not sources:
+                continue
+
+            for category in categories_to_combine:
+                by_category.pop(category, None)
+
+            by_category[COMBINED_ANONYMOUS_CATEGORY] = (
+                _combined_category_result(question_data, sources)
+            )
+
+            old_order = question_data.get('category_order') or []
+            new_order = []
+            combined_added = False
+
+            for category in old_order:
+                if category in categories_to_combine:
+                    if not combined_added:
+                        new_order.append(COMBINED_ANONYMOUS_CATEGORY)
+                        combined_added = True
+                elif category in by_category:
+                    new_order.append(category)
+
+            if (
+                COMBINED_ANONYMOUS_CATEGORY in by_category
+                and COMBINED_ANONYMOUS_CATEGORY not in new_order
+            ):
+                new_order.append(COMBINED_ANONYMOUS_CATEGORY)
+
+            question_data['category_order'] = new_order
+
+
+    display_groups = tuple(groups) + (
+        Group(
+            COMBINED_ANONYMOUS_CATEGORY,
+            'other',
+            name='Combined Anonymous Feedback',
+        ),
+    )
+
+    insights, section_summary = _calculate_insights(combined_data, groups=display_groups)
+    combined_data['insights'] = insights
+    combined_data['section_summary'] = section_summary
+    combined_data['charts'] = _calculate_chart_data(combined_data, groups=display_groups)
+
+    # These were calculated using the original category structure.
+    combined_data.pop('peer_benchmarks', None)
+
+    if comparison := combined_data.get('comparison'):
+        comparison.pop('overall_trend', None)
+        comparison.pop('section_trends', None)
+
+    combined_data['combined_anonymous_feedback'] = True
+
+    return combined_data, True
+
+
+def apply_display_anonymization(report_data, min_threshold, exempt_categories=None, groups=None, combine_small_groups=False):
     """
     Apply anonymization filtering to report data for display purposes.
 
@@ -278,6 +527,23 @@ def apply_display_anonymization(report_data, min_threshold, exempt_categories=No
         groups = groups_for()
     if exempt_categories is None:
         exempt_categories = exempt_codes(groups)
+
+
+    if combine_small_groups:
+        report_data, _was_combined = _combine_small_reviewer_groups(
+            report_data,
+            min_threshold,
+            groups,
+        )
+
+        if _was_combined:
+            groups = tuple(groups) + (
+                Group(
+                    COMBINED_ANONYMOUS_CATEGORY,
+                    'other',
+                    name='Combined Anonymous Feedback',
+                ),
+            )
 
     # Deep copy to avoid modifying original data
     filtered_data = copy.deepcopy(report_data)
