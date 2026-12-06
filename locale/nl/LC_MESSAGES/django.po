@@ -13793,3 +13793,64 @@ msgstr "Je feedbackformulieren bekijken"
 
 msgid "View your cycle"
 msgstr "Je cyclus bekijken"
+
+msgid "Branding updated successfully."
+msgstr "Huisstijl bijgewerkt."
+
+msgid "The logo file is empty."
+msgstr "Het logobestand is leeg."
+
+msgid "The logo file must be 2 MB or smaller."
+msgstr "Het logobestand mag maximaal 2 MB groot zijn."
+
+msgid "Upload a PNG, WebP or SVG logo."
+msgstr "Upload een logo als PNG, WebP of SVG."
+
+msgid "The uploaded file does not match its file type."
+msgstr "Het geüploade bestand komt niet overeen met het bestandstype."
+
+msgid "The uploaded logo is not a valid image."
+msgstr "Het geüploade logo is geen geldige afbeelding."
+
+msgid "The uploaded SVG is not valid."
+msgstr "Het geüploade SVG-bestand is ongeldig."
+
+msgid "The SVG contains content that is not allowed."
+msgstr "Het SVG-bestand bevat inhoud die niet is toegestaan."
+
+msgid "The SVG must not reference scripts or external resources."
+msgstr "Het SVG-bestand mag niet verwijzen naar scripts of externe bronnen."
+
+msgid "logo for light backgrounds"
+msgstr "logo voor lichte achtergronden"
+
+msgid "logo for dark backgrounds"
+msgstr "logo voor donkere achtergronden"
+
+msgid "Branding"
+msgstr "Huisstijl"
+
+msgid "Add your organization logo to Blik and to generated reports."
+msgstr ""
+"Voeg het logo van je organisatie toe aan Blik en aan gegenereerde rapporten."
+
+msgid "Logo for light backgrounds"
+msgstr "Logo voor lichte achtergronden"
+
+msgid "Use the same logo on dark backgrounds"
+msgstr "Hetzelfde logo gebruiken op donkere achtergronden"
+
+msgid "Logo for dark backgrounds"
+msgstr "Logo voor donkere achtergronden"
+
+msgid ""
+"PNG, WebP or SVG. Maximum 2 MB. A transparent background is recommended."
+msgstr ""
+"PNG, WebP of SVG. Maximaal 2 MB. Een transparante achtergrond wordt "
+"aanbevolen."
+
+msgid "Save Branding"
+msgstr "Huisstijl opslaan"
+
+msgid "Remove uploaded logos"
+msgstr "Geüploade logo's verwijderen"

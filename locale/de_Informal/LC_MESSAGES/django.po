@@ -12647,3 +12647,61 @@ msgstr ""
 
 msgid "View your cycle"
 msgstr ""
+
+msgid "Branding updated successfully."
+msgstr ""
+
+msgid "The logo file is empty."
+msgstr ""
+
+msgid "The logo file must be 2 MB or smaller."
+msgstr ""
+
+msgid "Upload a PNG, WebP or SVG logo."
+msgstr ""
+
+msgid "The uploaded file does not match its file type."
+msgstr ""
+
+msgid "The uploaded logo is not a valid image."
+msgstr ""
+
+msgid "The uploaded SVG is not valid."
+msgstr ""
+
+msgid "The SVG contains content that is not allowed."
+msgstr ""
+
+msgid "The SVG must not reference scripts or external resources."
+msgstr ""
+
+msgid "logo for light backgrounds"
+msgstr ""
+
+msgid "logo for dark backgrounds"
+msgstr ""
+
+msgid "Branding"
+msgstr ""
+
+msgid "Add your organization logo to Blik and to generated reports."
+msgstr ""
+
+msgid "Logo for light backgrounds"
+msgstr ""
+
+msgid "Use the same logo on dark backgrounds"
+msgstr ""
+
+msgid "Logo for dark backgrounds"
+msgstr ""
+
+msgid ""
+"PNG, WebP or SVG. Maximum 2 MB. A transparent background is recommended."
+msgstr ""
+
+msgid "Save Branding"
+msgstr ""
+
+msgid "Remove uploaded logos"
+msgstr ""

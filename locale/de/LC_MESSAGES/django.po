@@ -13883,3 +13883,66 @@ msgstr "Ihre Feedbackformulare anzeigen"
 
 msgid "View your cycle"
 msgstr "Ihren Zyklus anzeigen"
+
+msgid "Branding updated successfully."
+msgstr "Branding erfolgreich aktualisiert."
+
+msgid "The logo file is empty."
+msgstr "Die Logo-Datei ist leer."
+
+msgid "The logo file must be 2 MB or smaller."
+msgstr "Die Logo-Datei darf höchstens 2 MB groß sein."
+
+msgid "Upload a PNG, WebP or SVG logo."
+msgstr "Laden Sie ein Logo im Format PNG, WebP oder SVG hoch."
+
+msgid "The uploaded file does not match its file type."
+msgstr "Die hochgeladene Datei entspricht nicht ihrem Dateityp."
+
+msgid "The uploaded logo is not a valid image."
+msgstr "Das hochgeladene Logo ist kein gültiges Bild."
+
+msgid "The uploaded SVG is not valid."
+msgstr "Die hochgeladene SVG-Datei ist ungültig."
+
+msgid "The SVG contains content that is not allowed."
+msgstr "Die SVG-Datei enthält nicht zulässige Inhalte."
+
+msgid "The SVG must not reference scripts or external resources."
+msgstr ""
+"Die SVG-Datei darf keine Skripte oder externen Ressourcen referenzieren."
+
+msgid "logo for light backgrounds"
+msgstr "Logo für helle Hintergründe"
+
+msgid "logo for dark backgrounds"
+msgstr "Logo für dunkle Hintergründe"
+
+msgid "Branding"
+msgstr "Branding"
+
+msgid "Add your organization logo to Blik and to generated reports."
+msgstr ""
+"Fügen Sie das Logo Ihrer Organisation zu Blik und den erstellten Berichten "
+"hinzu."
+
+msgid "Logo for light backgrounds"
+msgstr "Logo für helle Hintergründe"
+
+msgid "Use the same logo on dark backgrounds"
+msgstr "Dasselbe Logo auf dunklen Hintergründen verwenden"
+
+msgid "Logo for dark backgrounds"
+msgstr "Logo für dunkle Hintergründe"
+
+msgid ""
+"PNG, WebP or SVG. Maximum 2 MB. A transparent background is recommended."
+msgstr ""
+"PNG, WebP oder SVG. Maximal 2 MB. Ein transparenter Hintergrund wird "
+"empfohlen."
+
+msgid "Save Branding"
+msgstr "Branding speichern"
+
+msgid "Remove uploaded logos"
+msgstr "Hochgeladene Logos entfernen"
