@@ -14084,3 +14084,25 @@ msgstr[0] ""
 "Los formularios abiertos llevan aproximadamente %(minutes)s minuto."
 msgstr[1] ""
 "Los formularios abiertos llevan aproximadamente %(minutes)s minutos."
+
+msgid "You do not have permission to manage organization members."
+msgstr "No tienes permiso para administrar los miembros de la organización."
+
+#, python-format
+msgid "Successfully updated %(username)s to HR/L&D Admin."
+msgstr ""
+"%(username)s se ha actualizado correctamente al rol de administrador de RR. "
+"HH./L&D."
+
+msgid "HR/L&D Admin"
+msgstr "Administrador de RR. HH./L&D"
+
+msgid "Can manage users, questionnaires, review cycles, and reports"
+msgstr ""
+"Puede gestionar usuarios, cuestionarios, ciclos de evaluación e informes"
+
+msgid "Send a password reset email to this user?"
+msgstr "¿Enviar un correo para restablecer la contraseña a este usuario?"
+
+msgid "Send Password Reset"
+msgstr "Enviar restablecimiento de contraseña"

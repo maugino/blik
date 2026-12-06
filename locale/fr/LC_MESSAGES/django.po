@@ -14715,3 +14715,26 @@ msgid "The open forms take about %(minutes)s minute."
 msgid_plural "The open forms take about %(minutes)s minutes."
 msgstr[0] "Les formulaires ouverts prennent environ %(minutes)s minute."
 msgstr[1] "Les formulaires ouverts prennent environ %(minutes)s minutes."
+
+msgid "You do not have permission to manage organization members."
+msgstr ""
+"Vous n’avez pas l’autorisation de gérer les membres de l’organisation."
+
+#, python-format
+msgid "Successfully updated %(username)s to HR/L&D Admin."
+msgstr "%(username)s a été défini comme administrateur RH/L&D."
+
+msgid "HR/L&D Admin"
+msgstr "Administrateur RH/L&D"
+
+msgid "Can manage users, questionnaires, review cycles, and reports"
+msgstr ""
+"Peut gérer les utilisateurs, les questionnaires, les cycles d’évaluation et "
+"les rapports"
+
+msgid "Send a password reset email to this user?"
+msgstr ""
+"Envoyer un e-mail de réinitialisation du mot de passe à cet utilisateur ?"
+
+msgid "Send Password Reset"
+msgstr "Envoyer la réinitialisation du mot de passe"

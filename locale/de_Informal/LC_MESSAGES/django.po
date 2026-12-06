@@ -12559,3 +12559,22 @@ msgid "The open forms take about %(minutes)s minute."
 msgid_plural "The open forms take about %(minutes)s minutes."
 msgstr[0] ""
 msgstr[1] ""
+
+msgid "You do not have permission to manage organization members."
+msgstr ""
+
+#, python-format
+msgid "Successfully updated %(username)s to HR/L&D Admin."
+msgstr ""
+
+msgid "HR/L&D Admin"
+msgstr ""
+
+msgid "Can manage users, questionnaires, review cycles, and reports"
+msgstr ""
+
+msgid "Send a password reset email to this user?"
+msgstr ""
+
+msgid "Send Password Reset"
+msgstr ""
