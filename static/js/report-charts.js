@@ -9,19 +9,20 @@
     // Get theme-aware colors
     function getThemeColors() {
         const style = getComputedStyle(document.documentElement);
-        return {
+        const colors = {
             primary: style.getPropertyValue('--primary').trim() || '#4f46e5',
-            self: style.getPropertyValue('--primary').trim() || '#4f46e5',
-            peer: style.getPropertyValue('--success').trim() || '#10b981',
-            manager: style.getPropertyValue('--warning').trim() || '#f59e0b',
-            direct_report: style.getPropertyValue('--insight-skill').trim() || '#3b82f6',
-            combined_anonymous: style.getPropertyValue('--insight-perception').trim() || '#8b5cf6',
             others: style.getPropertyValue('--secondary').trim() || '#64748b',
             text: style.getPropertyValue('--text-primary').trim() || '#1e293b',
             textSecondary: style.getPropertyValue('--text-secondary').trim() || '#64748b',
             border: style.getPropertyValue('--border').trim() || '#e2e8f0',
             bgCard: style.getPropertyValue('--bg-card').trim() || '#ffffff'
         };
+        reportGroups.forEach(group => {
+            const property = group.colour === 'self' ? '--primary'
+                : group.colour === 'none' ? '--secondary' : `--group-${group.colour}`;
+            colors[group.code] = style.getPropertyValue(property).trim() || colors.others;
+        });
+        return colors;
     }
 
     // Check if mobile
@@ -29,15 +30,18 @@
         return window.innerWidth < 768;
     }
 
+    const reportGroups = JSON.parse(document.getElementById('report-groups').textContent);
+    const groupCodes = [
+    ...reportGroups.map(group => group.code),
+    'combined_anonymous'
+];
+
     // Category display names
     const categoryLabels = {
-        'self': gettext('Self'),
-        'peer': gettext('Peers'),
-        'manager': gettext('Manager'),
-        'direct_report': gettext('Direct Reports'),
-        'combined_anonymous': gettext('Combined Anonymous Feedback'),
-        'others_avg': gettext('Others Average')
-    };
+    'others_avg': gettext('Others Average'),
+    'combined_anonymous': gettext('Combined Anonymous Feedback')
+};
+    reportGroups.forEach(group => { categoryLabels[group.code] = group.label; });
 
     /**
      * Render section radar chart
@@ -72,7 +76,7 @@
 
         // Prepare datasets
         const datasets = [];
-        const categories = ['self', 'peer', 'manager', 'direct_report', 'combined_anonymous'];
+        const categories = groupCodes;
 
         categories.forEach(category => {
             const data = axisNames.map(axis =>
@@ -163,7 +167,7 @@
      */
     function renderMobileSectionChart(canvasId, sectionNames, sections, colors) {
         const ctx = document.getElementById(canvasId);
-        const categories = ['self', 'peer', 'manager', 'direct_report', 'combined_anonymous'];
+        const categories = groupCodes;
 
         const datasets = categories.map(category => ({
             label: categoryLabels[category],
@@ -338,7 +342,7 @@
         if (!ctx) return;
 
         const colors = getThemeColors();
-        const categories = ['self', 'peer', 'manager', 'direct_report', 'combined_anonymous'];
+        const categories = groupCodes;
 
         const data = categories.map(cat => sectionData[cat] || 0)
             .filter(v => v > 0);

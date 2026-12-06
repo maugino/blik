@@ -11,7 +11,7 @@
             <dt>{% trans 'Review Date' %}</dt><dd>{{ cycle.created_at|date:'DATE_FORMAT' }}</dd>
             {% if feedback_groups %}
             <dt>{% trans 'Feedback from' %}</dt>
-            <dd>{% for group in feedback_groups %}<div>{% if group.hidden %}{{ group.category|category_label }}: <span class="muted">{{ group.text }}</span>{% else %}{{ group.text }}{% endif %}</div>{% endfor %}</dd>
+            <dd>{% for group in feedback_groups %}<div>{% if group.hidden %}{{ group.category|category_label:report_groups_list }}: <span class="muted">{{ group.text }}</span>{% else %}{{ group.text }}{% endif %}</div>{% endfor %}</dd>
             {% endif %}
         </dl>
 

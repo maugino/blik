@@ -4,14 +4,16 @@ DRF Serializers for Blik API.
 These serializers handle conversion between model instances and JSON,
 with organization scoping and anonymity preservation.
 """
-from django.utils.translation import gettext as _
+from django.utils.text import capfirst
+from django.utils.translation import gettext as _, gettext_lazy
 from rest_framework import serializers
 from django.db import transaction
 from django.db.models import Count, Q
 from accounts.models import Reviewee
 from accounts.permissions import creatable_reviewees
 from core.url import get_absolute_url
-from reviews.models import CATEGORY_ORDER, ReviewCycle, ReviewerToken, Response
+from reviews.groups import BUILT_IN, groups_for, organization_group_rows
+from reviews.models import ReviewCycle, ReviewerToken, Response
 from questionnaires.answer_options import DEFAULT_RATING_LABELS
 from questionnaires.legacy_config import config_with_texts
 from questionnaires.models import AnswerOption, Questionnaire, QuestionSection, Question
@@ -218,6 +220,10 @@ class ReviewerTokenSerializer(serializers.ModelSerializer):
     Note: We intentionally don't expose token UUID here for security.
     """
 
+    category = serializers.ChoiceField(
+        choices=[(group.code, group.text('review')) for group in BUILT_IN],
+        read_only=True, label=capfirst(_("feedback category")),
+    )
     is_completed = serializers.BooleanField(read_only=True)
 
     class Meta:
@@ -238,6 +244,10 @@ class ReviewerTokenWithUUIDSerializer(serializers.ModelSerializer):
     Used by API clients that need to submit responses programmatically.
     """
 
+    category = serializers.ChoiceField(
+        choices=[(group.code, group.text('review')) for group in BUILT_IN],
+        read_only=True, label=capfirst(_("feedback category")),
+    )
     is_completed = serializers.BooleanField(read_only=True)
     uuid = serializers.UUIDField(source='token', read_only=True)
 
@@ -267,6 +277,11 @@ class ReviewCycleSerializer(serializers.ModelSerializer):
     """
     Full review cycle serializer with related data.
     """
+
+    include_self = serializers.BooleanField(read_only=True, label=gettext_lazy("Self assessment"))
+    include_peer = serializers.BooleanField(read_only=True, label=gettext_lazy("Peer review"))
+    include_manager = serializers.BooleanField(read_only=True, label=gettext_lazy("Manager review"))
+    include_direct_report = serializers.BooleanField(read_only=True, label=gettext_lazy("Direct report review"))
 
     reviewee = serializers.UUIDField(source="reviewee.uuid", read_only=True)
     reviewee_detail = RevieweeSerializer(source="reviewee", read_only=True)
@@ -350,10 +365,25 @@ class ReviewCycleSerializer(serializers.ModelSerializer):
         return super().create(validated_data)
 
 
+class GroupSerializer(serializers.Serializer):
+    code = serializers.CharField()
+    name = serializers.CharField()
+    kind = serializers.CharField()
+    colour = serializers.CharField(allow_null=True)
+    order = serializers.IntegerField()
+    is_on = serializers.BooleanField()
+
+
 class ReviewCycleCreateSerializer(serializers.ModelSerializer):
     """
     Simplified serializer for creating cycles with reviewer emails.
     """
+
+    include_self = serializers.BooleanField(required=False, default=True, label=gettext_lazy("Self assessment"))
+    include_peer = serializers.BooleanField(required=False, default=True, label=gettext_lazy("Peer review"))
+    include_manager = serializers.BooleanField(required=False, default=True, label=gettext_lazy("Manager review"))
+    include_direct_report = serializers.BooleanField(required=False, default=True, label=gettext_lazy("Direct report review"))
+    include = serializers.DictField(child=serializers.BooleanField(), required=False, write_only=True)
 
     reviewee = serializers.SlugRelatedField(
         slug_field="uuid",
@@ -392,6 +422,7 @@ class ReviewCycleCreateSerializer(serializers.ModelSerializer):
             "include_peer",
             "include_manager",
             "include_direct_report",
+            "include",
         ]
         read_only_fields = ["uuid", "tokens"]
 
@@ -407,21 +438,44 @@ class ReviewCycleCreateSerializer(serializers.ModelSerializer):
                 Q(organization=org) | Q(organization__isnull=True)
             )
 
+    def _group_categories(self):
+        org = self.context["request"].organization
+        valid_categories = [group.code for group in groups_for(org)]
+        known_categories = set(valid_categories) | {row.code for row in organization_group_rows(org)}
+        return valid_categories, known_categories
+
     def validate_reviewer_emails(self, value):
         """Validate reviewer email structure."""
-        valid_categories = list(CATEGORY_ORDER)
+        valid_categories, known_categories = self._group_categories()
         for category in value.keys():
-            if category not in valid_categories:
+            if category not in known_categories:
                 raise serializers.ValidationError(
                     f"Invalid category '{category}'. Must be one of: {', '.join(valid_categories)}"
                 )
         return value
+
+    def validate_include(self, value):
+        valid_categories, known_categories = self._group_categories()
+        for code in value:
+            if code not in known_categories:
+                raise serializers.ValidationError(
+                    gettext_lazy("Invalid category '%(code)s'. Must be one of: %(codes)s")
+                    % {"code": code, "codes": ", ".join(valid_categories)}
+                )
+        return {code: enabled for code, enabled in value.items() if code in valid_categories}
 
     def validate(self, data):
         """
         Ensure reviewee and questionnaire belong to organization.
         """
         org = self.context["request"].organization
+
+        for code, enabled in data.get("include", {}).items():
+            field = f"include_{code}"
+            if field in self.initial_data and field in data and data[field] != enabled:
+                raise serializers.ValidationError({
+                    "include": gettext_lazy('"include" and "include_%(code)s" disagree.') % {"code": code},
+                })
 
         if "reviewee" in data and data["reviewee"].organization != org:
             raise serializers.ValidationError(
@@ -444,13 +498,16 @@ class ReviewCycleCreateSerializer(serializers.ModelSerializer):
         """
         reviewer_emails = validated_data.pop("reviewer_emails", {})
         send_invitations = validated_data.pop("send_invitations", True)
+        include = validated_data.pop("include", {})
 
         validated_data["created_by"] = self.context["request"].user
         created_tokens = []
 
         # The cycle and its tokens together: a refused token leaves no cycle behind.
         with transaction.atomic():
-            cycle = super().create(validated_data)
+            cycle = ReviewCycle(**validated_data)
+            cycle.collect({f"include_{code}": enabled for code, enabled in include.items()})
+            cycle.save()
 
             # Create tokens for each category and email, skipping the
             # categories this cycle does not collect.
@@ -476,6 +533,11 @@ class ReviewCycleCreateSerializer(serializers.ModelSerializer):
 
 class ReviewCycleListSerializer(serializers.ModelSerializer):
     """Minimal serializer for cycle lists."""
+
+    include_self = serializers.BooleanField(read_only=True, label=gettext_lazy("Self assessment"))
+    include_peer = serializers.BooleanField(read_only=True, label=gettext_lazy("Peer review"))
+    include_manager = serializers.BooleanField(read_only=True, label=gettext_lazy("Manager review"))
+    include_direct_report = serializers.BooleanField(read_only=True, label=gettext_lazy("Direct report review"))
 
     reviewee = serializers.UUIDField(source="reviewee.uuid", read_only=True)
     reviewee_name = serializers.CharField(source="reviewee.name", read_only=True)

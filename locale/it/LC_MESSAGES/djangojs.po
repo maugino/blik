@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Blik\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 19:24+0000\n"
+"POT-Creation-Date: 2026-12-03 22:53+0000\n"
 "Language-Team: Italian\n"
 "Language: it\n"
 "MIME-Version: 1.0\n"
@@ -29,7 +29,8 @@ msgid "Please answer all required questions before continuing."
 msgstr "Rispondi a tutte le domande obbligatorie prima di continuare."
 
 msgid "Please complete all required questions. Check step %(step)s."
-msgstr "Completa tutte le domande obbligatorie. Controlla il passaggio %(step)s."
+msgstr ""
+"Completa tutte le domande obbligatorie. Controlla il passaggio %(step)s."
 
 msgid "Submitting..."
 msgstr "Invio in corso..."
@@ -45,21 +46,6 @@ msgstr "Errore di rete. Controlla la connessione e riprova."
 
 msgid "Please fix the following:"
 msgstr "Correggi quanto segue:"
-
-msgid "Self"
-msgstr "Autovalutazione"
-
-msgid "Peers"
-msgstr "Pari"
-
-msgid "Manager"
-msgstr "Manager"
-
-msgid "Direct Reports"
-msgstr "Collaboratori diretti"
-
-msgid "Combined Anonymous Feedback"
-msgstr ""
 
 msgid "Others Average"
 msgstr "Media degli altri"
@@ -97,4 +83,19 @@ msgid "Network error. Try again."
 msgstr ""
 
 msgid "Remove %(name)s"
+msgstr ""
+
+msgid "Self"
+msgstr "Autovalutazione"
+
+msgid "Peers"
+msgstr "Pari"
+
+msgid "Manager"
+msgstr "Manager"
+
+msgid "Direct Reports"
+msgstr "Collaboratori diretti"
+
+msgid "Combined Anonymous Feedback"
 msgstr ""
