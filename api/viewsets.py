@@ -19,7 +19,8 @@ from drf_spectacular.utils import extend_schema, extend_schema_view, OpenApiPara
 from accounts.models import Reviewee
 from accounts.permissions import visible_cycles
 from core.languages import request_language
-from reviews.models import ReviewCycle, ReviewerToken
+from reviews.groups import BUILT_IN, built_in_rows, collected, group_from_row
+from reviews.models import ReviewCycle, ReviewerGroup, ReviewerToken
 from questionnaires.answer_options import OPTION_TYPES, resolve_answer
 from questionnaires.models import Question, QuestionSection, Questionnaire
 from questionnaires.ordering import save_layout
@@ -32,6 +33,7 @@ from .serializers import (
     ReviewCycleSerializer,
     ReviewCycleCreateSerializer,
     ReviewCycleListSerializer,
+    GroupSerializer,
     QuestionDescriptionsSerializer,
     QuestionSerializer,
     QuestionnaireSerializer,
@@ -80,6 +82,32 @@ class RequestLanguageMixin:
 
     def get_serializer_context(self):
         return {**super().get_serializer_context(), "language": translation.get_language()}
+
+
+class GroupViewSet(RequestLanguageMixin, TokenScopeMixin, viewsets.ViewSet):
+    api_resource = "cycles"
+    permission_classes = [IsOrganizationMember]
+
+    @extend_schema(
+        tags=["groups"],
+        responses=GroupSerializer(many=True),
+        parameters=[LANGUAGE_PARAMETER],
+    )
+    def list(self, request):
+        rows = list(request.organization.reviewer_groups.all())
+        if not rows:
+            rows = [ReviewerGroup(**row) for row in built_in_rows()]
+        data = [{
+            "code": "self", "name": str(BUILT_IN[0].label), "kind": "self",
+            "colour": None, "order": 0, "is_on": True,
+        }]
+        for row in rows:
+            group = group_from_row(row)
+            data.append({
+                "code": group.code, "name": str(group.label), "kind": group.kind,
+                "colour": group.colour, "order": row.position, "is_on": row.is_on,
+            })
+        return Response(GroupSerializer(data, many=True).data)
 
 
 # =============================================================================
@@ -349,7 +377,7 @@ class ReviewCycleViewSet(TokenScopeMixin, viewsets.ModelViewSet):
             self.request.user,
             ReviewCycle.objects.for_organization(org)
             .select_related("reviewee", "questionnaire", "created_by", "report")
-            .prefetch_related("tokens"),
+            .prefetch_related("tokens", "groups"),
         )
 
     def get_permissions(self):
@@ -632,9 +660,9 @@ class ReviewCycleViewSet(TokenScopeMixin, viewsets.ModelViewSet):
         tokens = cycle.tokens.all()
 
         by_category = {}
-        for category in cycle.active_categories:
-            cat_tokens = [t for t in tokens if t.category == category]
-            by_category[category] = {
+        for group in collected(cycle):
+            cat_tokens = [t for t in tokens if t.category == group.code]
+            by_category[group.code] = {
                 "total": len(cat_tokens),
                 "completed": sum(1 for t in cat_tokens if t.is_completed),
                 "claimed": sum(1 for t in cat_tokens if t.claimed_at),

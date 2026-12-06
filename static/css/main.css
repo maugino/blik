@@ -910,53 +910,27 @@ body {
     color: var(--secondary);
 }
 
-.badge-self {
-    background: linear-gradient(135deg, rgba(59, 130, 246, 0.08) 0%, rgba(37, 99, 235, 0.06) 100%);
-    color: #2563eb;
-    border: 1.5px solid rgba(59, 130, 246, 0.2);
+.badge-group {
+    background: linear-gradient(135deg, color-mix(in srgb, var(--g) 8%, transparent) 0%, color-mix(in srgb, var(--g) 6%, transparent) 100%);
+    color: var(--g-ink);
+    border: 1.5px solid color-mix(in srgb, var(--g) 20%, transparent);
 }
 
-.badge-peer {
-    background: linear-gradient(135deg, rgba(16, 185, 129, 0.08) 0%, rgba(5, 150, 105, 0.06) 100%);
-    color: #059669;
-    border: 1.5px solid rgba(16, 185, 129, 0.2);
+.group-self {
+    --g: var(--primary);
+    --g-ink: var(--primary);
 }
 
-.badge-manager {
-    background: linear-gradient(135deg, rgba(245, 158, 11, 0.08) 0%, rgba(217, 119, 6, 0.06) 100%);
-    color: #d97706;
-    border: 1.5px solid rgba(245, 158, 11, 0.2);
-}
-
-.badge-direct_report {
-    background: linear-gradient(135deg, rgba(139, 92, 246, 0.08) 0%, rgba(124, 58, 237, 0.06) 100%);
-    color: #7c3aed;
-    border: 1.5px solid rgba(139, 92, 246, 0.2);
+.group-none {
+    --g: var(--secondary);
+    --g-ink: var(--secondary);
 }
 
 /* Dark theme adjustments */
-[data-theme="dark"] .badge-self {
-    background: linear-gradient(135deg, rgba(59, 130, 246, 0.15) 0%, rgba(37, 99, 235, 0.12) 100%);
-    color: #60a5fa;
-    border-color: rgba(59, 130, 246, 0.3);
-}
-
-[data-theme="dark"] .badge-peer {
-    background: linear-gradient(135deg, rgba(16, 185, 129, 0.15) 0%, rgba(5, 150, 105, 0.12) 100%);
-    color: #34d399;
-    border-color: rgba(16, 185, 129, 0.3);
-}
-
-[data-theme="dark"] .badge-manager {
-    background: linear-gradient(135deg, rgba(245, 158, 11, 0.15) 0%, rgba(217, 119, 6, 0.12) 100%);
-    color: #fbbf24;
-    border-color: rgba(245, 158, 11, 0.3);
-}
-
-[data-theme="dark"] .badge-direct_report {
-    background: linear-gradient(135deg, rgba(139, 92, 246, 0.15) 0%, rgba(124, 58, 237, 0.12) 100%);
-    color: #a78bfa;
-    border-color: rgba(139, 92, 246, 0.3);
+[data-theme="dark"] .badge-group {
+    background: linear-gradient(135deg, color-mix(in srgb, var(--g) 15%, transparent) 0%, color-mix(in srgb, var(--g) 12%, transparent) 100%);
+    color: color-mix(in srgb, var(--g-ink) 55%, white);
+    border-color: color-mix(in srgb, var(--g) 30%, transparent);
 }
 
 /* ==================== Progress Bars ==================== */
@@ -2732,6 +2706,25 @@ body {
 @media (max-width: 800px) { .invite-split { grid-template-columns: minmax(0, 1fr); gap: 0; } }
 /* The right column of the questionnaire editor stays in view while the left column scrolls */
 .editor-preview { position: sticky; top: 1rem; max-height: calc(100vh - 2rem); overflow-y: auto; }
+/* The Emails page: the texts of an email next to its preview */
+.email-choice { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.75rem; margin-bottom: 1.5rem; }
+.email-choice .form-label { margin: 0; }
+.email-choice .form-control { width: auto; min-width: min(20rem, 100%); }
+.email-draft { flex-wrap: wrap; }
+.email-draft[hidden] { display: none; }
+.email-draft span { flex: 1 1 14rem; }
+#emailTexts .email-preview-frame, #emailTexts .email-preview-text { height: calc(100vh - 14rem); min-height: 20rem; }
+@media (max-width: 800px) { #emailTexts .editor-preview { position: static; max-height: none; margin-top: 1.5rem; } }
+.email-fixed-part { margin: 0 0 1.25rem; padding: 0.5rem 0.75rem; border-left: 3px solid var(--border); }
+.email-text-error { color: var(--danger); }
+.email-placeholders { list-style: none; margin: 0.5rem 0 0; padding: 0; display: grid; gap: 0.375rem; }
+.email-placeholders .help-text { display: inline; margin-left: 0.25rem; }
+.email-placeholders .btn { font-family: ui-monospace, Menlo, Consolas, monospace; }
+.email-text-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.5rem; }
+.email-preview-views { margin-bottom: 0.75rem; }
+.email-preview-views .stage-tab { padding: 0.5rem 0; border-top: 0; border-left: 0; border-right: 0; background: none; font: inherit; font-size: 0.875rem; cursor: pointer; }
+.email-preview-text { margin: 0; padding: 1rem; height: min(26rem, 40vh); overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; border: 1px solid var(--border); border-radius: 8px; background: var(--bg-light); font-size: 0.8125rem; }
+.email-preview-frame[hidden], .email-preview-text[hidden] { display: none; }
 .email-preview-frame { display: block; width: 100%; height: min(26rem, 40vh); border: 1px solid var(--border); border-radius: 8px; background: #fff; }
 .sender-identity { margin-bottom: 1rem; padding: 1rem; border: 1px solid var(--border); border-radius: 8px; background: var(--bg-secondary); }
 .sender-identity > .help-text { display: block; margin: 0 0 0.75rem; }
