@@ -40,6 +40,15 @@ def parse_nomination_csv(raw, read_table, organization=None):
             if value:
                 aliases.setdefault(_normal(str(value)), set()).add(group.code)
 
+    # Accept singular 'Other' for a configured group of kind 'other'.
+    # Multiple matching groups remain ambiguous and are rejected.
+    other_codes = {
+        group.code for group in groups
+        if group.kind == "other"
+    }
+    if other_codes:
+        aliases.setdefault(_normal("Other"), set()).update(other_codes)
+
     # Preserve historical CSV names for the built-in groups.
     historical = {
         "supervisor": "manager",
