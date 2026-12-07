@@ -12,6 +12,8 @@ from accounts.models import Reviewee
 from questionnaires.models import Questionnaire
 
 # Error handlers
+handler400 = 'blik.views.handler400'
+handler403 = 'blik.views.handler403'
 handler404 = 'blik.views.handler404'
 handler500 = 'blik.views.handler500'
 

@@ -1,0 +1,116 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>403 | Blik</title>
+    {% include 'components/favicon.html' %}
+    <link rel="stylesheet" href="{% static 'css/main.css' %}">
+    <style>
+        .blik-error-page {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            background: var(--bg-primary, #f8fafc);
+            color: var(--text-primary, #1e293b);
+        }
+        .blik-error-header {
+            padding: 1.25rem 2rem;
+            border-bottom: 1px solid var(--border-color, #e2e8f0);
+        }
+        .blik-error-header a {
+            color: inherit;
+            font-size: 1.4rem;
+            font-weight: 700;
+            text-decoration: none;
+        }
+        .blik-error-main {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+        .blik-error-card {
+            width: 100%;
+            max-width: 520px;
+            text-align: center;
+        }
+        .blik-error-code {
+            font-size: 5rem;
+            font-weight: 700;
+            color: var(--primary, #6366f1);
+            line-height: 1.2;
+        }
+        .blik-error-card h1 {
+            margin: 1rem 0;
+            font-size: 2rem;
+        }
+        .blik-error-card p {
+            margin-bottom: 2rem;
+            line-height: 1.6;
+            color: var(--text-secondary, #64748b);
+        }
+        .blik-error-actions {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+        }
+        .blik-error-actions a,
+        .blik-error-actions button {
+            padding: .8rem 1.5rem;
+            border-radius: .5rem;
+            font: inherit;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+        }
+        .blik-error-primary {
+            background: var(--primary, #6366f1);
+            color: white;
+            border: 1px solid transparent;
+        }
+        .blik-error-secondary {
+            background: transparent;
+            color: inherit;
+            border: 1px solid var(--border-color, #cbd5e1);
+        }
+    </style>
+</head>
+<body class="blik-error-page">
+    <header class="blik-error-header">
+        <a href="/">Blik</a>
+    </header>
+
+    <main class="blik-error-main">
+        <div class="blik-error-card">
+            <div class="blik-error-code">403</div>
+            <h1>Access denied</h1>
+            <p>You don't have permission to access this page.</p>
+
+            <div class="blik-error-actions">
+                <button type="button"
+                        class="blik-error-primary"
+                        onclick="goBack()">
+                    Go back
+                </button>
+                <a href="/" class="blik-error-secondary">
+                    Return to Blik
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        function goBack() {
+            if (window.history.length > 1) {
+                window.history.back();
+            } else {
+                window.location.assign('/');
+            }
+        }
+    </script>
+</body>
+</html>
