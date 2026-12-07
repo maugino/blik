@@ -78,9 +78,7 @@
                 <nav class="nav">
                     {% block nav_links %}
                     <a href="{% landing_url 'index' %}#product">Product</a>
-                    <a href="{% landing_url 'pricing' %}">Pricing</a>
-                    <a href="{% landing_url 'developers' %}">Developers</a>
-                    <a href="{% landing_url 'alternatives' %}">Compare</a>
+<a href="{% landing_url 'index' %}#how">How it works</a>
                     <a href="{% landing_url 'faq' %}">FAQ</a>
                     {% endblock %}
                     <button class="theme-toggle" aria-label="Toggle theme">
@@ -91,7 +89,7 @@
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
                         </svg>
                     </button>
-                    <a href="{% landing_url 'signup' %}?plan=single" class="btn btn-primary header-cta">Run a review round</a>
+                    <a href="{% url 'login' %}" class="btn btn-primary header-cta">Log in</a>
                 </nav>
             </div>
         </div>
@@ -100,65 +98,35 @@
     {% block content %}{% endblock %}
 
     <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h4>{{ site_name|default:"Blik" }}</h4>
-                    <p>Anonymous 360° feedback. Pay once per round, subscribe, or self-host the open source version.</p>
-                </div>
-                <div class="footer-section">
-                    <h4>Product</h4>
-                    <ul>
-                        <li><a href="{% landing_url 'index' %}">Home</a></li>
-                        <li><a href="{% landing_url 'pricing' %}">Pricing</a></li>
-                        <li><a href="{% landing_url 'one_time_360_review' %}">One-Time 360 Review</a></li>
-                        <li><a href="{% landing_url 'hr_managers' %}">For HR Teams</a></li>
-                        <li><a href="{% landing_url 'developers' %}">For Developers</a></li>
-                        <li><a href="{% landing_url 'open_source' %}">Open Source</a></li>
-                        <li><a href="{% landing_url 'people_analytics' %}">People Analytics</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Learn</h4>
-                    <ul>
-                        <li><a href="{% landing_url 'how_it_works_hr' %}">How Blik works</a></li>
-                        <li><a href="{% landing_url 'dreyfus_model' %}">Dreyfus Model</a></li>
-                        <li><a href="{% landing_url 'agency_levels' %}">5 Levels of Agency</a></li>
-                        <li><a href="{% landing_url 'performance_matrix' %}">Performance Matrix</a></li>
-                        <li><a href="{% landing_url 'dreyfus_assessment_start' %}">Free skills assessment</a></li>
-                        <li><a href="{% landing_url 'why_blik' %}">Why Blik</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Compare</h4>
-                    <ul>
-                        <li><a href="{% landing_url 'alternatives' %}">View All Alternatives</a></li>
-                        <li><a href="{% landing_url 'compare' %}">31 Tools Compared</a></li>
-                        <li><a href="{% landing_url 'free_360_tools' %}">Free 360 Tools</a></li>
-                        <li><a href="{% landing_url 'vs_lattice' %}">vs Lattice</a></li>
-                        <li><a href="{% landing_url 'vs_culture_amp' %}">vs Culture Amp</a></li>
-                        <li><a href="{% landing_url 'vs_15five' %}">vs 15Five</a></li>
-                        <li><a href="{% landing_url 'roi_calculator' %}">ROI Calculator</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Resources</h4>
-                    <ul>
-                        <li><a href="{% landing_url 'faq' %}">FAQ</a></li>
-                        <li><a href="{% landing_url 'about' %}">About</a></li>
-                        <li><a href="https://github.com/thijsdezoete/blik" target="_blank" rel="noopener">GitHub</a></li>
-                        <li><a href="{{ api_swagger_url }}" target="_blank">API Docs</a></li>
-                        <li><a href="{% landing_url 'privacy_policy' %}">Privacy Policy</a></li>
-                        <li><a href="{% landing_url 'terms' %}">Terms</a></li>
-                    </ul>
-                </div>
+<footer class="footer">
+    <div class="container">
+        <div class="footer-content">
+
+            <div class="footer-section">
+                <h4>{{ site_name|default:"Blik" }}</h4>
+                <p>360-degree feedback for meaningful professional development.</p>
             </div>
-            <div class="footer-bottom">
-                <p>&copy; {% now "Y" %} {{ site_name|default:"Blik" }}. Open source under AGPL-3.0 license.</p>
+
+            <div class="footer-section">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="{% landing_url 'index' %}#product">Product</a></li>
+                    <li><a href="{% landing_url 'index' %}#how">How it works</a></li>
+                    <li><a href="{% landing_url 'faq' %}">FAQ</a></li>
+                </ul>
             </div>
+
+            <div class="footer-section">
+                <h4>Information</h4>
+                <ul>
+                    <li><a href="{% landing_url 'privacy_policy' %}">Privacy</a></li>
+                    <li><a href="{% landing_url 'terms' %}">Terms</a></li>
+                </ul>
+            </div>
+
         </div>
-    </footer>
+    </div>
+</footer>
 
     <script>
         // Mobile menu toggle
