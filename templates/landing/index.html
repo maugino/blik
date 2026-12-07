@@ -30,9 +30,7 @@
     <meta name="twitter:image" content="{{ site_protocol }}://{{ site_domain }}{% landing_url 'og_image' %}?title=Honest%20360%C2%B0%20feedback&subtitle=For%20small%20teams">
 {% endblock %}
 
-{% block structured_data %}
-    {% article_schema "landing/index.html" headline="Honest 360° feedback for small teams" description="Anonymous 360° feedback for small teams: one free hosted review, one hosted round for a one-time price, a subscription, or self-hosting under AGPL-3.0." canonical_url=request.build_absolute_uri author_name="Thijs de Zoete" image_url=request.build_absolute_uri|add:"?title=Blik360&subtitle=Open%20Source%20360%20Feedback" %}
-{% endblock %}
+{% block structured_data %}{% endblock %}
 
 {% block extra_head %}
 
@@ -219,12 +217,9 @@
 {% endblock %}
 
 {% block nav_links %}
-    <a href="#product">Product</a>
-    <a href="#how">How it works</a>
-    <a href="#pricing">Pricing</a>
-    <a href="{% landing_url 'developers' %}">Developers</a>
-    <a href="{% landing_url 'alternatives' %}">Compare</a>
-    <a href="#faq">FAQ</a>
+<a href="#product">Product</a>
+<a href="#how">How it works</a>
+<a href="#faq">FAQ</a>
 {% endblock %}
 
 {% block content %}
@@ -233,12 +228,12 @@
             <div class="hero-content">
                 <span class="eyebrow">360° feedback</span>
                 <h1 class="hero-title">Honest 360° feedback for small teams</h1>
-                <p class="hero-subtitle">Anonymous reviews from peers, managers and reports, turned into one clear report. Start with one free review, run a single round for €{{ plan_single_price }}, subscribe, or self-host the open source version.</p>
+                <p class="hero-subtitle">Anonymous feedback from peers, managers and colleagues, brought together in clear reports that support professional development.</p>
                 <div class="hero-cta">
-                    <a href="{% landing_url 'signup' %}?plan=single" class="btn btn-primary">Run a review round, €{{ plan_single_price }}</a>
+
                     <a href="#how" class="btn btn-secondary">See how it works</a>
                 </div>
-                <p class="hero-note">No subscription · EU hosted · Open source</p>
+
             </div>
             <div class="home-hero-media">
                 <div class="browser-frame">
@@ -254,17 +249,7 @@
         </div>
     </section>
 
-    <section class="section" style="padding-top: 0;">
-        <div class="container">
-            <div class="fact-strip">
-                <div class="fact"><span class="fact-value">4</span><span class="fact-label">questionnaires included</span></div>
-                <div class="fact"><span class="fact-value">€{{ plan_single_price }}</span><span class="fact-label">per {{ plan_single_max }} employees, no subscription</span></div>
-                <div class="fact"><span class="fact-value">EU</span><span class="fact-label">hosted in Germany</span></div>
-                <div class="fact"><span class="fact-value">AGPL</span><span class="fact-label">open source, self-host free</span></div>
-                {% if rating_data %}<div class="fact"><span class="fact-value">{{ rating_data.aggregateRating.ratingValue }}/5</span><span class="fact-label">from {{ rating_data.aggregateRating.ratingCount }} reviews</span></div>{% endif %}
-            </div>
-        </div>
-    </section>
+
 
     <section id="how" class="section">
         <div class="container">
@@ -350,7 +335,7 @@
                         <li>One <a href="{% landing_url 'performance_matrix' %}">performance matrix</a> quadrant that combines the two</li>
                         <li>Concrete next steps for the stage the person is at</li>
                     </ul>
-                    <p>Try it on yourself: a <a href="{% landing_url 'dreyfus_assessment_start' %}">free five-minute developer skills assessment</a>, no signup.</p>
+
                 </div>
                 <div class="diagram-frame" aria-label="The five stages of the Dreyfus model: Novice, Advanced Beginner, Competent, Proficient, Expert" role="img">
                     {% include 'components/dreyfus_model_svg.html' %}
@@ -359,22 +344,13 @@
         </div>
     </section>
 
-    <section id="pricing" class="section">
-        <div class="container">
-            <h2 class="section-title">Start free, pay once, subscribe, or self-host</h2>
-            <p class="section-intro">Flat prices, no per-seat fees, reviewers are always free.</p>
-            {% include "landing/includes/pricing_plans.html" %}
-        </div>
-    </section>
+
 
     <section class="section section-alt">
         <div class="container">
             <h2 class="section-title">Your data</h2>
             <div class="data-grid">
-                <div class="feature-card">
-                    <h3>Hosted in the EU</h3>
-                    <p>The hosted service runs at Hetzner in Germany with daily backups. Self-host and the data never leaves your servers.</p>
-                </div>
+
                 <div class="feature-card">
                     <h3>Tools for GDPR obligations</h3>
                     <p>Export your whole organisation as JSON, delete people and their data, and data is removed 30 days after a cancelled subscription. Your organisation remains responsible for lawful processing, access and retention.</p>
@@ -387,156 +363,73 @@
         </div>
     </section>
 
-    <section class="section">
-        <div class="container">
-            <h2 class="section-title">Plug it in</h2>
-            <div class="plug-grid">
-                <div class="feature-card">
-                    <h3>Self-host in minutes</h3>
-                    <p>One Docker Compose file with PostgreSQL and a setup wizard. Runs on a small VPS.</p>
-                    <pre class="code-block"><code>docker compose up</code></pre>
-                </div>
-                <div class="feature-card">
-                    <h3>REST API and webhooks</h3>
-                    <p>Bearer-token API for people, cycles and reports, plus HMAC-signed webhooks for cycle events. <a href="{{ api_swagger_url }}" target="_blank" rel="noopener">API docs</a>.</p>
-                </div>
-                <div class="feature-card">
-                    <h3>Your data, in plain JSON</h3>
-                    <p>Full export of every account and organisation. Move to another tool without asking us. <a href="{% landing_url 'developers' %}">For developers</a>.</p>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <section class="section section-alt">
-        <div class="container">
-            <h2 class="section-title">How Blik compares</h2>
-            <div class="table-container">
-                <table class="comparison-table">
-                    <caption>50-person comparison, as of October 2026. USD and EUR are shown separately.</caption>
-                    <thead>
-                        <tr><th>Platform</th><th>Annual cost</th><th>Scope</th></tr>
-                    </thead>
-                    <tbody>
-                        <tr><td>Blik hosted</td><td>€{{ plan_saas_annual }}</td><td>Up to {{ plan_saas_max }} employees; 360° feedback</td></tr>
-                        <tr><td><a href="https://lattice.com/pricing">Lattice</a></td><td>$6,000–19,200</td><td>Performance alone to all five modules; annual billing, $4,000 minimum</td></tr>
-                        <tr><td><a href="https://www.cultureamp.com/platform/plans-and-pricing">Culture Amp</a></td><td>Quote required</td><td>No public prices; engagement and performance suite</td></tr>
-                        <tr><td><a href="https://www.15five.com/pricing">15Five</a></td><td>$2,400 / $6,600 / $9,600</td><td>Engage / Perform / Total Platform; 360° feedback in Perform and Total Platform</td></tr>
-                    </tbody>
-                </table>
-            </div>
-            <p class="section-intro">Compare the feature scope as well as the subscription.</p>
-            <a class="section-link" href="{% landing_url 'alternatives' %}">All alternatives, with dated vendor prices</a>
-        </div>
-    </section>
+
+
 
     <section id="faq" class="section">
-        <div class="container">
-            <h2 class="section-title">Questions</h2>
-            <div class="faq-grid">
-                <details class="faq-item">
-                    <summary>Can I pay for one review round without a subscription?</summary>
-                    <p>Yes. The Single Round is €{{ plan_single_price }} once for a pack of {{ plan_single_max }} review cycles: a hosted feedback round for {{ plan_single_max }} employees. More people? Buy more packs: {{ plan_single_example }} employees = {{ plan_single_example_packs }} packs = €{{ plan_single_example_total }}. No subscription, and no charge for reviewers. <a href="{% landing_url 'one_time_360_review' %}">See what's included.</a></p>
+    <div class="container">
+        <h2 class="section-title">Questions</h2>
+
+        <div class="faq-grid">
+<details class="faq-item">
+                    <summary>What is 360-degree feedback?</summary>
+                    <p>A 360-degree feedback session is where an employee gets feedback from peers, managers, and if applicable, their direct reports. This gives you a better perspective on their performance and areas to develop. When you pair this with a self-assessment, it shows you where there might be gaps. Maybe you're being too hard on yourself in some areas, or too confident in others. Those mismatches are where the real growth opportunities are.</p>
                 </details>
-                <details class="faq-item">
+<details class="faq-item">
                     <summary>How does Blik ensure reviewer anonymity?</summary>
                     <p>Reviewers use token-based links, and reports aggregate feedback by category with configurable thresholds. Responses retain a token reference, which may link to an invitation email. Confidentiality depends on invitation method, permissions, thresholds, and feedback content; it is not guaranteed against administrators with database access.</p>
                 </details>
-                <details class="faq-item">
-                    <summary>Is Blik GDPR compliant?</summary>
-                    <p>EU hosting and self-hosting do not automatically establish GDPR compliance. Blik provides export and deletion tools to support your obligations. Your organization remains responsible for lawful processing, configuration, access controls, retention, and compliance processes.</p>
+<details class="faq-item">
+                    <summary>How are reports generated and shared?</summary>
+                    <p>A report gets triggered either by all invited members finalizing the questionnaire, or by an application admin who closes the report manually. The report itself shows an executive overview plus a detailed in-depth view of all the questions and the aggregated answers per group (self, peers, managers). A report can be generated at will even if some reviewers haven't finished answering all their questions yet. It takes whatever they've filled out so far and leaves the rest of the questions blank. Every report is also available as a PDF, emailed when the round completes or downloaded from the report page.</p>
                 </details>
-                <details class="faq-item">
-                    <summary>Can I customize the questionnaires?</summary>
-                    <p>Yes! The application comes with 4 default questionnaires for different roles and needs, and you can create your own with no restrictions. We have multiple types of answer modes like Likert scales, multiple choice, and free text. The questionnaires can contain multiple segments which work well on mobile devices too.</p>
-                </details>
-                <details class="faq-item">
-                    <summary>Can I export my data?</summary>
-                    <p>Yes. You get a full account and organization JSON export. This makes it easy to back up your data or migrate to another system if you need to.</p>
-                </details>
-                <details class="faq-item">
-                    <summary>How is Blik different from Lattice, Culture Amp, and 15Five?</summary>
-                    <p>Blik is AGPL-3.0 software you can self-host free, with one free hosted review, a one-time hosted review round for €{{ plan_single_price }} or managed EU hosting subscriptions from €{{ plan_saas_price }}/month for up to {{ plan_saas_max }} employees. Lattice, Culture Amp, and 15Five offer broader hosted performance-management suites with different modules and pricing. <a href="{% landing_url 'alternatives' %}">Compare features, deployment, and dated vendor prices.</a></p>
-                </details>
-            </div>
-            <a class="section-link" href="{% landing_url 'faq' %}">All questions and answers</a>
         </div>
-    </section>
 
-    <section class="section cta-section">
-        <div class="container">
-            <div class="cta-card">
-                <h2>Start your first review round today</h2>
-                <p>Start with one free review, no credit card. Self-host for free, run a single hosted round for €{{ plan_single_price }}, or let us handle the infrastructure with an EU-hosted subscription.</p>
-                <div class="cta-buttons">
-                    <a href="{% landing_url 'signup' %}?plan=single" class="btn btn-primary">Run a review round, €{{ plan_single_price }}</a>
-                    <a href="{{ main_app_url }}/accounts/register/" class="btn btn-secondary">Start free</a>
-                    <a href="#how" class="btn btn-secondary">See how it works</a>
-                </div>
-            </div>
-        </div>
-    </section>
+        <a class="section-link" href="{% landing_url 'faq' %}">
+            More questions and answers
+        </a>
+    </div>
+</section>
 
-    {% include "landing/includes/pricing_sources.html" %}
+
+
+
 
     {% include "landing/includes/article_metadata.html" with template_path="landing/index.html" author="Thijs de Zoete" %}
 {% endblock %}
 
 {% block extra_scripts %}
-    <script type="application/ld+json">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
     {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-            {
-                "@type": "Question",
-                "name": "Can I pay for one review round without a subscription?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Yes. The Single Round is €{{ plan_single_price }} once for a pack of {{ plan_single_max }} review cycles: a hosted feedback round for {{ plan_single_max }} employees. More people? Buy more packs: {{ plan_single_example }} employees = {{ plan_single_example_packs }} packs = €{{ plan_single_example_total }}. No subscription, and no charge for reviewers."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "How does Blik ensure reviewer anonymity?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Reviewers use token-based links, and reports aggregate feedback by category with configurable thresholds. Responses retain a token reference, which may link to an invitation email. Confidentiality depends on invitation method, permissions, thresholds, and feedback content; it is not guaranteed against administrators with database access."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Is Blik GDPR compliant?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "EU hosting and self-hosting do not automatically establish GDPR compliance. Blik provides export and deletion tools to support your obligations. Your organization remains responsible for lawful processing, configuration, access controls, retention, and compliance processes."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Can I customize the questionnaires?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Yes! The application comes with 4 default questionnaires for different roles and needs, and you can create your own with no restrictions. We have multiple types of answer modes like Likert scales, multiple choice, and free text. The questionnaires can contain multiple segments which work well on mobile devices too."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Can I export my data?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Yes. You get a full account and organization JSON export. This makes it easy to back up your data or migrate to another system if you need to."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "How is Blik different from Lattice, Culture Amp, and 15Five?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Blik is AGPL-3.0 software you can self-host free, with one free hosted review, a one-time hosted review round for €{{ plan_single_price }} or managed EU hosting subscriptions from €{{ plan_saas_price }}/month for up to {{ plan_saas_max }} employees. Lattice, Culture Amp, and 15Five offer broader hosted performance-management suites with different modules and pricing."
-                }
-            }
-        ]
+      "@type": "Question",
+      "name": "What is 360-degree feedback?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A 360-degree feedback session is where an employee gets feedback from peers, managers, and if applicable, their direct reports. This gives you a better perspective on their performance and areas to develop. When you pair this with a self-assessment, it shows you where there might be gaps. Maybe you're being too hard on yourself in some areas, or too confident in others. Those mismatches are where the real growth opportunities are."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does Blik ensure reviewer anonymity?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Reviewers use token-based links, and reports aggregate feedback by category with configurable thresholds. Responses retain a token reference, which may link to an invitation email. Confidentiality depends on invitation method, permissions, thresholds, and feedback content; it is not guaranteed against administrators with database access."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How are reports generated and shared?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A report gets triggered either by all invited members finalizing the questionnaire, or by an application admin who closes the report manually. The report itself shows an executive overview plus a detailed in-depth view of all the questions and the aggregated answers per group (self, peers, managers). A report can be generated at will even if some reviewers haven't finished answering all their questions yet. It takes whatever they've filled out so far and leaves the rest of the questions blank. Every report is also available as a PDF, emailed when the round completes or downloaded from the report page."
+      }
     }
-    </script>
+  ]
+}
+</script>
 {% endblock %}

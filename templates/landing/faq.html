@@ -30,9 +30,7 @@
     <meta name="twitter:image" content="{{ site_protocol }}://{{ site_domain }}{% landing_url 'og_image' %}?title=Blik360%20FAQ&subtitle=Setup%2C%20Anonymity%2C%20GDPR%2C%20Pricing">
 {% endblock %}
 
-{% block structured_data %}
-    {% article_schema "landing/faq.html" headline="FAQ - Common Questions About Blik 360 Feedback" description="Everything you need to know about Blik: self-hosting, anonymity, GDPR compliance, pricing, questionnaires, API access, and migration from other tools." canonical_url=request.build_absolute_uri author_name="Thijs de Zoete" image_url=request.build_absolute_uri|add:"?title=Blik360%20FAQ&subtitle=Setup%2C%20Anonymity%2C%20GDPR%2C%20Pricing" %}
-{% endblock %}
+{% block structured_data %}{% endblock %}
 
 {% block extra_head %}
     <!-- FAQ Schema JSON-LD -->
@@ -143,20 +141,15 @@
 {% endblock %}
 
 {% block content %}
-    <!-- Hero Section -->
-    <section class="hero">
+<section class="hero">
         <div class="container">
             <div class="hero-content">
                 <h1 class="hero-title">Frequently Asked Questions</h1>
-                <p class="hero-subtitle">
-                    Everything you need to know about Blik. If your question isn't answered here, reach out on <a href="https://github.com/thijsdezoete/blik" target="_blank" rel="noopener" class="faq-hero-link">GitHub</a>.
-                </p>
+                <p class="hero-subtitle">Answers to common questions about 360-degree feedback and Blik.</p>
             </div>
         </div>
     </section>
-
-    <!-- Product & Features -->
-    <section id="product" class="section section-alt">
+<section id="product" class="section section-alt">
         <div class="container">
             <h2 class="section-title">Product & Features</h2>
             <div class="faq-grid">
@@ -237,161 +230,5 @@
             </div>
         </div>
     </section>
-
-    <!-- Technical & Self-Hosting -->
-    <section id="technical" class="section">
-        <div class="container">
-            <h2 class="section-title">Technical & Self-Hosting</h2>
-            <div class="faq-grid">
-                <details class="faq-item">
-                    <summary>What are the system requirements for self-hosting?</summary>
-                    <p>Runs comfortably on a 1 GB VPS for typical team sizes (512 MB minimum).</p>
-                </details>
-
-                <details class="faq-item">
-                    <summary>Is Blik GDPR compliant?</summary>
-                    <p>EU hosting and self-hosting do not automatically establish GDPR compliance. Blik provides export and deletion tools to support your obligations. Your organization remains responsible for lawful processing, configuration, access controls, retention, and compliance processes.</p>
-                </details>
-
-                <details class="faq-item">
-                    <summary>What databases are supported?</summary>
-                    <p>Any Django-compatible database is supported. I recommend using Postgres 15 or higher. The built in standalone Dockerfile uses SQLite to make things easier for anyone to get started from the get go.</p>
-                </details>
-
-                <details class="faq-item">
-                    <summary>What email providers are supported?</summary>
-                    <p>Blik supports almost all email providers. We allow you to use your own credentials or even your own Gmail address.</p>
-                </details>
-
-                <details class="faq-item">
-                    <summary>Is there an API for integrations?</summary>
-                    <p>Blik includes a REST API with Bearer token authentication to manage review cycles, reviewees, questionnaires, and reports, plus four HMAC-signed webhook events. Generous limits: 1,000 requests/hour per token; 100/hour for anonymous requests. <a href="{{ api_swagger_url }}" class="product-link-primary">Open interactive API documentation →</a></p>
-                </details>
-
-                <details class="faq-item">
-                    <summary>Is there a mobile app?</summary>
-                    <p>No, you can't find Blik in the app stores, but our web based application works across all modern mobile devices. Benefit is that this also doesn't require installation or setups on user devices.</p>
-                </details>
-
-                <details class="faq-item">
-                    <summary>What license is Blik released under?</summary>
-                    <p>AGPL. I chose this license because I want others to be able to use, try, and modify Blik the same way I would have wanted to. You can use the app and make changes freely. The main thing is if you host a modified version, you need to make your changes available. This way, if someone adds something useful like LDAP integration, the community benefits too. I'll be honest, licenses can be confusing, but the spirit here is simple. Freedom to use and modify, with the requirement to share improvements back.</p>
-                </details>
-
-                <details class="faq-item">
-                    <summary>Can I white-label Blik for clients?</summary>
-                    <p>Yes, you can. The AGPL license allows you to white label this if you want to. Most things are pretty easy to modify or built in as variables already.</p>
-                </details>
-
-                <details class="faq-item">
-                    <summary>Can I export my data?</summary>
-                    <p>Yes. You get a full account and organization JSON export. This makes it easy to back up your data or migrate to another system if you need to.</p>
-                </details>
-
-                <details class="faq-item">
-                    <summary>How often is Blik updated?</summary>
-                    <p>This depends on my time and paid users as well as feedback from the community. I hope there will be many community updates, which eventually will lead to other maintainers as well. If you self-host you should probably check in every once in a while. There is no mechanism for this yet. For hosted customers, updates go live immediately after a few minutes when I push them.</p>
-                </details>
-            </div>
-        </div>
-    </section>
-
-    <!-- Pricing & Plans -->
-    <section id="pricing-faq" class="section section-alt">
-        <div class="container">
-            <h2 class="section-title">Pricing & Plans</h2>
-            <div class="faq-grid">
-                <details class="faq-item">
-                    <summary>How much does Blik cost?</summary>
-                    <p>Self-hosting is free forever under AGPL license. One hosted review is free, with no credit card. A single hosted review round is €{{ plan_single_price }} per {{ plan_single_max }} employees, once, with no subscription. Managed hosting subscriptions are €{{ plan_saas_price }}/month for up to {{ plan_saas_max }} employees, or €{{ plan_ent_price }}/month for up to {{ plan_ent_max }} employees. No per-user fees, no hidden costs, cancel anytime. <a href="{% landing_url 'pricing' %}" class="product-link-primary">See full pricing details →</a></p>
-                </details>
-
-                <details class="faq-item">
-                    <summary>Can I pay for one review round without a subscription?</summary>
-                    <p>Yes. The Single Round is €{{ plan_single_price }} once for a pack of {{ plan_single_max }} review cycles: a hosted feedback round for {{ plan_single_max }} employees. More people? Buy more packs: {{ plan_single_example }} employees = {{ plan_single_example_packs }} packs = €{{ plan_single_example_total }}. No subscription, and no charge for reviewers. Review cycles don't expire, reports stay available, and you can start a subscription later from the Billing page inside your account. <a href="{% landing_url 'one_time_360_review' %}" class="product-link-primary">See what's included →</a></p>
-                </details>
-
-                <details class="faq-item">
-                    <summary>What's the difference between the €{{ plan_saas_price }} and €{{ plan_ent_price }} hosted plans?</summary>
-                    <p>The €{{ plan_saas_price }}/month plan covers up to {{ plan_saas_max }} employees. Enterprise is €{{ plan_ent_price }}/month for up to {{ plan_ent_max }} employees and adds priority support and an SLA with uptime commitment. Contact us for larger teams.</p>
-                </details>
-
-                <details class="faq-item">
-                    <summary>Are there any hidden costs?</summary>
-                    <p>None. €{{ plan_saas_price }} is €{{ plan_saas_price }}. No setup fees, no per-user charges, no feature restrictions, no surprise renewal increases. The only way your bill goes up is if you grow past {{ plan_saas_max }} employees and need the larger plan.</p>
-                </details>
-
-                <details class="faq-item">
-                    <summary>Can I try the hosted version before committing?</summary>
-                    <p>Yes. <a href="{{ main_app_url }}/accounts/register/">Start free</a> with one review: one person, one questionnaire, up to 10 reviewers. No credit card. Subscriptions also have a {{ trial_days }}-day free trial — credit card required; cancel before it ends and you won't be charged.</p>
-                </details>
-
-                <details class="faq-item">
-                    <summary>What happens to my data if I cancel my hosted subscription?</summary>
-                    <p>All data will be removed after 30 days. Make sure you export your data before canceling if you want to keep it.</p>
-                </details>
-
-                <details class="faq-item">
-                    <summary>How is Blik different from Lattice, Culture Amp, and 15Five?</summary>
-                    <p>Blik is a focused, open-source 360° feedback tool with self-hosting and flat hosted plans. Lattice, Culture Amp, and 15Five offer broader hosted performance suites. Compare the deployment model, feature set, and published contract terms that fit your team. <a href="{% landing_url 'alternatives' %}">See dated pricing and feature comparisons.</a></p>
-                </details>
-
-                <details class="faq-item">
-                    <summary>Can I switch from self-hosted to hosted later?</summary>
-                    <p>Yes, but we don't have an automated migration tool yet. You'd need to export your data from your self-hosted instance and we can help you import it into a hosted account. If this is something you need, reach out and we'll figure it out.</p>
-                </details>
-            </div>
-        </div>
-    </section>
-
-    <!-- Migration & Support -->
-    <section id="support" class="section">
-        <div class="container">
-            <h2 class="section-title">Migration & Support</h2>
-            <div class="faq-grid">
-                <details class="faq-item">
-                    <summary>Can I migrate from another 360 tool to Blik?</summary>
-                    <p>Probably yes, but we don't have a good import tool and haven't tested this yet. We didn't end up using any other software ourselves, so if you can provide us with sample exports from other tools, we can try to make this work. Reach out on GitHub and we'll figure it out together.</p>
-                </details>
-
-                <details class="faq-item">
-                    <summary>How do I get support for self-hosted installations?</summary>
-                    <p>The repo's issues and discussion tabs are where the support will most likely be given and found. I try to keep things documented that are important too. Enterprise customers will receive priority updates and a more direct line if they prefer.</p>
-                </details>
-
-                <details class="faq-item">
-                    <summary>Do you offer professional services or implementation help?</summary>
-                    <p>Not officially yet, but if you're an Enterprise customer or have a specific need, reach out. I'm happy to help with custom questionnaire design, onboarding, or integration work on a case-by-case basis.</p>
-                </details>
-
-                <details class="faq-item">
-                    <summary>Can Blik integrate with our HRIS (BambooHR, Workday, etc.)?</summary>
-                    <p>Not out of the box yet. The simple route: export your people from the HRIS as a CSV and import it as an org chart in Blik. Import again when people change. For a live sync, the REST API makes this possible with a small integration script. If there's demand for specific integrations, we can prioritize building them. Let us know what you need.</p>
-                </details>
-
-                <details class="faq-item">
-                    <summary>Do you have a Slack or Discord community?</summary>
-                    <p>Not yet. Right now, the GitHub Discussions is the best place to ask questions, share use cases, and connect with other Blik users. If the community grows, we'll set up something more real-time.</p>
-                </details>
-            </div>
-        </div>
-    </section>
-
-    <!-- CTA Section -->
-    <section class="section section-alt">
-        <div class="container">
-            <div class="cta-box product-centered">
-                <h2 class="faq-contact-title">Still Have Questions?</h2>
-                <p class="faq-contact-copy">
-                    Check out our documentation on GitHub or start a discussion. The community is friendly and I respond quickly.
-                </p>
-                <div class="action-links">
-                    <a href="https://github.com/thijsdezoete/blik" class="btn btn-primary" target="_blank" rel="noopener">GitHub Documentation</a>
-                    <a href="{% landing_url 'developers' %}" class="btn btn-secondary">API Docs</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    {% include "landing/includes/article_metadata.html" with template_path="landing/faq.html" %}
+{% include "landing/includes/article_metadata.html" with template_path="landing/faq.html" %}
 {% endblock %}
