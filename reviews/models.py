@@ -69,6 +69,13 @@ class ReviewCycle(TimeStampedModel):
         verbose_name=_('created by')
     )
     status = models.CharField(_('status'), max_length=20, choices=STATUS_CHOICES, default='active')
+    # Who was invited, per group: {group code: [address, ...]}. None means "no list":
+    # the review is open, or it was closed before the list existed, or it was created
+    # as completed (the import, the sample report). A review that an API client opens
+    # again keeps its list, and a later close joins the new places with it. Code must
+    # never fill it from the places left after closing, because closing deletes the
+    # places that nobody opened.
+    invited_addresses = models.JSONField(null=True, default=None, editable=False)
     close_check_sent_at = models.DateTimeField(
         null=True,
         blank=True,
@@ -112,10 +119,33 @@ class ReviewCycle(TimeStampedModel):
         verbose_name=_('links email attempts')
     )
 
+    # Whether the reviewee gets the report by email when this cycle closes. None: nobody chose
+    # for this cycle, so it follows Organization.auto_send_report_email at the moment it closes.
+    # An admin or HR chooses on the cycle page until the cycle closes.
+    send_report_email = models.BooleanField(
+        null=True,
+        blank=True,
+        help_text=_('Whether the reviewee gets the report by email when the cycle closes. Empty: the setting of the organization.'),
+        verbose_name=_('send report email')
+    )
+
+    @property
+    def closes_by_itself(self):
+        """The review has places and every place has an address: it closes after the last answer.
+        A place for the shared link (no address) keeps it open for new reviewers."""
+        tokens = self.tokens.all()
+        return tokens.exists() and not tokens.filter(reviewer_email__isnull=True).exists()
+
     @property
     def organization(self):
         """Get organization through reviewee relationship"""
         return self.reviewee.organization
+
+    @property
+    def sends_report_email(self):
+        if self.send_report_email is None:
+            return self.organization.auto_send_report_email
+        return self.send_report_email
 
     include_self = property(lambda self: self.collects('self'),
                             lambda self, value: self.collect({'include_self': value}))
@@ -215,6 +245,26 @@ class ReviewCycle(TimeStampedModel):
             return code in by_code(BUILT_IN) and flags.get(f'include_{code}', True)
         row = next((row for row in self._group_rows if row.code == code), None)
         return flags.get(f'include_{code}', row.collected) if row else False
+
+    def remember_invited(self) -> None:
+        """Write the addresses of the places that have one into `invited_addresses`.
+
+        The pieces of code that close a review call this. `close_cycle` calls it
+        before it deletes places. The new addresses join the list that is already
+        there, so a second call loses nobody. Saves only the field `invited_addresses`.
+        """
+        from core.gdpr import DELETED_DOMAIN
+
+        with transaction.atomic():
+            # The stored list, under a row lock: this object can be older than the database.
+            stored = ReviewCycle.objects.select_for_update().values_list('invited_addresses', flat=True).get(pk=self.pk)
+            invited = {code: set(addresses) for code, addresses in (stored or {}).items()}
+            rows = self.tokens.exclude(reviewer_email__isnull=True).exclude(reviewer_email='')
+            rows = rows.exclude(reviewer_email__iendswith=DELETED_DOMAIN)
+            for code, email in rows.values_list('category', 'reviewer_email'):
+                invited.setdefault(code, set()).add(email.lower())
+            self.invited_addresses = {code: sorted(addresses) for code, addresses in sorted(invited.items())}
+            self.save(update_fields=['invited_addresses'])
 
     def get_invitation_token(self, code):
         """Get the invitation token for a specific category."""
