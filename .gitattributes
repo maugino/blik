@@ -1,0 +1,3 @@
+
+# Merge Django translations by gettext key
+locale/**/*.po merge=django-po

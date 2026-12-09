@@ -5,7 +5,6 @@ Django settings for blik project.
 import sys
 from pathlib import Path
 import environ
-import sys
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -121,7 +120,6 @@ TEMPLATES = [
                 'blik.context_processors.stripe_settings',
                 'blik.context_processors.billing',
                 'blik.context_processors.sender_identity',
-                'blik.context_processors.branding',
             ],
         },
     },
@@ -224,7 +222,6 @@ MEDIA_ROOT = BASE_DIR / 'mediafiles'
 # `or` so a present-but-empty variable (as in a copied .env.example) falls back to the default.
 PRIVATE_MEDIA_ROOT = env('PRIVATE_MEDIA_ROOT', default='') or BASE_DIR / 'privatefiles'
 REPORT_PDF_RETENTION_DAYS = int(env('REPORT_PDF_RETENTION_DAYS', default='') or 30)
-REPORT_LOGO = env('REPORT_LOGO', default='')
 
 # Default primary key field type
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
@@ -237,11 +234,15 @@ EMAIL_USE_TLS = env.bool('EMAIL_USE_TLS', default=True)
 EMAIL_HOST_USER = env('EMAIL_HOST_USER', default='')
 EMAIL_HOST_PASSWORD = env('EMAIL_HOST_PASSWORD', default='')
 DEFAULT_FROM_EMAIL = env('DEFAULT_FROM_EMAIL', default='noreply@example.com')
+REPORT_LOGO = env('REPORT_LOGO', default='')
 POWER_AUTOMATE_WEBHOOK_URL = env('POWER_AUTOMATE_WEBHOOK_URL', default='')
 # Never send real email while running Django's test suite.
 if 'test' in sys.argv:
     EMAIL_BACKEND = 'django.core.mail.backends.locmem.EmailBackend'
     POWER_AUTOMATE_WEBHOOK_URL = ''
+
+# Where a request for a signed Data Processing Agreement goes (landing/dpa.py)
+DPA_REQUEST_EMAIL = env('DPA_REQUEST_EMAIL', default='privacy@blik360.com')
 
 # Security settings
 SESSION_COOKIE_SECURE = env('SESSION_COOKIE_SECURE')
@@ -449,3 +450,14 @@ if env('ENVIRONMENT', default='') == 'test' or sys.argv[1:2] == ['test']:
     # Each test client builds the middleware anew, and WhiteNoise would list all of STATIC_ROOT every time.
     # With autorefresh it looks a file up only when that file is asked for.
     WHITENOISE_AUTOREFRESH = True
+
+
+# Tests do not need production's hashed static-file manifest.
+# Avoid requiring collectstatic before every test run.
+if 'test' in sys.argv:
+    STORAGES = {
+        **STORAGES,
+        'staticfiles': {
+            'BACKEND': 'django.contrib.staticfiles.storage.StaticFilesStorage',
+        },
+    }
