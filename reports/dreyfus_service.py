@@ -825,8 +825,48 @@ def _get_personalized_action_items(report_data: Dict, current_stage: int) -> Lis
                     {'question_id': question.id, 'key': action_item.get('key'), 'text': action_item['text']}
                 )
 
-    # Limit to top 5 most relevant action items
-    return personalized_actions[:5]
+    # Prioritise low scores and distribute advice across sections.
+    from collections import defaultdict
+
+    section_by_id = dict(
+        Question.objects.filter(
+            id__in=[a['question_id'] for a in personalized_actions]
+        ).values_list('id', 'section_id')
+    )
+
+    groups = defaultdict(list)
+
+    for position, action in enumerate(personalized_actions):
+        qid = action['question_id']
+        score = question_scores.get(str(qid))
+
+        if score is None:
+            continue
+
+        section_id = section_by_id.get(qid, qid)
+        groups[section_id].append((float(score), position, action))
+
+    for group in groups.values():
+        group.sort(key=lambda x: (x[0], x[1]))
+
+    selected = []
+
+    while groups and len(selected) < 5:
+        sections = sorted(
+            groups,
+            key=lambda sid: (groups[sid][0][0], groups[sid][0][1])
+        )
+
+        for sid in sections:
+            if len(selected) >= 5:
+                break
+
+            selected.append(groups[sid].pop(0)[2])
+
+            if not groups[sid]:
+                del groups[sid]
+
+    return selected
 
 
 def _level_to_stage(level: float) -> int:
