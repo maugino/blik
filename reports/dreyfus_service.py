@@ -584,6 +584,7 @@ def generate_development_recommendations(
 
     # HYBRID APPROACH: Add personalized action items based on question scores
     recommendations['action_items'] = _get_personalized_action_items(report_data, skill_profile['stage'])
+    recommendations['strength_items'] = _get_strength_action_items(report_data, skill_profile['stage'])
 
     # Factor in agency if available
     if agency_profile:
@@ -763,6 +764,106 @@ def advice_applies(item: Dict, score: float, stage: int) -> bool:
     return not stages or stage in stages
 
 
+
+def _select_advice_by_score(candidates, limit, highest=False, diversify=False):
+    """Select advice by score, optionally spreading it across sections.
+
+    Candidates are (score, section_id, action) tuples.
+    Stable sorting preserves candidate order for equal scores.
+    """
+    ordered = sorted(candidates, key=lambda row: row[0], reverse=highest)
+
+    if not diversify:
+        return [row[2] for row in ordered[:limit]]
+
+    selected = []
+    remaining = ordered
+
+    while remaining and len(selected) < limit:
+        seen_sections = set()
+        next_round = []
+
+        for score, section_id, action in remaining:
+            if section_id not in seen_sections and len(selected) < limit:
+                selected.append(action)
+                seen_sections.add(section_id)
+            else:
+                next_round.append((score, section_id, action))
+
+        remaining = next_round
+
+    return selected
+
+
+def _advice_matches_stage(item, stage):
+    """Apply the existing Dreyfus stage restrictions."""
+    stages = advice_stages_of(item)
+    return not stages or stage in stages
+
+
+def _balanced_advice_selection(questions, scores, stage, mode):
+    """Return development and strength advice for the selected mode."""
+    development = []
+    strengths = []
+
+    for question in questions:
+        score = scores.get(str(question.id))
+
+        if score is None:
+            continue
+
+        section_id = question.section_id
+
+        for item in question.action_items or []:
+            if not isinstance(item, dict):
+                continue
+
+            text = item.get('text')
+            if not isinstance(text, str) or not text:
+                continue
+
+            if not _advice_matches_stage(item, stage):
+                continue
+
+            advice_type = item.get('type', 'development')
+
+            action = {
+                'question_id': question.id,
+                'key': item.get('key'),
+                'text': text,
+            }
+
+            if advice_type == 'development':
+                if advice_applies(item, score, stage):
+                    development.append((score, section_id, action))
+
+            elif advice_type == 'strength' and mode == 'balanced':
+                threshold = item.get('threshold', 4.0)
+
+                if (
+                    isinstance(threshold, (int, float))
+                    and not isinstance(threshold, bool)
+                    and 1 <= threshold <= 5
+                    and score >= threshold
+                ):
+                    strengths.append((score, section_id, action))
+
+    if mode == 'balanced':
+        return {
+            'development': _select_advice_by_score(
+                development, 3, diversify=True
+            ),
+            'strengths': _select_advice_by_score(
+                strengths, 2, highest=True, diversify=True
+            ),
+        }
+
+    return {
+        'development': _select_advice_by_score(development, 5),
+        'strengths': [],
+    }
+
+
 def _get_personalized_action_items(report_data: Dict, current_stage: int) -> List[Dict]:
     """
     Extract personalized action items based on question scores and current Dreyfus stage.
@@ -807,66 +908,94 @@ def _get_personalized_action_items(report_data: Dict, current_stage: int) -> Lis
     if not question_scores:
         return personalized_actions
 
-    # Load questions with action items from database
-    question_ids = [int(qid) for qid in question_scores.keys()]
-    questions = Question.objects.filter(id__in=question_ids).only('id', 'action_items')
-
-    # Process each question's action items
-    for question in questions:
-        qid = str(question.id)
-        score = question_scores.get(qid)
-
-        if not score or not question.action_items:
-            continue
-
-        for action_item in question.action_items:
-            if advice_applies(action_item, score, current_stage):
-                personalized_actions.append(
-                    {'question_id': question.id, 'key': action_item.get('key'), 'text': action_item['text']}
-                )
-
-    # Prioritise low scores and distribute advice across sections.
-    from collections import defaultdict
-
-    section_by_id = dict(
-        Question.objects.filter(
-            id__in=[a['question_id'] for a in personalized_actions]
-        ).values_list('id', 'section_id')
+    # Load the questions and determine their questionnaire's advice mode.
+    question_ids = [int(qid) for qid in question_scores]
+    questions = list(
+        Question.objects.filter(id__in=question_ids)
+        .select_related('section__questionnaire')
     )
 
-    groups = defaultdict(list)
+    if not questions:
+        return []
 
-    for position, action in enumerate(personalized_actions):
-        qid = action['question_id']
-        score = question_scores.get(str(qid))
+    modes = {
+        getattr(q.section.questionnaire, 'advice_mode', 'standard')
+        for q in questions
+    }
 
-        if score is None:
-            continue
+    # A report should never mix questionnaires.
+    if len({q.section.questionnaire_id for q in questions}) != 1:
+        raise ValueError("Report contains questions from multiple questionnaires.")
 
-        section_id = section_by_id.get(qid, qid)
-        groups[section_id].append((float(score), position, action))
 
-    for group in groups.values():
-        group.sort(key=lambda x: (x[0], x[1]))
+    mode = modes.pop() if len(modes) == 1 else 'standard'
 
-    selected = []
+    selected = _balanced_advice_selection(
+        questions, question_scores, current_stage, mode
+    )
 
-    while groups and len(selected) < 5:
-        sections = sorted(
-            groups,
-            key=lambda sid: (groups[sid][0][0], groups[sid][0][1])
-        )
+    return selected['development']
 
-        for sid in sections:
-            if len(selected) >= 5:
-                break
 
-            selected.append(groups[sid].pop(0)[2])
 
-            if not groups[sid]:
-                del groups[sid]
 
-    return selected
+
+def _get_strength_action_items(report_data, current_stage):
+    """Return strength advice for a balanced questionnaire.
+
+    Uses the same question-score extraction as the development selector.
+    """
+    from questionnaires.models import Question
+    from statistics import mean
+
+    question_scores = {}
+
+    for section_data in report_data.get('by_section', {}).values():
+        for question_id, question_data in section_data.get('questions', {}).items():
+            category_scores = []
+
+            for category, cat_data in question_data.get('by_category', {}).items():
+                if category == SELF:
+                    continue
+
+                avg_score = cat_data.get('avg')
+                if avg_score is None:
+                    avg_score = cat_data.get('average')
+
+                if avg_score is not None and not cat_data.get('insufficient', False):
+                    score = score_on_five(question_data, avg_score)
+                    if score:
+                        category_scores.append(score)
+
+            if category_scores:
+                question_scores[str(question_id)] = mean(category_scores)
+
+    if not question_scores:
+        return []
+
+    questions = list(
+        Question.objects.filter(
+            id__in=[int(qid) for qid in question_scores]
+        ).select_related('section__questionnaire')
+    )
+
+    if not questions:
+        return []
+
+    if len({q.section.questionnaire_id for q in questions}) != 1:
+        raise ValueError("Report contains questions from multiple questionnaires.")
+
+    mode = getattr(
+        questions[0].section.questionnaire, 'advice_mode', 'standard'
+    )
+
+    if mode != 'balanced':
+        return []
+
+    return _balanced_advice_selection(
+        questions, question_scores, current_stage, mode
+    )['strengths']
+
 
 
 def _level_to_stage(level: float) -> int:
