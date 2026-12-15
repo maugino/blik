@@ -5326,6 +5326,38 @@ def reviewer_nomination_import_confirm(request):
 
 
 @login_required
+def org_chart_csv_template(request):
+    """Download a blank UTF-8 CSV template for the org chart."""
+    import csv
+    import io
+
+    if not request.user.has_perm('accounts.can_manage_organization'):
+        raise PermissionDenied
+
+    output = io.StringIO()
+    writer = csv.writer(output)
+
+    writer.writerow([
+        'First Name',
+        'Last Name',
+        'Email',
+        'Department',
+        'Manager',
+    ])
+
+    response = HttpResponse(
+        '\ufeff' + output.getvalue(),
+        content_type='text/csv; charset=utf-8',
+    )
+
+    response['Content-Disposition'] = (
+        'attachment; filename="blik-org-chart-template.csv"'
+    )
+
+    return response
+
+
+@login_required
 @require_POST
 def org_chart_import(request):
     """Read an uploaded CSV file and continue to the column mapping."""
