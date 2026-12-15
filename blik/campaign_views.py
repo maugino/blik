@@ -3,6 +3,7 @@ from django.contrib import messages
 from django.core.exceptions import PermissionDenied
 from django.http import Http404
 from django.shortcuts import get_object_or_404, redirect, render
+from django.urls import reverse
 from django.utils.translation import gettext as _
 from django.views.decorators.http import require_POST
 
@@ -14,6 +15,7 @@ from questionnaires.models import Questionnaire
 from subscriptions.utils import cycle_credits, employee_headroom
 
 from reviews.models import Campaign, ReviewCycle
+from reviews.campaign_launch import campaign_readiness, launch_campaign
 from accounts.models import Reviewee, OrgUnit, OrgUnitMembership
 from django.core.exceptions import ValidationError
 from reviews.campaign_participants import (
@@ -624,3 +626,126 @@ def campaign_review_participants(request, campaign_id):
             'can_confirm': can_confirm,
         },
     )
+
+
+@login_required
+def campaign_launch_view(request, campaign_id):
+    """Preview and confirm campaign invitation queueing."""
+    org = campaign_admin(request)
+
+    campaign = get_object_or_404(
+        Campaign,
+        pk=campaign_id,
+        organization=org,
+        is_archived=False,
+    )
+
+    if request.method == 'POST':
+        result = launch_campaign(campaign)
+
+        messages.success(
+            request,
+            _(
+                '%(reviewers)s reviewer invitations and '
+                '%(self)s self-assessments queued across '
+                '%(cycles)s review cycles.'
+            ) % {
+                'reviewers': result['reviewer_invitations'],
+                'self': result['self_assessments'],
+                'cycles': result['cycles'],
+            },
+        )
+
+        return redirect(
+            'campaign_detail',
+            campaign_id=campaign.pk,
+        )
+
+    summaries = campaign_readiness(campaign)
+
+    ready = [
+        item for item in summaries
+        if item['status'] == 'ready'
+    ]
+
+    incomplete = [
+        item for item in summaries
+        if item['status'] == 'incomplete'
+    ]
+
+    return render(
+        request,
+        'admin_dashboard/campaign_launch.html',
+        {
+            'campaign': campaign,
+            'summaries': summaries,
+            'ready_count': len(ready),
+            'incomplete_count': len(incomplete),
+            'pending_reviewers': sum(
+                item['pending_reviewers']
+                for item in ready
+            ),
+            'pending_self': sum(
+                item['self_pending']
+                for item in ready
+            ),
+            'can_launch': bool(ready),
+        },
+    )
+
+
+@login_required
+@require_POST
+def campaign_remove_participant(request, campaign_id):
+    """Edit the pending selection without changing review cycles."""
+    org = campaign_admin(request)
+
+    campaign = get_object_or_404(
+        Campaign,
+        pk=campaign_id,
+        organization=org,
+        is_archived=False,
+    )
+
+    selected = load_participant_selection(request, campaign)
+    action = request.POST.get('action')
+
+    if action == 'clear':
+        remaining = []
+    elif action == 'remove':
+        try:
+            index = int(request.POST.get('index', ''))
+        except (TypeError, ValueError):
+            raise Http404
+
+        if not 0 <= index < len(selected):
+            raise Http404
+
+        remaining = [
+            person for position, person in enumerate(selected)
+            if position != index
+        ]
+    else:
+        raise Http404
+
+    save_participant_selection(request, campaign, remaining)
+
+    if request.POST.get('return_to') == 'review' and remaining:
+        from urllib.parse import urlencode
+
+        url = reverse(
+            'campaign_review_participants',
+            kwargs={'campaign_id': campaign.pk},
+        )
+
+        questionnaire = request.POST.get('questionnaire', '')
+        if questionnaire.isdecimal():
+            url += '?' + urlencode({'questionnaire': questionnaire})
+
+        return redirect(url)
+
+    url = reverse(
+        'campaign_detail',
+        kwargs={'campaign_id': campaign.pk},
+    )
+    return redirect(url + '?participants=1')

@@ -118,6 +118,12 @@ path('dashboard/org-chart/import/template/', admin_views.org_chart_csv_template,
     path('dashboard/campaigns/', campaign_views.campaign_list, name='campaign_list'),
     path('dashboard/campaigns/create/', campaign_views.campaign_create, name='campaign_create'),
     path(
+        'dashboard/campaigns/<int:campaign_id>/launch/',
+        campaign_views.campaign_launch_view,
+        name='campaign_launch',
+    ),
+
+    path(
         'dashboard/campaigns/<int:campaign_id>/participants/review/',
         campaign_views.campaign_review_participants,
         name='campaign_review_participants',
@@ -127,6 +133,11 @@ path('dashboard/org-chart/import/template/', admin_views.org_chart_csv_template,
         'dashboard/campaigns/<int:campaign_id>/participants/add/',
         campaign_views.campaign_add_participants,
         name='campaign_add_participants',
+    ),
+    path(
+        'dashboard/campaigns/<int:campaign_id>/participants/remove/',
+        campaign_views.campaign_remove_participant,
+        name='campaign_remove_participant',
     ),
 
     path(
