@@ -1,3 +1,4 @@
+from accounts.people import make_reviewee
 from django import forms
 from django.contrib import messages
 from django.core.exceptions import PermissionDenied
@@ -569,18 +570,12 @@ def campaign_review_participants(request, campaign_id):
                 created = []
 
                 for row in fresh_ready:
-                    reviewee = Reviewee.objects.filter(
-                        organization=org,
-                        email__iexact=row['email'],
-                    ).first()
-
-                    if reviewee is None:
-                        reviewee = Reviewee.objects.create(
-                            organization=org,
-                            name=row['name'],
-                            email=row['email'],
-                            department=row['department'],
-                        )
+                    reviewee, _outcome = make_reviewee(
+                        org,
+                        email=row['email'],
+                        name=row['name'],
+                        department=row['department'],
+                    )
 
                     cycle = ReviewCycle(
                         reviewee=reviewee,

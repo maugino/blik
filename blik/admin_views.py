@@ -1,3 +1,4 @@
+from accounts.people import add_reviewer
 """
 Admin dashboard views for Blik
 """
@@ -5299,11 +5300,10 @@ def reviewer_nomination_import_confirm(request):
                 person = existing_people.get(email)
 
                 if person is None:
-                    person = Reviewee.objects.create(
-                        organization=organization,
+                    person = add_reviewer(
+                        organization,
                         name=name,
                         email=email,
-                        is_active=True,
                     )
                     existing_people[email] = person
                     new_people += 1
