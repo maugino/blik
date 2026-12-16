@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-04 01:24+0000\n"
+"POT-Creation-Date: 2026-12-15 23:46+0000\n"
 "Language: de_Informal\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
@@ -47,6 +47,13 @@ msgstr ""
 msgid "Nobody is named."
 msgstr ""
 
+msgid "Make %(name)s a reviewee"
+msgstr ""
+
+msgid ""
+"%(name)s is already in Blik as a reviewer. Earlier answers stay as they are."
+msgstr ""
+
 msgid "Type an email address"
 msgstr ""
 
@@ -65,7 +72,16 @@ msgstr ""
 msgid "Add “%(email)s” as an email address"
 msgstr ""
 
+msgid "Reviewer"
+msgstr ""
+
+msgid "Create new reviewer “%(name)s”"
+msgstr ""
+
 msgid "Create new reviewee “%(name)s”"
+msgstr ""
+
+msgid "Create new reviewer"
 msgstr ""
 
 msgid "Create new reviewee"
@@ -89,6 +105,9 @@ msgstr ""
 msgid "Remove %(name)s"
 msgstr ""
 
+msgid "Combined Anonymous Feedback"
+msgstr ""
+
 msgid "Self"
 msgstr ""
 
@@ -99,7 +118,4 @@ msgid "Manager"
 msgstr ""
 
 msgid "Direct Reports"
-msgstr ""
-
-msgid "Combined Anonymous Feedback"
 msgstr ""

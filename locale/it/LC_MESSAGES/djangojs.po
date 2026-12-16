@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Blik\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-04 01:24+0000\n"
+"POT-Creation-Date: 2026-12-15 23:46+0000\n"
 "Language-Team: Italian\n"
 "Language: it\n"
 "MIME-Version: 1.0\n"
@@ -53,6 +53,15 @@ msgstr "Media degli altri"
 msgid "Nobody is named."
 msgstr "Non è indicato nessuno."
 
+msgid "Make %(name)s a reviewee"
+msgstr "Aggiungi %(name)s alle persone valutate"
+
+msgid ""
+"%(name)s is already in Blik as a reviewer. Earlier answers stay as they are."
+msgstr ""
+"%(name)s è già in Blik come valutatore. Le risposte precedenti restano come "
+"sono."
+
 msgid "Type an email address"
 msgstr "Digita un indirizzo email"
 
@@ -71,8 +80,17 @@ msgstr "Scegli una persona dall’elenco o digita un indirizzo email."
 msgid "Add “%(email)s” as an email address"
 msgstr "Aggiungi «%(email)s» come indirizzo email"
 
+msgid "Reviewer"
+msgstr "Valutatore"
+
+msgid "Create new reviewer “%(name)s”"
+msgstr "Crea nuovo valutatore «%(name)s»"
+
 msgid "Create new reviewee “%(name)s”"
 msgstr ""
+
+msgid "Create new reviewer"
+msgstr "Crea nuovo valutatore"
 
 msgid "Create new reviewee"
 msgstr ""
@@ -98,14 +116,14 @@ msgstr ""
 msgid "Self"
 msgstr "Autovalutazione"
 
+msgid "Direct Reports"
+msgstr "Collaboratori diretti"
+
 msgid "Peers"
 msgstr "Pari"
 
 msgid "Manager"
 msgstr "Manager"
-
-msgid "Direct Reports"
-msgstr "Collaboratori diretti"
 
 msgid "Combined Anonymous Feedback"
 msgstr ""

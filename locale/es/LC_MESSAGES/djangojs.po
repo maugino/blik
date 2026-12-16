@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Blik\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-04 01:24+0000\n"
+"POT-Creation-Date: 2026-12-15 23:46+0000\n"
 "Language-Team: Spanish\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
@@ -52,6 +52,15 @@ msgstr "Promedio de los demás"
 msgid "Nobody is named."
 msgstr "No hay nadie nombrado."
 
+msgid "Make %(name)s a reviewee"
+msgstr "Añadir a %(name)s a las personas evaluadas"
+
+msgid ""
+"%(name)s is already in Blik as a reviewer. Earlier answers stay as they are."
+msgstr ""
+"%(name)s ya está en Blik como evaluador. Las respuestas anteriores no "
+"cambian."
+
 msgid "Type an email address"
 msgstr "Escribir una dirección de correo electrónico"
 
@@ -65,13 +74,23 @@ msgid "This is not an email address."
 msgstr "No es una dirección de correo electrónico."
 
 msgid "Choose a person from the list, or type an email address."
-msgstr "Elige una persona de la lista o escribe una dirección de correo electrónico."
+msgstr ""
+"Elige una persona de la lista o escribe una dirección de correo electrónico."
 
 msgid "Add “%(email)s” as an email address"
 msgstr "Añadir «%(email)s» como dirección de correo electrónico"
 
+msgid "Reviewer"
+msgstr "Evaluador"
+
+msgid "Create new reviewer “%(name)s”"
+msgstr "Crear nuevo evaluador «%(name)s»"
+
 msgid "Create new reviewee “%(name)s”"
 msgstr ""
+
+msgid "Create new reviewer"
+msgstr "Crear nuevo evaluador"
 
 msgid "Create new reviewee"
 msgstr ""
@@ -94,17 +113,17 @@ msgstr ""
 msgid "Remove %(name)s"
 msgstr ""
 
+msgid "Direct Reports"
+msgstr "Colaboradores directos"
+
 msgid "Self"
 msgstr "Autoevaluación"
-
-msgid "Peers"
-msgstr "Pares"
 
 msgid "Manager"
 msgstr "Manager"
 
-msgid "Direct Reports"
-msgstr "Colaboradores directos"
+msgid "Peers"
+msgstr "Pares"
 
 msgid "Combined Anonymous Feedback"
 msgstr ""

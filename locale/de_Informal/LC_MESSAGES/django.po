@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-08 08:20+0000\n"
+"POT-Creation-Date: 2026-12-15 23:46+0000\n"
 "Language: de_Informal\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
@@ -434,6 +434,12 @@ msgstr[0] ""
 msgstr[1] ""
 
 #, python-format
+msgid ""
+"%(email)s is deactivated. Only an organization administrator can reactivate "
+"this person."
+msgstr ""
+
+#, python-format
 msgid "The invitation to %(email)s is withdrawn."
 msgstr ""
 
@@ -459,6 +465,12 @@ msgstr ""
 
 #, python-format
 msgid "Failed to send invitation: %(error)s"
+msgstr ""
+
+#, python-format
+msgid ""
+"Your access to %(organization)s is deactivated. Please ask the person who "
+"invited you."
 msgstr ""
 
 msgid "This invitation has expired or been used."
@@ -585,6 +597,9 @@ msgstr "aktiv"
 msgid "reviewee"
 msgstr ""
 
+msgid "Gets reviews. Without it the person only reviews others."
+msgstr ""
+
 msgid "reviewees"
 msgstr ""
 
@@ -666,6 +681,16 @@ msgstr ""
 
 #, python-format
 msgid "Department: %(value)s"
+msgstr ""
+
+msgid "Only a reviewer"
+msgstr ""
+
+msgid "Reviewee"
+msgstr ""
+
+#, python-format
+msgid "%(name)s has a running review. Close it first."
 msgstr ""
 
 msgid "Authentication required"
@@ -1063,6 +1088,34 @@ msgstr ""
 msgid "Largest self/others difference"
 msgstr ""
 
+msgid "Reviewer"
+msgstr ""
+
+msgid ""
+"You are not in the list of reviewees, so you cannot start a review for "
+"yourself. Ask an administrator of your organization."
+msgstr ""
+
+msgid "Another person in your organization already has this email address."
+msgstr ""
+
+#, python-format
+msgid "%(name)s is already a reviewee. Nothing was changed."
+msgstr ""
+
+#, python-format
+msgid "Reviewee \"%(name)s\" created successfully."
+msgstr ""
+
+#, python-format
+msgid "%(name)s was only a reviewer and is now a reviewee too."
+msgstr ""
+
+#, python-format
+msgid ""
+"%(name)s was deactivated and is now active again, with the earlier reviews."
+msgstr ""
+
 msgid "No organization found. Please run setup first."
 msgstr ""
 
@@ -1072,14 +1125,14 @@ msgstr ""
 "anlegen."
 
 #, python-format
-msgid "Reviewee \"%(name)s\" created successfully."
-msgstr ""
-
-#, python-format
 msgid "Error creating reviewee: %(error)s"
 msgstr ""
 
 msgid "Name and email are required."
+msgstr ""
+
+#, python-format
+msgid "%(name)s is only a reviewer now. Earlier reviews and reports stay."
 msgstr ""
 
 msgid ""
@@ -1124,7 +1177,7 @@ msgstr ""
 msgid "Questionnaire is required."
 msgstr ""
 
-msgid "Reviewers saved."
+msgid "Reviewers and questionnaire saved."
 msgstr ""
 
 msgid "Select at least one feedback category."
@@ -1336,11 +1389,6 @@ msgstr ""
 
 #, python-format
 msgid "Error creating review cycle: %(error)s"
-msgstr ""
-
-msgid ""
-"You are not in the list of reviewees, so you cannot start a review for "
-"yourself. Ask an administrator of your organization."
 msgstr ""
 
 msgid "No pending cycles to send invitations for."
@@ -4968,9 +5016,6 @@ msgstr ""
 "Du kannst diesen Schritt auch überspringen und Einladungen später einzeln "
 "aus der Liste der Feedbackrunden senden."
 
-msgid "Reviewee"
-msgstr ""
-
 msgid "Created"
 msgstr "Angelegt"
 
@@ -5024,6 +5069,9 @@ msgstr[0] ""
 msgstr[1] ""
 
 msgid "Add the people who get feedback. They need no account."
+msgstr ""
+
+msgid "Try it on yourself"
 msgstr ""
 
 msgid "Create the first cycle"
@@ -6810,9 +6858,6 @@ msgstr ""
 msgid ""
 "Email addresses are never displayed to protect reviewer anonymity. Only "
 "response status is shown."
-msgstr ""
-
-msgid "Reviewer"
 msgstr ""
 
 msgid "Response Status"
@@ -8764,6 +8809,17 @@ msgid ""
 " one credit."
 msgstr ""
 
+msgid ""
+"Ask a few colleagues you trust for feedback on you. You see the report your "
+"team would get."
+msgstr ""
+
+msgid "You are only a reviewer now. This button adds you to the reviewees."
+msgstr ""
+
+msgid "Start a test cycle"
+msgstr ""
+
 msgid "One person"
 msgstr ""
 
@@ -9013,7 +9069,13 @@ msgstr ""
 msgid "View latest report"
 msgstr ""
 
-msgid "Start review"
+msgid "Make reviewee"
+msgstr ""
+
+msgid "Start review (preview first)"
+msgstr ""
+
+msgid "Change to only a reviewer"
 msgstr ""
 
 msgid "Name, email and department are set."
@@ -9025,10 +9087,22 @@ msgstr ""
 msgid "Select the people who give feedback."
 msgstr ""
 
+msgid "Start review"
+msgstr ""
+
 msgid "Blik sends the invitations. You follow the answers here."
 msgstr ""
 
 msgid "Read the combined results when the review is closed."
+msgstr ""
+
+#, python-format
+msgid ""
+"%(name)s can give feedback to others and gets no reviews. Make this person a"
+" reviewee to start a review."
+msgstr ""
+
+msgid "The questionnaire of the next review."
 msgstr ""
 
 msgid "These people get an invitation:"
@@ -9040,11 +9114,16 @@ msgstr ""
 msgid "Edit Reviewee"
 msgstr ""
 
-msgid "Create Reviewee"
+msgid "Add Reviewee"
 msgstr ""
 
 #, python-format
 msgid "Update information for %(name)s"
+msgstr ""
+
+msgid ""
+"Add a person who will receive 360-degree feedback: somebody new, or a "
+"reviewer you already have."
 msgstr ""
 
 msgid "Add a new person who will receive 360-degree feedback"
@@ -9074,6 +9153,10 @@ msgstr ""
 msgid "Update Reviewee"
 msgstr ""
 
+#, python-format
+msgid "A new department, managed by %(name)s."
+msgstr ""
+
 msgid "The new person manages this department"
 msgstr ""
 
@@ -9081,10 +9164,6 @@ msgid "Manager (optional)"
 msgstr ""
 
 msgid "A new department, managed by this person."
-msgstr ""
-
-#, python-format
-msgid "A new department, managed by %(name)s."
 msgstr ""
 
 msgid "A new department, without a manager yet."
@@ -9099,9 +9178,6 @@ msgstr ""
 msgid "%(current)s / %(max)s reviewees (%(remaining)s remaining)"
 msgstr ""
 
-msgid "Add Reviewee"
-msgstr ""
-
 msgid "Add Myself"
 msgstr ""
 
@@ -9109,6 +9185,9 @@ msgid "Filter by review status"
 msgstr ""
 
 msgid "All people"
+msgstr ""
+
+msgid "Only reviewers"
 msgstr ""
 
 msgid "Name, email or department"
@@ -9147,16 +9226,31 @@ msgstr ""
 "Anonymität zu wahren. Nutze sie als Gesprächsanlass, nicht als "
 "Leistungsbewertung."
 
+msgid "These people can give feedback and get no reviews themselves."
+msgstr ""
+
+msgid "They do not count for your plan."
+msgstr ""
+
 msgid "Review status"
 msgstr ""
 
 msgid "About self vs others"
 msgstr ""
 
+msgid "No group selected"
+msgstr ""
+
 msgid "Not selected yet"
 msgstr ""
 
 msgid "Start a new review"
+msgstr ""
+
+msgid "No reviewees yet"
+msgstr ""
+
+msgid "Add your first reviewee to start creating review cycles"
 msgstr ""
 
 msgid "No people match these filters."
@@ -9174,13 +9268,10 @@ msgstr ""
 msgid "Reviewee pages"
 msgstr ""
 
-msgid "No reviewees yet"
-msgstr ""
-
-msgid "Add your first reviewee to start creating review cycles"
-msgstr ""
-
 msgid "Add yourself as a reviewee to start receiving feedback"
+msgstr ""
+
+msgid "An administrator of your organization adds the reviewees."
 msgstr ""
 
 #, python-format
@@ -11225,9 +11316,6 @@ msgstr ""
 msgid "Go to your open cycles"
 msgstr ""
 
-msgid "Start a test cycle"
-msgstr ""
-
 msgid "Start a new review cycle"
 msgstr ""
 
@@ -12527,86 +12615,23 @@ msgctxt "organization status"
 msgid "Inactive"
 msgstr ""
 
-msgid "Reviewee is required for single cycle creation."
-msgstr ""
-
-msgid "filled from the org chart"
-msgstr ""
-
-msgid "Separate multiple emails with commas or newlines."
-msgstr ""
-
-msgid ""
-"Use this only for reviewers who aren't yet in Blik and you don't want to "
-"create a profile for. Separate multiple emails with commas or newlines."
-msgstr ""
-
-msgid "Reviewers come from the list on the person's page."
-msgstr ""
-
-msgid "Reviewers come from the org chart."
-msgstr ""
-
-msgid ""
-"Reviewers are copied from the previous cycle. Reviewers with an email "
-"address get their invitation within about five minutes."
-msgstr ""
-
-msgid ""
-"The cycle starts with space for a self-assessment, three peers and one "
-"manager. You can assign reviewers in the next step."
-msgstr ""
-"Die Runde beginnt mit Plätzen für eine Selbsteinschätzung, drei Kolleg:innen"
-" und eine Führungskraft. Im nächsten Schritt kannst du Feedbackgebende "
-"zuweisen."
-
-msgid ""
-"The cycle starts with space for a self-assessment and for reviewers. You can"
-" assign reviewers in the next step."
-msgstr ""
-"Die Runde beginnt mit Plätzen für eine Selbsteinschätzung und für "
-"Feedbackgebende. Im nächsten Schritt kannst du Feedbackgebende zuweisen."
-
-#, python-format
-msgid "%(completed_tokens)s of %(claimed_tokens)s in progress (%(rate)s%%)"
-msgstr ""
-
-#, python-format
-msgid "%(completed_tokens)s of %(total_tokens)s total (%(rate)s%%)"
-msgstr ""
-
-msgid "Invitation Links"
-msgstr ""
-
 msgid "Alternative to email invites"
 msgstr ""
 
-#, python-format
-msgid "Send Pending Invites (%(pending_invites)s)"
-msgstr ""
-
-#, python-format
-msgid "Send Reminders (%(count)s)"
-msgstr ""
-
-msgid "Set up a new 360-degree feedback review cycle"
-msgstr ""
-
-msgid "Creation Mode"
-msgstr ""
-
-msgid "Single Reviewee"
-msgstr ""
-
-msgid "Create cycle for one person"
-msgstr ""
-
-msgid "Bulk Create"
+msgid "The org chart gives you no reviewers."
 msgstr ""
 
 msgid ""
 "Reuse previous settings per cycle <span style=\"color: var(--text-tertiary);"
 " font-weight: normal;\">(no cycles yet)</span>"
+msgstr ""
+
+msgid ""
+"You can share each link with more than one person. Reviewers stay anonymous."
+" They can stop and continue later."
+msgstr ""
+
+msgid "Reviewee is required for single cycle creation."
 msgstr ""
 
 msgid ""
@@ -12616,94 +12641,24 @@ msgstr ""
 "Du kannst Feedbackrunden nur für dich selbst anlegen. Für andere "
 "Teammitglieder legt ein Admin die Feedbackrunden an."
 
-msgid ""
-"Your manager, your peers and your direct reports in the org chart are the "
-"reviewers. You confirm before the invitations go out."
-msgstr ""
-
-msgid "The org chart gives you no reviewers."
-msgstr ""
-
-msgid "Reuse the settings of your previous cycle"
-msgstr ""
-
-msgid ""
-"Copy the questionnaire, the categories and the reviewer emails of your "
-"previous cycle. You confirm before the invitations go out."
-msgstr ""
-
-msgid "You have no previous cycle with reviewers."
-msgstr ""
-
-msgid "Select the reviewers yourself"
-msgstr ""
-
-msgid ""
-"Select the questionnaire and the categories, and invite the reviewers below "
-"or later."
-msgstr ""
-
-msgid "Reviewee and questionnaire"
-msgstr ""
-
-msgid "Select a reviewee..."
-msgstr ""
-
-msgid "Person who will receive 360-degree feedback"
-msgstr ""
-
-msgid "Invite Reviewers (Optional)"
-msgstr ""
-
-msgid ""
-"Pick reviewers from your existing people, or add a new one. You can also "
-"enter raw email addresses at the bottom if the person isn't in Blik yet."
-msgstr ""
-
-#, python-format
-msgid ""
-"This person isn't in the <a href=\"%(org_chart_url)s\">org chart</a> yet, so"
-" we can't auto-fill their reviewers. Add them to a unit to make future "
-"cycles one-click."
-msgstr ""
-
-msgid "Auto-filled with the reviewee when you pick one above"
-msgstr ""
-
-msgid ""
-"Also save these reviewers as the list on the person's page. It replaces the "
-"list that is saved there now."
-msgstr ""
-
-msgid "For the next review"
-msgstr ""
-
 #, python-format
 msgid "%(counter)s reviewer gets an invitation."
 msgid_plural "%(counter)s reviewers get an invitation."
 msgstr[0] ""
 msgstr[1] ""
 
+msgid "self assessment invitation token"
+msgstr ""
+
+msgid "Separate multiple emails with commas or newlines."
+msgstr ""
+
 msgid ""
 "When enabled, reviewees automatically receive an email with a link to their "
 "report when all feedback is collected."
 msgstr ""
 
-msgid "self assessment invitation token"
-msgstr ""
-
-msgid "peer review invitation token"
-msgstr ""
-
-msgid "manager review invitation token"
-msgstr ""
-
-msgid "direct report review invitation token"
-msgstr ""
-
-msgid ""
-"You can share each link with more than one person. Reviewers stay anonymous."
-" They can stop and continue later."
+msgid "Invite Reviewers (Optional)"
 msgstr ""
 
 #, python-format
@@ -12711,18 +12666,6 @@ msgid "It takes about %(minutes)s minute."
 msgid_plural "It takes about %(minutes)s minutes."
 msgstr[0] ""
 msgstr[1] ""
-
-#, python-format
-msgid "Your feedback for %(reviewee_name)s"
-msgstr ""
-
-#, python-format
-msgid ""
-"%(organization_name)s asks for your honest feedback about "
-"<strong>%(reviewee_name)s</strong>. This is a <strong>%(category)s</strong>."
-msgstr ""
-"%(organization_name)s bittet dich um ehrliches Feedback zu "
-"<strong>%(reviewee_name)s</strong> (<strong>%(category)s</strong>)."
 
 #, python-format
 msgid ""
@@ -12738,6 +12681,31 @@ msgstr[1] ""
 "%(organization_name)s bittet dich um ehrliches Feedback. Du hast noch "
 "%(count)s Formulare auszufüllen."
 
+msgid "Reviewers come from the list on the person's page."
+msgstr ""
+
+#, python-format
+msgid "%(completed_tokens)s of %(claimed_tokens)s in progress (%(rate)s%%)"
+msgstr ""
+
+msgid "Bulk Create"
+msgstr ""
+
+msgid "Select a reviewee..."
+msgstr ""
+
+msgid "Reviewers come from the org chart."
+msgstr ""
+
+msgid "You have no previous cycle with reviewers."
+msgstr ""
+
+msgid "Select the reviewers yourself"
+msgstr ""
+
+msgid "For the next review"
+msgstr ""
+
 #, python-format
 msgid ""
 "%(organization_name)s asks for your honest feedback. You have %(count)s form"
@@ -12752,27 +12720,8 @@ msgstr[1] ""
 "%(organization_name)s bittet dich um ehrliches Feedback. Du hast %(count)s "
 "Formulare auszufüllen."
 
-#, python-format
-msgid "Together they take about %(minutes)s minute."
-msgid_plural "Together they take about %(minutes)s minutes."
-msgstr[0] ""
-msgstr[1] ""
-
-#, python-format
-msgid "About %(minutes)s minute."
-msgid_plural "About %(minutes)s minutes."
-msgstr[0] ""
-msgstr[1] ""
-
-#, python-format
-msgid "about %(minutes)s minute"
-msgid_plural "about %(minutes)s minutes"
-msgstr[0] ""
-msgstr[1] ""
-
-#, python-format
-msgid "Your feedback for %(reviewee_name)s is still open"
-msgstr "Dein Feedback zu %(reviewee_name)s ist noch offen"
+msgid "Single Reviewee"
+msgstr ""
 
 #, python-format
 msgid ""
@@ -12782,40 +12731,167 @@ msgstr ""
 "Dein Feedback zu <strong>%(reviewee_name)s</strong> ist noch offen "
 "(<strong>%(category)s</strong>)."
 
+msgid ""
+"Use this only for reviewers who aren't yet in Blik and you don't want to "
+"create a profile for. Separate multiple emails with commas or newlines."
+msgstr ""
+
+#, python-format
+msgid "Send Reminders (%(count)s)"
+msgstr ""
+
+msgid ""
+"The cycle starts with space for a self-assessment and for reviewers. You can"
+" assign reviewers in the next step."
+msgstr ""
+"Die Runde beginnt mit Plätzen für eine Selbsteinschätzung und für "
+"Feedbackgebende. Im nächsten Schritt kannst du Feedbackgebende zuweisen."
+
+msgid "Reuse the settings of your previous cycle"
+msgstr ""
+
+#, python-format
+msgid "about %(minutes)s minute"
+msgid_plural "about %(minutes)s minutes"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "direct report review invitation token"
+msgstr ""
+
+msgid ""
+"The cycle starts with space for a self-assessment, three peers and one "
+"manager. You can assign reviewers in the next step."
+msgstr ""
+"Die Runde beginnt mit Plätzen für eine Selbsteinschätzung, drei Kolleg:innen"
+" und eine Führungskraft. Im nächsten Schritt kannst du Feedbackgebende "
+"zuweisen."
+
+msgid "peer review invitation token"
+msgstr ""
+
+msgid "Person who will receive 360-degree feedback"
+msgstr ""
+
+msgid ""
+"Copy the questionnaire, the categories and the reviewer emails of your "
+"previous cycle. You confirm before the invitations go out."
+msgstr ""
+
+msgid ""
+"Also save these reviewers as the list on the person's page. It replaces the "
+"list that is saved there now."
+msgstr ""
+
+msgid "Reviewee and questionnaire"
+msgstr ""
+
+#, python-format
+msgid "About %(minutes)s minute."
+msgid_plural "About %(minutes)s minutes."
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Auto-filled with the reviewee when you pick one above"
+msgstr ""
+
+msgid ""
+"Your manager, your peers and your direct reports in the org chart are the "
+"reviewers. You confirm before the invitations go out."
+msgstr ""
+
+msgid ""
+"Select the questionnaire and the categories, and invite the reviewers below "
+"or later."
+msgstr ""
+
+msgid ""
+"Reviewers are copied from the previous cycle. Reviewers with an email "
+"address get their invitation within about five minutes."
+msgstr ""
+
+#, python-format
+msgid "Send Pending Invites (%(pending_invites)s)"
+msgstr ""
+
+#, python-format
+msgid "Your feedback for %(reviewee_name)s is still open"
+msgstr "Dein Feedback zu %(reviewee_name)s ist noch offen"
+
+msgid "Invitation Links"
+msgstr ""
+
+msgid ""
+"Pick reviewers from your existing people, or add a new one. You can also "
+"enter raw email addresses at the bottom if the person isn't in Blik yet."
+msgstr ""
+
+#, python-format
+msgid "Together they take about %(minutes)s minute."
+msgid_plural "Together they take about %(minutes)s minutes."
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Set up a new 360-degree feedback review cycle"
+msgstr ""
+
+#, python-format
+msgid "%(completed_tokens)s of %(total_tokens)s total (%(rate)s%%)"
+msgstr ""
+
+msgid "Creation Mode"
+msgstr ""
+
+msgid "manager review invitation token"
+msgstr ""
+
+#, python-format
+msgid ""
+"This person isn't in the <a href=\"%(org_chart_url)s\">org chart</a> yet, so"
+" we can't auto-fill their reviewers. Add them to a unit to make future "
+"cycles one-click."
+msgstr ""
+
 #, python-format
 msgid "The open forms take about %(minutes)s minute."
 msgid_plural "The open forms take about %(minutes)s minutes."
 msgstr[0] ""
 msgstr[1] ""
 
-msgid "You do not have permission to manage organization members."
+#, python-format
+msgid ""
+"%(organization_name)s asks for your honest feedback about "
+"<strong>%(reviewee_name)s</strong>. This is a <strong>%(category)s</strong>."
+msgstr ""
+"%(organization_name)s bittet dich um ehrliches Feedback zu "
+"<strong>%(reviewee_name)s</strong> (<strong>%(category)s</strong>)."
+
+msgid "Create cycle for one person"
+msgstr ""
+
+msgid "filled from the org chart"
 msgstr ""
 
 #, python-format
-msgid "Successfully updated %(username)s to HR/L&D Admin."
+msgid "Your feedback for %(reviewee_name)s"
 msgstr ""
 
-msgid "HR/L&D Admin"
+msgid "Branding updated successfully."
 msgstr ""
 
-msgid "Can manage users, questionnaires, review cycles, and reports"
+msgid "logo for light backgrounds"
 msgstr ""
 
-msgid "Send a password reset email to this user?"
+msgid "Branding"
 msgstr ""
 
-msgid "Send Password Reset"
+msgid "Continue feedback"
 msgstr ""
 
-msgid ""
-"Allow managers to view feedback reports for people in the units they manage."
+msgid "Logo for light backgrounds"
 msgstr ""
 
-msgid "managers can view direct-report feedback reports"
-msgstr ""
-
-msgid ""
-"Allow managers to view feedback reports for people in the units they manage"
+msgid "Start feedback"
 msgstr ""
 
 msgid ""
@@ -12823,12 +12899,10 @@ msgid ""
 "available to the participant and authorized report readers."
 msgstr ""
 
-msgid ""
-"Combine peer and direct-report feedback when either group is below the "
-"anonymity threshold but they meet it together."
+msgid "View your feedback forms"
 msgstr ""
 
-msgid "combine small reviewer groups"
+msgid "HR/L&D Admin"
 msgstr ""
 
 #, python-format
@@ -12837,19 +12911,34 @@ msgid_plural "%(count)s combined feedback responses"
 msgstr[0] ""
 msgstr[1] ""
 
-msgid "Combined Anonymous Feedback"
-msgstr ""
-
-msgid "Combine small reviewer groups"
+msgid "Logo for dark backgrounds"
 msgstr ""
 
 msgid ""
-"When anonymous reviewer groups are below the anonymity threshold but meet it"
-" when pooled together, show them as Combined Feedback. This setting is off "
-"by default."
+"Allow managers to view feedback reports for people in the units they manage"
 msgstr ""
 
-msgid "Combined Feedback:"
+msgid ""
+"Combine peer and direct-report feedback when either group is below the "
+"anonymity threshold but they meet it together."
+msgstr ""
+
+msgid "The uploaded SVG is not valid."
+msgstr ""
+
+msgid "Start self-assessment"
+msgstr ""
+
+msgid "You do not have permission to manage organization members."
+msgstr ""
+
+msgid "The uploaded logo is not a valid image."
+msgstr ""
+
+msgid "Combined Anonymous Feedback"
+msgstr ""
+
+msgid "The logo file must be 2 MB or smaller."
 msgstr ""
 
 msgid ""
@@ -12858,78 +12947,77 @@ msgid ""
 "and cannot be attributed to either group."
 msgstr ""
 
-msgid "Continue self-assessment"
-msgstr ""
-
-msgid "Start self-assessment"
-msgstr ""
-
-msgid "Continue feedback"
-msgstr ""
-
-msgid "Start feedback"
-msgstr ""
-
-msgid "View your feedback forms"
-msgstr ""
-
-msgid "View your cycle"
-msgstr ""
-
-msgid "Branding updated successfully."
-msgstr ""
-
-msgid "The logo file is empty."
-msgstr ""
-
-msgid "The logo file must be 2 MB or smaller."
-msgstr ""
-
-msgid "Upload a PNG, WebP or SVG logo."
+msgid "managers can view direct-report feedback reports"
 msgstr ""
 
 msgid "The uploaded file does not match its file type."
 msgstr ""
 
-msgid "The uploaded logo is not a valid image."
-msgstr ""
-
-msgid "The uploaded SVG is not valid."
-msgstr ""
-
-msgid "The SVG contains content that is not allowed."
-msgstr ""
-
 msgid "The SVG must not reference scripts or external resources."
 msgstr ""
 
-msgid "logo for light backgrounds"
+msgid "The logo file is empty."
 msgstr ""
 
-msgid "logo for dark backgrounds"
+msgid "combine small reviewer groups"
 msgstr ""
 
-msgid "Branding"
+msgid "Send a password reset email to this user?"
 msgstr ""
 
-msgid "Add your organization logo to Blik and to generated reports."
-msgstr ""
-
-msgid "Logo for light backgrounds"
-msgstr ""
-
-msgid "Use the same logo on dark backgrounds"
-msgstr ""
-
-msgid "Logo for dark backgrounds"
+msgid "Can manage users, questionnaires, review cycles, and reports"
 msgstr ""
 
 msgid ""
 "PNG, WebP or SVG. Maximum 2 MB. A transparent background is recommended."
 msgstr ""
 
-msgid "Save Branding"
+msgid "View your cycle"
+msgstr ""
+
+msgid "The SVG contains content that is not allowed."
+msgstr ""
+
+msgid "Send Password Reset"
+msgstr ""
+
+msgid "Continue self-assessment"
+msgstr ""
+
+msgid "Add your organization logo to Blik and to generated reports."
+msgstr ""
+
+msgid "Upload a PNG, WebP or SVG logo."
+msgstr ""
+
+#, python-format
+msgid "Successfully updated %(username)s to HR/L&D Admin."
+msgstr ""
+
+msgid "Combined Feedback:"
 msgstr ""
 
 msgid "Remove uploaded logos"
+msgstr ""
+
+msgid "logo for dark backgrounds"
+msgstr ""
+
+msgid ""
+"Allow managers to view feedback reports for people in the units they manage."
+msgstr ""
+
+msgid ""
+"When anonymous reviewer groups are below the anonymity threshold but meet it"
+" when pooled together, show them as Combined Feedback. This setting is off "
+"by default."
+msgstr ""
+
+msgid "Combine small reviewer groups"
+msgstr ""
+
+msgid "Use the same logo on dark backgrounds"
+msgstr ""
+
+msgid "Save Branding"
 msgstr ""
