@@ -226,6 +226,13 @@ context for that user, and the actions look the same whatever was sent.
                 {% endif %}
                 {% endif %}
 
+                {% if shows_reviewer_status %}
+                <details class="rv-fold">
+                    <summary class="dash-subhead">{% trans 'Emails sent' %}</summary>
+                    {% include 'admin_dashboard/partials/_emails_sent.html' %}
+                </details>
+                {% endif %}
+
                 <h3 class="dash-subhead">{% trans 'When this review closes' %}</h3>
                 {% include 'admin_dashboard/partials/_review_close_email.html' with cycle=cycle %}
                 {% if cycle.closes_by_itself %}<p>{% trans 'The review also closes by itself after the last answer.' %}</p>{% endif %}
@@ -235,12 +242,12 @@ context for that user, and the actions look the same whatever was sent.
                 </form>
                 {% if report_exists %}
                 <a href="{% url 'reports:view_report' cycle.uuid %}" class="rv-link">{% trans 'View Report (Admin)' %}</a>
-                <a href="{% url 'generate_report' cycle.uuid %}" class="rv-link">{% trans 'Regenerate Report' %}</a>
-                {% else %}
+                {% if may_build_report %}<a href="{% url 'generate_report' cycle.uuid %}" class="rv-link">{% trans 'Regenerate Report' %}</a>{% endif %}
+                {% elif may_build_report %}
                 <a href="{% url 'generate_report' cycle.uuid %}" class="rv-link">{% trans 'Generate Report' %}</a>
                 {% endif %}
                 {# Generate and Regenerate both send the report at once when the email is on #}
-                {% if cycle.sends_report_email %}<p class="help-text">{% blocktrans trimmed with name=cycle.reviewee.name %}With the email on, {{ name }} gets the report now.{% endblocktrans %}</p>{% endif %}
+                {% if may_build_report and cycle.sends_report_email %}<p class="help-text">{% blocktrans trimmed with name=cycle.reviewee.name %}With the email on, {{ name }} gets the report now.{% endblocktrans %}</p>{% endif %}
             </div>
         </section>
 

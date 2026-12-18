@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 23:46+0000\n"
+"POT-Creation-Date: 2026-12-17 23:13+0000\n"
 "Language: de_Informal\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
@@ -16,8 +16,8 @@ msgstr ""
 
 #, python-format
 msgid ""
-"Successfully anonymized %(count)s reviewee(s). Personal data removed, review"
-" cycles preserved."
+"Successfully anonymized %(count)s reviewee(s). Personal data removed, review "
+"cycles preserved."
 msgstr ""
 
 msgid "GDPR: Hard delete (complete removal with all data)"
@@ -341,8 +341,7 @@ msgstr ""
 
 #, python-format
 msgid ""
-"Email '%(email)s' is already used by another user - skipped user "
-"%(username)s"
+"Email '%(email)s' is already used by another user - skipped user %(username)s"
 msgstr ""
 
 #, python-format
@@ -445,8 +444,7 @@ msgstr ""
 
 #, python-format
 msgid ""
-"The invitation to %(email)s is queued and goes out within about five "
-"minutes."
+"The invitation to %(email)s is queued and goes out within about five minutes."
 msgstr ""
 
 msgid "No organization found."
@@ -625,8 +623,8 @@ msgstr ""
 
 #, python-format
 msgid ""
-"Line %(line)s: more than one person is called \"%(name)s\". Use the email of"
-" the manager."
+"Line %(line)s: more than one person is called \"%(name)s\". Use the email of "
+"the manager."
 msgstr ""
 
 msgid "The file has no rows."
@@ -654,8 +652,7 @@ msgstr ""
 
 #, python-format
 msgid ""
-"Line %(line)s: the reporting line of %(email)s comes back to the same "
-"person."
+"Line %(line)s: the reporting line of %(email)s comes back to the same person."
 msgstr ""
 
 #, python-format
@@ -673,8 +670,7 @@ msgstr ""
 msgid "Not in a unit"
 msgstr ""
 
-#. Translators: a line in the preview of an import, such as "Name: Ada
-#. Lovelace"
+#. Translators: a line in the preview of an import, such as "Name: Ada Lovelace"
 #, python-format
 msgid "Name: %(value)s"
 msgstr ""
@@ -732,8 +728,8 @@ msgstr "Du hast bereits ein Blik360-Konto"
 
 msgid "Invalid signup link. Please use your invitation email."
 msgstr ""
-"Ungültiger Registrierungslink. Bitte verwende den Link aus deiner "
-"Einladungs-E-Mail."
+"Ungültiger Registrierungslink. Bitte verwende den Link aus deiner Einladungs-"
+"E-Mail."
 
 msgid "This invitation has expired."
 msgstr ""
@@ -750,8 +746,7 @@ msgid "Welcome to %(organization)s!"
 msgstr ""
 
 msgid ""
-"If an account with that email exists, we've sent password reset "
-"instructions."
+"If an account with that email exists, we've sent password reset instructions."
 msgstr ""
 
 msgid "Invalid or expired password reset link."
@@ -942,8 +937,7 @@ msgstr ""
 msgid "Organization not found."
 msgstr ""
 
-msgid ""
-"Subscription will be canceled at the end of the current billing period."
+msgid "Subscription will be canceled at the end of the current billing period."
 msgstr ""
 
 msgid "No active subscription found."
@@ -1121,8 +1115,7 @@ msgstr ""
 
 msgid "You can only create a reviewee profile for yourself."
 msgstr ""
-"Du kannst nur für dich selbst ein Profil als feedbacknehmende Person "
-"anlegen."
+"Du kannst nur für dich selbst ein Profil als feedbacknehmende Person anlegen."
 
 #, python-format
 msgid "Error creating reviewee: %(error)s"
@@ -1157,8 +1150,7 @@ msgstr ""
 msgid "Reviewee \"%(name)s\" deactivated."
 msgstr ""
 
-#. Translators: the word between the last two names of a list, as in "Sara
-#. Koster, Tom Bakker and Lena Visser".
+#. Translators: the word between the last two names of a list, as in "Sara Koster, Tom Bakker and Lena Visser".
 msgctxt "joins the last two names of a list"
 msgid "and"
 msgstr ""
@@ -1185,8 +1177,8 @@ msgstr ""
 
 #, python-format
 msgid ""
-"Review cycle created for \"%(name)s\" with %(assigned)s reviewer(s) invited."
-" The invitation emails go out within about five minutes."
+"Review cycle created for \"%(name)s\" with %(assigned)s reviewer(s) invited. "
+"The invitation emails go out within about five minutes."
 msgstr ""
 
 #, python-format
@@ -1215,8 +1207,8 @@ msgstr ""
 #, python-format
 msgid ""
 "Review cycle created for \"%(name)s\" using \"%(questionnaire)s\". Took "
-"%(count)s reviewer(s) from the saved list. %(queued)s invitation email(s) go"
-" out within about five minutes."
+"%(count)s reviewer(s) from the saved list. %(queued)s invitation email(s) go "
+"out within about five minutes."
 msgstr ""
 
 #, python-format
@@ -1229,15 +1221,15 @@ msgstr ""
 #, python-format
 msgid ""
 "Review cycle created for \"%(name)s\" using \"%(questionnaire)s\". Copied "
-"%(count)s reviewer(s) from previous cycle. %(queued)s invitation email(s) go"
-" out within about five minutes."
+"%(count)s reviewer(s) from previous cycle. %(queued)s invitation email(s) go "
+"out within about five minutes."
 msgstr ""
 
 #, python-format
 msgid ""
 "Review cycle created for \"%(name)s\" using \"%(questionnaire)s\" with "
-"%(count)s reviewer token(s). Go to the cycle details to assign reviewers and"
-" send invitations."
+"%(count)s reviewer token(s). Go to the cycle details to assign reviewers and "
+"send invitations."
 msgstr ""
 
 msgid "The reviewee's emails go out within about five minutes."
@@ -1286,14 +1278,13 @@ msgstr ""
 
 #, python-format
 msgid ""
-"Questionnaire \"%(name)s\" archived. It is used by %(count)s review cycle(s)"
-" and cannot be deleted."
+"Questionnaire \"%(name)s\" archived. It is used by %(count)s review cycle(s) "
+"and cannot be deleted."
 msgstr ""
 
 #, python-format
 msgid ""
-"Questionnaire \"%(name)s\" is now in use and was archived instead of "
-"deleted."
+"Questionnaire \"%(name)s\" is now in use and was archived instead of deleted."
 msgstr ""
 
 #, python-format
@@ -1351,8 +1342,8 @@ msgid ""
 "This creates %(count)s cycle, for %(count)s of the %(total)s people you can "
 "create cycles for."
 msgid_plural ""
-"This creates %(count)s cycles, for %(count)s of the %(total)s people you can"
-" create cycles for."
+"This creates %(count)s cycles, for %(count)s of the %(total)s people you can "
+"create cycles for."
 msgstr[0] ""
 msgstr[1] ""
 
@@ -1403,8 +1394,8 @@ msgstr ""
 
 #, python-format
 msgid ""
-"Invitations for %(count)s review cycle(s) are queued and go out within about"
-" five minutes."
+"Invitations for %(count)s review cycle(s) are queued and go out within about "
+"five minutes."
 msgstr ""
 
 #, python-format
@@ -2004,24 +1995,23 @@ msgid "from address"
 msgstr ""
 
 msgid ""
-"Minimum number of responses required to show results (for anonymity). Set to"
-" 1 for small teams."
+"Minimum number of responses required to show results (for anonymity). Set to "
+"1 for small teams."
 msgstr ""
 
 msgid "minimum responses for anonymity"
 msgstr ""
 
 msgid ""
-"Hide the answers of groups below the anonymity threshold in the manager view"
-" of a report"
+"Hide the answers of groups below the anonymity threshold in the manager view "
+"of a report"
 msgstr ""
 
 msgid "hide answers below the threshold from managers"
 msgstr ""
 
 msgid ""
-"Send the reviewee an email with the links to share when a review cycle "
-"starts"
+"Send the reviewee an email with the links to share when a review cycle starts"
 msgstr ""
 
 msgid "email the reviewee the links to share"
@@ -2191,8 +2181,8 @@ msgstr "Dein Konto ist eingerichtet. Ein Schritt fehlt noch."
 #, python-format
 msgid "%(name)s's cycle is set up. Invite the reviewers."
 msgstr ""
-"Die Feedbackrunde für %(name)s ist angelegt. Lade jetzt die Feedbackgebenden"
-" ein."
+"Die Feedbackrunde für %(name)s ist angelegt. Lade jetzt die Feedbackgebenden "
+"ein."
 
 msgid "Time for the next round of 360 feedback"
 msgstr ""
@@ -2512,8 +2502,7 @@ msgstr ""
 msgid "The step of a slider must be a number above 0, such as 1 or 0.5."
 msgstr ""
 
-msgid ""
-"The step of a slider must fit between its lowest and its highest value."
+msgid "The step of a slider must fit between its lowest and its highest value."
 msgstr ""
 
 msgid "Write the question."
@@ -2523,8 +2512,8 @@ msgid "Choose an answer type."
 msgstr ""
 
 msgid ""
-"Reviewers already answered this question as another type. Add a new question"
-" for a score or a slider."
+"Reviewers already answered this question as another type. Add a new question "
+"for a score or a slider."
 msgstr ""
 
 msgid ""
@@ -2695,8 +2684,7 @@ msgid "Skills overview"
 msgstr ""
 
 msgid "Compare strengths across topics in a radar chart."
-msgstr ""
-"Vergleiche Stärken in verschiedenen Themen anhand eines Netzdiagramms."
+msgstr "Vergleiche Stärken in verschiedenen Themen anhand eines Netzdiagramms."
 
 msgid "See the stage of skill development (Dreyfus model)."
 msgstr "Erkenne den Entwicklungsstand der Kompetenzen (Dreyfus-Modell)."
@@ -2747,7 +2735,8 @@ msgid "Label of rating %(value)s"
 msgstr ""
 
 #, python-format
-msgid "The translation of \"%(text)s\" is longer than %(max_length)s characters."
+msgid ""
+"The translation of \"%(text)s\" is longer than %(max_length)s characters."
 msgstr ""
 
 msgid "The questionnaire has no text to translate here."
@@ -3433,8 +3422,7 @@ msgstr ""
 msgid "Report"
 msgstr ""
 
-#. Translators: admin app holding review cycles, reviewer tokens and responses
-#. (not product reviews)
+#. Translators: admin app holding review cycles, reviewer tokens and responses (not product reviews)
 msgid "Reviews"
 msgstr ""
 
@@ -3508,8 +3496,8 @@ msgid ""
 "Your report puts your view next to theirs. The differences are often the "
 "most useful part."
 msgstr ""
-"Dein Bericht stellt deine Sicht neben die der anderen. Die Unterschiede sind"
-" oft der nützlichste Teil."
+"Dein Bericht stellt deine Sicht neben die der anderen. Die Unterschiede sind "
+"oft der nützlichste Teil."
 
 #, python-format
 msgid "Your feedback for %(name)s"
@@ -3520,11 +3508,11 @@ msgstr ""
 
 #, python-format
 msgid ""
-"%(organization_name)s asks for your honest feedback about %(reviewee_name)s."
-" This is a %(category)s."
+"%(organization_name)s asks for your honest feedback about %(reviewee_name)s. "
+"This is a %(category)s."
 msgstr ""
-"%(organization_name)s bittet dich um ehrliches Feedback zu %(reviewee_name)s"
-" (%(category)s)."
+"%(organization_name)s bittet dich um ehrliches Feedback zu %(reviewee_name)s "
+"(%(category)s)."
 
 msgid "Thank you."
 msgstr ""
@@ -3570,9 +3558,9 @@ msgid "Self-assessment"
 msgstr ""
 
 msgid ""
-"Goes to the reviewee when a review with a self-assessment starts. A reviewee"
-" who gets a form about a colleague at the same time gets the invitation with"
-" several forms."
+"Goes to the reviewee when a review with a self-assessment starts. A reviewee "
+"who gets a form about a colleague at the same time gets the invitation with "
+"several forms."
 msgstr ""
 
 msgid ""
@@ -3616,13 +3604,13 @@ msgid "Invitation with several forms"
 msgstr ""
 
 msgid ""
-"Goes to a person who has more than one form to fill in. A self-assessment is"
-" one of these forms."
+"Goes to a person who has more than one form to fill in. A self-assessment is "
+"one of these forms."
 msgstr ""
 
 msgid ""
-"Here the email shows the number of forms, the paragraph about anonymity, the"
-" list of the forms with their buttons and the link to the overview. You "
+"Here the email shows the number of forms, the paragraph about anonymity, the "
+"list of the forms with their buttons and the link to the overview. You "
 "cannot change this part."
 msgstr ""
 
@@ -3630,8 +3618,8 @@ msgid "Reminder with several forms"
 msgstr ""
 
 msgid ""
-"Goes to a person who has more than one form still open. A self-assessment is"
-" one of these forms."
+"Goes to a person who has more than one form still open. A self-assessment is "
+"one of these forms."
 msgstr ""
 
 msgid "This text cannot be empty."
@@ -3683,8 +3671,7 @@ msgid "group: %(name)s"
 msgstr ""
 
 msgid ""
-"For the people of this group. Each person who opens it gets their own "
-"review."
+"For the people of this group. Each person who opens it gets their own review."
 msgstr ""
 
 #, python-format
@@ -3898,8 +3885,8 @@ msgid "completed at"
 msgstr ""
 
 msgid ""
-"Language of the form and of emails to this reviewer. Empty until the form is"
-" first opened."
+"Language of the form and of emails to this reviewer. Empty until the form is "
+"first opened."
 msgstr ""
 
 msgid "reviewer token"
@@ -3940,8 +3927,7 @@ msgid "Failed to send the links to %(email)s: %(error)s"
 msgstr ""
 
 #, python-format
-msgid ""
-"Not enough tokens for %(category)s: need %(needed)s, have %(available)s"
+msgid "Not enough tokens for %(category)s: need %(needed)s, have %(available)s"
 msgstr ""
 
 #, python-format
@@ -3962,8 +3948,8 @@ msgid ""
 msgstr ""
 
 msgid ""
-"Hidden below the anonymity threshold. The org chart fills it with the direct"
-" reports."
+"Hidden below the anonymity threshold. The org chart fills it with the direct "
+"reports."
 msgstr ""
 
 msgid "Other"
@@ -4003,12 +3989,11 @@ msgid "This feedback cycle no longer collects this kind of review."
 msgstr ""
 
 msgid ""
-"This feedback round has reached its maximum number of reviewers. Contact the"
-" person who sent you this link."
+"This feedback round has reached its maximum number of reviewers. Contact the "
+"person who sent you this link."
 msgstr ""
 
-msgid ""
-"This review cycle has been closed. Feedback can no longer be submitted."
+msgid "This review cycle has been closed. Feedback can no longer be submitted."
 msgstr ""
 
 msgid "Feedback already submitted"
@@ -4090,8 +4075,7 @@ msgstr[1] ""
 msgid "Your trial ends on %(date)s. Your reports stay as they are"
 msgstr "Deine Testphase endet am %(date)s. Deine Berichte bleiben erhalten"
 
-#. Translators: the two parts below, e.g. "41 reviews in, 2 reports on the
-#. way"
+#. Translators: the two parts below, e.g. "41 reviews in, 2 reports on the way"
 #, python-format
 msgid "%(reviews)s, %(reports)s"
 msgstr ""
@@ -4610,8 +4594,8 @@ msgstr "Für dein Konto wurden keine Feedbackrunden gefunden."
 msgid ""
 "Review cycles will appear here when they're created for your email address."
 msgstr ""
-"Feedbackrunden erscheinen hier, sobald sie für deine E-Mail-Adresse angelegt"
-" werden."
+"Feedbackrunden erscheinen hier, sobald sie für deine E-Mail-Adresse angelegt "
+"werden."
 
 msgid "You stay signed in here. Other devices are signed out."
 msgstr ""
@@ -4700,8 +4684,7 @@ msgid "Toggle theme"
 msgstr ""
 
 msgid ""
-"Your subscription has ended. You cannot add reviewees or start review "
-"cycles."
+"Your subscription has ended. You cannot add reviewees or start review cycles."
 msgstr ""
 
 msgid ""
@@ -4713,8 +4696,7 @@ msgid "Your plan, payments and invoices"
 msgstr ""
 
 msgid ""
-"Live payment details are not available right now. Try again in a few "
-"minutes."
+"Live payment details are not available right now. Try again in a few minutes."
 msgstr ""
 
 #, python-format
@@ -4766,8 +4748,8 @@ msgid "%(brand)s card ending in %(last4)s, valid until %(month)s/%(year)s"
 msgstr ""
 
 msgid ""
-"This card expires before your next invoice. Add a new card to avoid a failed"
-" payment."
+"This card expires before your next invoice. Add a new card to avoid a failed "
+"payment."
 msgstr ""
 
 msgid "No payment method on file."
@@ -4881,8 +4863,7 @@ msgid "Companies in the Netherlands pay 21%% VAT."
 msgstr ""
 
 msgid ""
-"Companies in another EU country with a valid VAT number: VAT reverse "
-"charged."
+"Companies in another EU country with a valid VAT number: VAT reverse charged."
 msgstr ""
 
 msgid "Companies outside the EU: no VAT."
@@ -4967,8 +4948,8 @@ msgstr ""
 
 msgid ""
 "Review the cycles you just created. The questionnaire and reviewers come "
-"from the previous cycle of each person. Edit a cycle afterwards if something"
-" is not correct."
+"from the previous cycle of each person. Edit a cycle afterwards if something "
+"is not correct."
 msgstr ""
 "Prüfe die gerade erstellten Feedbackrunden. Fragebogen und Feedbackgebende "
 "stammen aus der vorigen Feedbackrunde der jeweiligen Person. Wenn etwas "
@@ -4978,8 +4959,8 @@ msgid ""
 "Review the cycles you just created. The reviewers come from the org chart. "
 "Edit a cycle afterwards if something is not correct."
 msgstr ""
-"Prüfe die gerade erstellten Feedbackrunden. Die Feedbackgebenden stammen aus"
-" dem Organigramm. Wenn etwas nicht stimmt, bearbeite die Feedbackrunde "
+"Prüfe die gerade erstellten Feedbackrunden. Die Feedbackgebenden stammen aus "
+"dem Organigramm. Wenn etwas nicht stimmt, bearbeite die Feedbackrunde "
 "anschließend."
 
 msgid "Review the cycles you just created, then queue the invitation emails."
@@ -4993,21 +4974,21 @@ msgstr ""
 
 msgid ""
 "Click <em>Send all invitations</em> to queue the emails. Every person gets "
-"one email with all the forms they have to fill in, their own self-assessment"
-" included. The emails go out within about five minutes."
+"one email with all the forms they have to fill in, their own self-assessment "
+"included. The emails go out within about five minutes."
 msgstr ""
 "Klicke auf <em>Alle Einladungen senden</em>, um die E-Mails in den "
 "Postausgang zu stellen. Jede Person erhält eine E-Mail mit allen "
-"auszufüllenden Formularen, die eigene Selbsteinschätzung eingeschlossen. Die"
-" E-Mails werden in etwa fünf Minuten versendet."
+"auszufüllenden Formularen, die eigene Selbsteinschätzung eingeschlossen. Die "
+"E-Mails werden in etwa fünf Minuten versendet."
 
 msgid ""
 "Review the list below and click <em>Send invitations</em> to queue the "
 "emails to every reviewee. They go out within about five minutes."
 msgstr ""
-"Prüfe die Liste unten und klicke auf <em>Einladungen senden</em>, um die "
-"E-Mails an alle Feedbacknehmenden in den Postausgang zu stellen. Die E-Mails"
-" werden in etwa fünf Minuten versendet."
+"Prüfe die Liste unten und klicke auf <em>Einladungen senden</em>, um die E-"
+"Mails an alle Feedbacknehmenden in den Postausgang zu stellen. Die E-Mails "
+"werden in etwa fünf Minuten versendet."
 
 msgid ""
 "You can also skip for now and send individual invitations later from the "
@@ -5374,8 +5355,8 @@ msgid "You choose a questionnaire and the reviewers of Anna."
 msgstr ""
 
 msgid ""
-"Anna in the middle. Her manager, her peers and her direct reports are around"
-" her."
+"Anna in the middle. Her manager, her peers and her direct reports are around "
+"her."
 msgstr ""
 
 msgid "manager"
@@ -5488,8 +5469,8 @@ msgid "Self and others"
 msgstr ""
 
 msgid ""
-"Where the person rates themselves higher or lower than the others do. A good"
-" start for a conversation."
+"Where the person rates themselves higher or lower than the others do. A good "
+"start for a conversation."
 msgstr ""
 
 msgid "The comments of the reviewers, per group and without names."
@@ -5570,8 +5551,8 @@ msgstr ""
 
 #, python-format
 msgid ""
-"API access is a separate permission on <a href=\"%(team_url)s\">Organization"
-" → Team</a>. Without it, a person sees nothing about the API in Blik."
+"API access is a separate permission on <a href=\"%(team_url)s\">Organization "
+"→ Team</a>. Without it, a person sees nothing about the API in Blik."
 msgstr ""
 
 msgid "All feedback is anonymous. Nobody can see who gave which answer."
@@ -5588,8 +5569,7 @@ msgstr ""
 msgid "An admin"
 msgstr ""
 
-msgid ""
-"Sees which invited email has answered. Never what that person answered."
+msgid "Sees which invited email has answered. Never what that person answered."
 msgstr ""
 
 #, python-format
@@ -5631,8 +5611,8 @@ msgid "A lower number shows more feedback, but reviewers are easier to guess."
 msgstr ""
 
 msgid ""
-"The answers of the manager and the self-assessment are always in the report,"
-" when the cycle has them: there is only one of each."
+"The answers of the manager and the self-assessment are always in the report, "
+"when the cycle has them: there is only one of each."
 msgstr ""
 
 #, python-format
@@ -5656,8 +5636,7 @@ msgstr ""
 msgid ""
 "On the <a href=\"%(reviewees_url)s\">Reviewees</a> page, “Delete” "
 "deactivates a person. A CSV import of the org chart deactivates the people "
-"who are not in the file, unless you keep them. It never deactivates an "
-"admin."
+"who are not in the file, unless you keep them. It never deactivates an admin."
 msgstr ""
 
 msgid ""
@@ -5669,16 +5648,16 @@ msgid "What stays"
 msgstr ""
 
 msgid ""
-"Nothing is deleted. The feedback the person gave still counts in the reports"
-" of other people. Their own cycles and reports stay too."
+"Nothing is deleted. The feedback the person gave still counts in the reports "
+"of other people. Their own cycles and reports stay too."
 msgstr ""
 
 msgid "What stops"
 msgstr ""
 
 msgid ""
-"The person gets no new cycles. Blik does not add them as a reviewer to a new"
-" cycle. An invitation that is already open stays open."
+"The person gets no new cycles. Blik does not add them as a reviewer to a new "
+"cycle. An invitation that is already open stays open."
 msgstr ""
 
 msgid "Where their cycles are"
@@ -5765,8 +5744,8 @@ msgstr ""
 
 #, python-format
 msgid ""
-"You're nearing your plan limit of %(max_employees)s reviewees. Contact us to"
-" upgrade your plan."
+"You're nearing your plan limit of %(max_employees)s reviewees. Contact us to "
+"upgrade your plan."
 msgstr ""
 "Du näherst dich der Grenze deines Tarifs von %(max_employees)s "
 "Feedbacknehmenden. Kontaktiere uns für einen größeren Tarif."
@@ -5884,8 +5863,8 @@ msgid "Done"
 msgstr ""
 
 msgid ""
-"Advice is a tip for the person who gets the report. The report shows it only"
-" when reviewers give this question a low score."
+"Advice is a tip for the person who gets the report. The report shows it only "
+"when reviewers give this question a low score."
 msgstr ""
 
 msgid "Where it shows"
@@ -5900,8 +5879,8 @@ msgid "How to write it"
 msgstr ""
 
 msgid ""
-"Write to the person who reads the report, as one thing to do. Example: \"Ask"
-" a colleague to read your next proposal before you send it.\""
+"Write to the person who reads the report, as one thing to do. Example: \"Ask "
+"a colleague to read your next proposal before you send it.\""
 msgstr ""
 
 msgid "Keep it short: one sentence."
@@ -5921,8 +5900,8 @@ msgstr ""
 
 msgid ""
 "The report shows the advice when that score is below the number you choose "
-"for this question. With 3, the advice shows for a score of 2.9 and not for a"
-" score of 3."
+"for this question. With 3, the advice shows for a score of 2.9 and not for a "
+"score of 3."
 msgstr ""
 
 msgid ""
@@ -5934,8 +5913,8 @@ msgid "Advice per stage"
 msgstr ""
 
 msgid ""
-"Advice in the row \"Every stage\" goes to every person. Advice in the row of"
-" a stage, for example Novice, goes only to a person at that stage."
+"Advice in the row \"Every stage\" goes to every person. Advice in the row of "
+"a stage, for example Novice, goes only to a person at that stage."
 msgstr ""
 
 msgid ""
@@ -6073,8 +6052,7 @@ msgstr ""
 msgid ""
 "%(counter)s reviewer already answered it. That answer is deleted with it."
 msgid_plural ""
-"%(counter)s reviewers already answered it. Their answers are deleted with "
-"it."
+"%(counter)s reviewers already answered it. Their answers are deleted with it."
 msgstr[0] ""
 msgstr[1] ""
 
@@ -6082,8 +6060,8 @@ msgid "Delete the question"
 msgstr ""
 
 msgid ""
-"You can change the texts. The page asks you first before a change that makes"
-" their answers unusable."
+"You can change the texts. The page asks you first before a change that makes "
+"their answers unusable."
 msgstr ""
 
 #, python-format
@@ -6118,8 +6096,8 @@ msgid ""
 msgstr ""
 
 msgid ""
-"Reviewers already answered this question, so it cannot become a Score. Add a"
-" new question for that."
+"Reviewers already answered this question, so it cannot become a Score. Add a "
+"new question for that."
 msgstr ""
 
 msgid "Reviewers pick a number."
@@ -6223,14 +6201,14 @@ msgstr ""
 
 #, python-format
 msgid ""
-"%(low)s counts as 1, %(high)s counts as 5. The report uses one scale of 1 to"
-" 5 for all questions."
+"%(low)s counts as 1, %(high)s counts as 5. The report uses one scale of 1 to "
+"5 for all questions."
 msgstr ""
 
 #, python-format
 msgid ""
-"The score of a reviewer is the sum of the answers they tick. The lowest sum,"
-" %(low)s, counts as 1. The highest sum, %(high)s, counts as 5."
+"The score of a reviewer is the sum of the answers they tick. The lowest sum, "
+"%(low)s, counts as 1. The highest sum, %(high)s, counts as 5."
 msgstr ""
 
 msgid ""
@@ -6389,8 +6367,8 @@ msgid "How much it counts"
 msgstr ""
 
 msgid ""
-"The level is the average of the scores. Each score is multiplied by how much"
-" it counts (\"Counts double\" is x 2, \"Counts half\" is x 0.5), and the "
+"The level is the average of the scores. Each score is multiplied by how much "
+"it counts (\"Counts double\" is x 2, \"Counts half\" is x 0.5), and the "
 "total is divided by the sum of how much they count:"
 msgstr ""
 
@@ -6402,8 +6380,8 @@ msgstr ""
 
 #, python-format
 msgid ""
-"No question counts toward \"%(name)s\" yet. Choose the questions in the card"
-" \"The report\" on the left."
+"No question counts toward \"%(name)s\" yet. Choose the questions in the card "
+"\"The report\" on the left."
 msgstr ""
 
 msgid "See the full sample report"
@@ -6451,8 +6429,8 @@ msgid "%(name)s: no question yet"
 msgstr ""
 
 msgid ""
-"A level in the report is the average score of the questions you choose here."
-" A question that \"Counts double\" weighs twice as much in that average."
+"A level in the report is the average score of the questions you choose here. "
+"A question that \"Counts double\" weighs twice as much in that average."
 msgstr ""
 
 #, python-format
@@ -6640,8 +6618,8 @@ msgstr ""
 
 msgid ""
 "<strong>Hard Delete (Complete Removal):</strong> Permanently removes all "
-"data including related records. Use only when legally required or explicitly"
-" requested."
+"data including related records. Use only when legally required or explicitly "
+"requested."
 msgstr ""
 
 msgid "Search name or email"
@@ -6731,8 +6709,8 @@ msgid "Full Anonymization"
 msgstr ""
 
 msgid ""
-"Anonymizes reviewee AND all reviewer emails in their cycles. Maximum privacy"
-" protection."
+"Anonymizes reviewee AND all reviewer emails in their cycles. Maximum privacy "
+"protection."
 msgstr ""
 
 msgid "Hard Delete (Complete Removal)"
@@ -6808,8 +6786,8 @@ msgid ""
 "stored with their responses."
 msgstr ""
 "Wähle Feedbackgebende aus den vorhandenen Personen oder füge jemand Neues "
-"hinzu. Blik erstellt anonyme Tokens und versendet die Einladungen. Namen von"
-" Feedbackgebenden werden nie zusammen mit ihren Antworten gespeichert."
+"hinzu. Blik erstellt anonyme Tokens und versendet die Einladungen. Namen von "
+"Feedbackgebenden werden nie zusammen mit ihren Antworten gespeichert."
 
 msgid ""
 "The self-assessment goes to this address. Send the invitation or a reminder "
@@ -7103,8 +7081,8 @@ msgstr ""
 
 #, python-format
 msgid ""
-"<strong>%(unit)s</strong> is removed: after the import nobody reports to its"
-" manager."
+"<strong>%(unit)s</strong> is removed: after the import nobody reports to its "
+"manager."
 msgstr ""
 
 msgid "All other units keep their name, their place and their people."
@@ -7153,8 +7131,7 @@ msgid ""
 msgstr ""
 
 msgid ""
-"Open invitations to give feedback stay open. No answer counts as no "
-"response."
+"Open invitations to give feedback stay open. No answer counts as no response."
 msgstr ""
 
 msgid ""
@@ -7163,8 +7140,8 @@ msgid ""
 msgstr ""
 
 msgid ""
-"Their own cycles and reports stay. The list of review cycles shows them when"
-" \"Show deactivated people\" is ticked."
+"Their own cycles and reports stay. The list of review cycles shows them when "
+"\"Show deactivated people\" is ticked."
 msgstr ""
 
 msgid "To make them active again, import a file that has them in it."
@@ -7205,8 +7182,8 @@ msgid "Which column is which?"
 msgstr ""
 
 msgid ""
-"Blik guessed from the column names. Check the choices against the first rows"
-" below."
+"Blik guessed from the column names. Check the choices against the first rows "
+"below."
 msgstr ""
 "Blik hat die Spalten anhand ihrer Namen zugeordnet. Prüfe die Zuordnung "
 "anhand der ersten Zeilen unten."
@@ -7261,8 +7238,8 @@ msgstr[0] ""
 msgstr[1] ""
 
 msgid ""
-"Their reviewer list names a manager. A manager in the org chart can read the"
-" reports of the people in their unit."
+"Their reviewer list names a manager. A manager in the org chart can read the "
+"reports of the people in their unit."
 msgstr ""
 
 #, python-format
@@ -7342,8 +7319,8 @@ msgid ""
 msgstr ""
 
 msgid ""
-"A manager sees only these reports. A manager cannot change a cycle, and does"
-" not see the reports of people further down the chart. The report settings "
+"A manager sees only these reports. A manager cannot change a cycle, and does "
+"not see the reports of people further down the chart. The report settings "
 "control if a manager sees the answers below the anonymity threshold."
 msgstr ""
 
@@ -7363,8 +7340,8 @@ msgstr ""
 
 #, python-format
 msgid ""
-"The email goes out in the language set for each person. For a person without"
-" one that is %(language)s, the language of the organization, as shown here."
+"The email goes out in the language set for each person. For a person without "
+"one that is %(language)s, the language of the organization, as shown here."
 msgstr ""
 
 msgid "Invite selected managers"
@@ -7372,11 +7349,11 @@ msgstr ""
 
 msgid ""
 "A CSV file with one row per person: name, email, and optionally department "
-"and manager. Any column names work: in the next step you choose which column"
-" is which."
+"and manager. Any column names work: in the next step you choose which column "
+"is which."
 msgstr ""
-"Eine CSV-Datei mit einer Zeile pro Person: Name, E-Mail-Adresse und optional"
-" Bereich und Führungskraft. Die Spaltennamen sind beliebig: Im nächsten "
+"Eine CSV-Datei mit einer Zeile pro Person: Name, E-Mail-Adresse und optional "
+"Bereich und Führungskraft. Die Spaltennamen sind beliebig: Im nächsten "
 "Schritt wählst du, welche Spalte was enthält."
 
 msgid "File"
@@ -7419,6 +7396,40 @@ msgstr ""
 msgid "The email as it goes out"
 msgstr ""
 
+msgid "Invitations"
+msgstr ""
+
+msgid "Sent"
+msgstr ""
+
+msgid "Latest"
+msgstr ""
+
+#, python-format
+msgid "%(sent)s of %(total)s"
+msgstr ""
+
+msgid "Reminders"
+msgstr ""
+
+msgid "Summary"
+msgstr ""
+
+#, python-format
+msgid "Admins · %(date)s"
+msgstr ""
+
+#, python-format
+msgid "%(name)s · emailed on %(date)s"
+msgstr ""
+
+#, python-format
+msgid "%(name)s · not emailed yet"
+msgstr ""
+
+msgid "No email sent yet."
+msgstr ""
+
 msgid "Send again"
 msgstr ""
 
@@ -7458,13 +7469,22 @@ msgid "Chosen for this review."
 msgstr ""
 
 #, python-format
-msgid "%(name)s gets the report by email when this review closes."
+msgid "%(name)s gets the report at %(email)s, with the PDF attached."
 msgstr ""
 
 #, python-format
 msgid ""
-"%(name)s does not get the report by email. An admin or HR can send it after "
-"the review closes."
+"%(name)s gets the report at %(email)s, as a link. The PDF attachment is off "
+"in the settings of your organization."
+msgstr ""
+
+#, python-format
+msgid "%(name)s has no email address. No email can go out."
+msgstr ""
+
+msgid ""
+"No email goes out. An admin or HR can send the report after the review "
+"closes."
 msgstr ""
 
 #, python-format
@@ -7566,8 +7586,8 @@ msgstr ""
 
 #, python-format
 msgid ""
-"The report shows peers and direct reports only when %(threshold)s or more of"
-" them answered."
+"The report shows peers and direct reports only when %(threshold)s or more of "
+"them answered."
 msgstr ""
 
 #, python-format
@@ -7608,9 +7628,6 @@ msgstr ""
 msgid "Manage this review"
 msgstr ""
 
-msgid "Invitations"
-msgstr ""
-
 #, python-format
 msgid "%(sent)s of %(total)s invitations are sent."
 msgstr ""
@@ -7625,8 +7642,8 @@ msgstr[1] ""
 msgid ""
 "%(counter)s invitation is queued and goes out within about five minutes."
 msgid_plural ""
-"%(counter)s invitations are queued and go out within about five minutes, one"
-" email per reviewer."
+"%(counter)s invitations are queued and go out within about five minutes, one "
+"email per reviewer."
 msgstr[0] ""
 msgstr[1] ""
 
@@ -7639,9 +7656,6 @@ msgid "Send All Pending Invites"
 msgstr ""
 
 msgid "Manage Invitations"
-msgstr ""
-
-msgid "Reminders"
 msgstr ""
 
 #, python-format
@@ -7692,6 +7706,9 @@ msgid "Resend the links to the reviewee"
 msgstr ""
 
 msgid "Send the links to the reviewee"
+msgstr ""
+
+msgid "Emails sent"
 msgstr ""
 
 msgid "When this review closes"
@@ -7791,8 +7808,7 @@ msgid "Example Report"
 msgstr ""
 
 msgid ""
-"This is a preview. Alex is used as an example name; no answers are "
-"collected."
+"This is a preview. Alex is used as an example name; no answers are collected."
 msgstr ""
 
 msgid "Required"
@@ -7852,8 +7868,7 @@ msgstr ""
 msgid "Archive"
 msgstr ""
 
-#. Translators: names is a list of names that is already joined, for example
-#. "Dana Visser and Eli Jansen".
+#. Translators: names is a list of names that is already joined, for example "Dana Visser and Eli Jansen".
 #, python-format
 msgid ""
 "%(names)s also manages the unit %(unit)s and can read the reports of "
@@ -7864,16 +7879,14 @@ msgid_plural ""
 msgstr[0] ""
 msgstr[1] ""
 
-#. Translators: managers is a list of names that is already joined, for
-#. example "Sara Koster and Tom Bakker".
+#. Translators: managers is a list of names that is already joined, for example "Sara Koster and Tom Bakker".
 #, python-format
 msgid "The org chart names %(managers)s as the manager of %(person)s."
 msgid_plural "The org chart names %(managers)s as the managers of %(person)s."
 msgstr[0] ""
 msgstr[1] ""
 
-#. Translators: managers is a list of names that is already joined, for
-#. example "Sara Koster and Tom Bakker".
+#. Translators: managers is a list of names that is already joined, for example "Sara Koster and Tom Bakker".
 #, python-format
 msgid ""
 "%(manager)s can then read the reports of %(person)s. %(managers)s can no "
@@ -7884,8 +7897,7 @@ msgid_plural ""
 msgstr[0] ""
 msgstr[1] ""
 
-#. Translators: managers is a list of names that is already joined, for
-#. example "Sara Koster and Tom Bakker".
+#. Translators: managers is a list of names that is already joined, for example "Sara Koster and Tom Bakker".
 #, python-format
 msgid "%(manager)s and %(managers)s can both read the reports of %(person)s."
 msgid_plural ""
@@ -7984,8 +7996,7 @@ msgstr ""
 msgid "Advice from the questionnaire"
 msgstr ""
 
-msgid ""
-"The questionnaire gives this advice for the questions with a low score."
+msgid "The questionnaire gives this advice for the questions with a low score."
 msgstr ""
 
 msgid "Results over time"
@@ -8030,8 +8041,8 @@ msgstr "Veränderung"
 
 msgid ""
 "The scores are the average of the other reviewers, without the self-"
-"assessment. Blik compares reviews with the same questionnaire only. A change"
-" shows only when both reviews have enough answers to keep the reviewers "
+"assessment. Blik compares reviews with the same questionnaire only. A change "
+"shows only when both reviews have enough answers to keep the reviewers "
 "anonymous."
 msgstr ""
 
@@ -8090,8 +8101,8 @@ msgid ""
 msgstr ""
 
 msgid ""
-"A change in this list applies to the next review. A review in progress keeps"
-" its reviewers."
+"A change in this list applies to the next review. A review in progress keeps "
+"its reviewers."
 msgstr ""
 
 msgid "Search for a person, or type an email address and press Enter."
@@ -8169,8 +8180,8 @@ msgstr ""
 
 #, python-format
 msgid ""
-"Given up after %(attempts)s attempt. Send the invitation again when the mail"
-" server works."
+"Given up after %(attempts)s attempt. Send the invitation again when the mail "
+"server works."
 msgid_plural ""
 "Given up after %(attempts)s attempts. Send the invitation again when the "
 "mail server works."
@@ -8316,8 +8327,8 @@ msgid "Published Review"
 msgstr ""
 
 msgid ""
-"This review is approved and active. It will be included in aggregate ratings"
-" on landing pages and in JSON-LD structured data for SEO."
+"This review is approved and active. It will be included in aggregate ratings "
+"on landing pages and in JSON-LD structured data for SEO."
 msgstr ""
 
 msgid "Create Product Review"
@@ -8492,15 +8503,15 @@ msgstr[0] ""
 msgstr[1] ""
 
 msgid ""
-"Deleting it would leave those cycles and their reports without the questions"
-" their answers refer to. It will be archived instead: removed from every "
+"Deleting it would leave those cycles and their reports without the questions "
+"their answers refer to. It will be archived instead: removed from every "
 "selection list, kept for the existing reports. You can restore it later."
 msgstr ""
 
 msgid ""
 "<strong>Warning:</strong> No review cycle uses this questionnaire, so it "
-"will be deleted for good, along with its sections and questions. This cannot"
-" be undone."
+"will be deleted for good, along with its sections and questions. This cannot "
+"be undone."
 msgstr ""
 
 msgid "Name:"
@@ -8609,9 +8620,9 @@ msgid "This is a sample with synthetic data"
 msgstr ""
 
 msgid ""
-"Scores are generated deterministically from the questionnaire's structure to"
-" preview what a finished report will look like. No real responses are shown."
-" Run a cycle to see real results."
+"Scores are generated deterministically from the questionnaire's structure to "
+"preview what a finished report will look like. No real responses are shown. "
+"Run a cycle to see real results."
 msgstr ""
 
 msgid "Overall Performance"
@@ -8630,8 +8641,8 @@ msgid "Self vs Others Comparison"
 msgstr ""
 
 msgid ""
-"How the reviewee's self-assessment would compare to others' feedback (sorted"
-" by gap size)"
+"How the reviewee's self-assessment would compare to others' feedback (sorted "
+"by gap size)"
 msgstr ""
 
 msgid "Section-Level Performance"
@@ -8751,6 +8762,18 @@ msgstr ""
 msgid "Send Report to %(name)s"
 msgstr ""
 
+#, python-format
+msgid "%(name)s has no email address. The button cannot send the report."
+msgstr ""
+
+#, python-format
+msgid "The button sends the report to %(email)s, with the PDF attached."
+msgstr ""
+
+#, python-format
+msgid "The button sends the report to %(email)s, as a link."
+msgstr ""
+
 msgid "Review Completion Details"
 msgstr ""
 
@@ -8805,8 +8828,8 @@ msgstr ""
 
 #, python-format
 msgid ""
-"Credits left: <strong>%(cycle_credits)s</strong>. Each cycle you create uses"
-" one credit."
+"Credits left: <strong>%(cycle_credits)s</strong>. Each cycle you create uses "
+"one credit."
 msgstr ""
 
 msgid ""
@@ -8871,8 +8894,8 @@ msgid "Reuse previous settings per cycle"
 msgstr ""
 
 msgid ""
-"Reuse previous settings per cycle <span class=\"help-text\">(no cycles "
-"yet)</span>"
+"Reuse previous settings per cycle <span class=\"help-text\">(no cycles yet)</"
+"span>"
 msgstr ""
 
 msgid ""
@@ -8914,8 +8937,8 @@ msgid "Select at least one category."
 msgstr ""
 
 msgid ""
-"Bulk creation does not send any emails yet. You'll review the new cycles and"
-" send invitations in the next step."
+"Bulk creation does not send any emails yet. You'll review the new cycles and "
+"send invitations in the next step."
 msgstr ""
 
 msgid "Create Cycles (no emails yet)"
@@ -8979,8 +9002,8 @@ msgstr ""
 
 #, python-format
 msgid ""
-"Use these UUIDs when accessing the REST API for <strong "
-"id=\"%(name_id)s\"></strong>"
+"Use these UUIDs when accessing the REST API for <strong id=\"%(name_id)s\"></"
+"strong>"
 msgstr ""
 
 #, python-format
@@ -9098,8 +9121,8 @@ msgstr ""
 
 #, python-format
 msgid ""
-"%(name)s can give feedback to others and gets no reviews. Make this person a"
-" reviewee to start a review."
+"%(name)s can give feedback to others and gets no reviews. Make this person a "
+"reviewee to start a review."
 msgstr ""
 
 msgid "The questionnaire of the next review."
@@ -9390,8 +9413,8 @@ msgstr ""
 
 msgid ""
 "When enabled, reviewees get an email with a link to their report when their "
-"cycle closes. Admins and HR can change this for one cycle on the page of the"
-" cycle, until it closes."
+"cycle closes. Admins and HR can change this for one cycle on the page of the "
+"cycle, until it closes."
 msgstr ""
 
 msgid "Attach the report as a PDF to the email"
@@ -9472,8 +9495,8 @@ msgid "Using Blik's Email Service?"
 msgstr ""
 
 msgid ""
-"Leave all fields empty to use our managed email service. Fill in to use your"
-" own SMTP."
+"Leave all fields empty to use our managed email service. Fill in to use your "
+"own SMTP."
 msgstr ""
 
 msgid "Host"
@@ -9503,7 +9526,8 @@ msgstr ""
 msgid "API Access"
 msgstr ""
 
-msgid "Generate tokens for plugin integrations"
+msgid ""
+"A token gives an integration full access to all data of your organization"
 msgstr ""
 
 msgid "API Docs"
@@ -9722,6 +9746,13 @@ msgstr ""
 msgid "Failed to copy to clipboard. Please select and copy manually."
 msgstr ""
 
+msgid ""
+"An API token has full access to all data of your organization: every person, "
+"review and report, including the results of groups below the anonymity "
+"threshold. Give it only to a system or a person who may see and change all "
+"of this."
+msgstr ""
+
 msgid "Token Name"
 msgstr ""
 
@@ -9769,8 +9800,8 @@ msgstr ""
 
 #, python-format
 msgid ""
-"Are you sure you want to revoke the API token \"<strong "
-"id=\"%(name_id)s\"></strong>\"?"
+"Are you sure you want to revoke the API token \"<strong id=\"%(name_id)s\"></"
+"strong>\"?"
 msgstr ""
 
 msgid "Warning:"
@@ -9789,8 +9820,8 @@ msgstr ""
 
 #, python-format
 msgid ""
-"Are you sure you want to delete the webhook \"<strong "
-"id=\"%(name_id)s\"></strong>\"?"
+"Are you sure you want to delete the webhook \"<strong id=\"%(name_id)s\"></"
+"strong>\"?"
 msgstr ""
 
 msgid ""
@@ -9891,9 +9922,6 @@ msgstr ""
 msgid "Invited By"
 msgstr ""
 
-msgid "Sent"
-msgstr ""
-
 msgid "Expires"
 msgstr ""
 
@@ -9922,8 +9950,8 @@ msgstr ""
 
 msgid ""
 "An admin creates cycles for everyone. A member creates and runs cycles for "
-"themselves and for the people in the units they manage. Without this, a user"
-" can only create cycles for themselves."
+"themselves and for the people in the units they manage. Without this, a user "
+"can only create cycles for themselves."
 msgstr ""
 
 msgid "Can view all reports and cycles"
@@ -9938,8 +9966,8 @@ msgstr ""
 
 msgid ""
 "Shows the API identifiers of review cycles and, for an Organization Admin, "
-"the API tokens in the settings. Without this, the interface does not mention"
-" the API."
+"the API tokens in the settings. Without this, the interface does not mention "
+"the API."
 msgstr ""
 
 msgid "Update Permissions"
@@ -10192,8 +10220,8 @@ msgstr ""
 
 #, python-format
 msgid ""
-"On %(date)s, we deleted your %(site_name)s account "
-"<strong>%(email)s</strong>, as you asked. You can no longer sign in with it."
+"On %(date)s, we deleted your %(site_name)s account <strong>%(email)s</"
+"strong>, as you asked. You can no longer sign in with it."
 msgstr ""
 "Am %(date)s haben wir dein %(site_name)s-Konto <strong>%(email)s</strong> "
 "wie gewünscht gelöscht. Du kannst dich damit nicht mehr anmelden."
@@ -10220,8 +10248,8 @@ msgid ""
 msgstr ""
 
 msgid ""
-"We deleted all its data: people, review cycles, questionnaires, feedback and"
-" reports."
+"We deleted all its data: people, review cycles, questionnaires, feedback and "
+"reports."
 msgstr ""
 
 #, python-format
@@ -10403,8 +10431,8 @@ msgstr ""
 
 #, python-format
 msgid ""
-"The review cycle for %(reviewee_name)s is closed. The report is ready. These"
-" are the numbers."
+"The review cycle for %(reviewee_name)s is closed. The report is ready. These "
+"are the numbers."
 msgstr ""
 
 msgid "View the review cycle:"
@@ -10427,13 +10455,13 @@ msgid ""
 "The email address of your %(site_name)s account was changed on %(date)s at "
 "%(time)s (UTC)."
 msgstr ""
-"Die E-Mail-Adresse deines %(site_name)s-Kontos wurde am %(date)s um %(time)s"
-" (UTC) geändert."
+"Die E-Mail-Adresse deines %(site_name)s-Kontos wurde am %(date)s um %(time)s "
+"(UTC) geändert."
 
 #, python-format
 msgid ""
-"Old address: <strong>%(old)s</strong><br> New address: "
-"<strong>%(new)s</strong>"
+"Old address: <strong>%(old)s</strong><br> New address: <strong>%(new)s</"
+"strong>"
 msgstr ""
 
 msgid ""
@@ -10449,8 +10477,8 @@ msgstr "Hast du die Adresse selbst geändert? Dann musst du nichts weiter tun."
 #, python-format
 msgid ""
 "Did you not change it? Then someone else may have access to your account. "
-"Contact your organization administrator now: <a "
-"href=\"mailto:%(email)s\">%(email)s</a>."
+"Contact your organization administrator now: <a href=\"mailto:"
+"%(email)s\">%(email)s</a>."
 msgstr ""
 "Hast du die Adresse nicht selbst geändert? Dann hat möglicherweise eine "
 "andere Person Zugriff auf dein Konto. Wende dich bitte sofort an die "
@@ -10484,8 +10512,7 @@ msgstr ""
 #, python-format
 msgid ""
 "You started a new subscription with %(email)s, but this address already has "
-"a Blik360 account. We cancelled the new subscription and nothing was "
-"charged."
+"a Blik360 account. We cancelled the new subscription and nothing was charged."
 msgstr ""
 "Du hast ein neues Abonnement mit %(email)s abgeschlossen, für diese Adresse "
 "gibt es aber bereits ein Blik360-Konto. Wir haben das neue Abonnement "
@@ -10496,8 +10523,8 @@ msgid ""
 "To choose a plan for your existing organization, sign in at %(login_url)s "
 "and open Settings."
 msgstr ""
-"Um einen Tarif für deine bestehende Organisation zu wählen, melde dich unter"
-" %(login_url)s an und öffne die Einstellungen."
+"Um einen Tarif für deine bestehende Organisation zu wählen, melde dich unter "
+"%(login_url)s an und öffne die Einstellungen."
 
 #, python-format
 msgid ""
@@ -10572,8 +10599,8 @@ msgid ""
 "Ask before you tell. Start with questions: What surprised you? What do you "
 "agree with?"
 msgstr ""
-"Erst fragen, dann sprechen. Mit Fragen beginnen: Was hat dich überrascht? Wo"
-" stimmst du zu?"
+"Erst fragen, dann sprechen. Mit Fragen beginnen: Was hat dich überrascht? Wo "
+"stimmst du zu?"
 
 msgid ""
 "Look for patterns. Talk about the themes that come back, not about one "
@@ -10622,23 +10649,23 @@ msgid ""
 "In %(organization)s, %(counter)s person has a baseline: a 360 report from a "
 "closed review cycle."
 msgid_plural ""
-"In %(organization)s, %(counter)s people have a baseline: a 360 report from a"
-" closed review cycle."
+"In %(organization)s, %(counter)s people have a baseline: a 360 report from a "
+"closed review cycle."
 msgstr[0] ""
 msgstr[1] ""
 
 #, python-format
 msgid ""
-"The last review cycle closed on %(date)s. Use the same questionnaire as last"
-" time. The new report then compares the results with the earlier round."
+"The last review cycle closed on %(date)s. Use the same questionnaire as last "
+"time. The new report then compares the results with the earlier round."
 msgstr ""
-"Die letzte Feedbackrunde wurde am %(date)s abgeschlossen. Verwende denselben"
-" Fragebogen wie beim letzten Mal. Dann vergleicht der neue Bericht die "
+"Die letzte Feedbackrunde wurde am %(date)s abgeschlossen. Verwende denselben "
+"Fragebogen wie beim letzten Mal. Dann vergleicht der neue Bericht die "
 "Ergebnisse mit der vorherigen Runde."
 
 msgid ""
-"Each report places a person on the Dreyfus model, from novice to expert, for"
-" skill and for agency."
+"Each report places a person on the Dreyfus model, from novice to expert, for "
+"skill and for agency."
 msgstr ""
 
 msgid "Start the next round"
@@ -10649,8 +10676,8 @@ msgstr ""
 
 msgid "Start with a test cycle on yourself and a few colleagues you trust."
 msgstr ""
-"Beginne mit einer Proberunde für dich selbst und einigen Kolleg:innen, denen"
-" du vertraust."
+"Beginne mit einer Proberunde für dich selbst und einigen Kolleg:innen, denen "
+"du vertraust."
 
 #, python-format
 msgid ""
@@ -10695,8 +10722,8 @@ msgid "Nothing happens until the reviewers get the link."
 msgstr ""
 
 msgid ""
-"Reviewers who get the link early have more time to answer. More answers make"
-" the report more complete."
+"Reviewers who get the link early have more time to answer. More answers make "
+"the report more complete."
 msgstr ""
 
 msgid "Invite them in one of two ways:"
@@ -10707,8 +10734,7 @@ msgstr ""
 
 msgid "<strong>With invite links.</strong> Share one link per group yourself."
 msgstr ""
-"<strong>Mit Einladungslinks.</strong> Du teilst selbst einen Link pro "
-"Gruppe."
+"<strong>Mit Einladungslinks.</strong> Du teilst selbst einen Link pro Gruppe."
 
 #, python-format
 msgid ""
@@ -10804,20 +10830,20 @@ msgstr[0] ""
 "Feedbackrunde ab und lies den Bericht."
 msgstr[1] ""
 "%(counter)s Feedbackrunden sammeln noch Feedback. Prüfe den Fortschritt und "
-"sende eine Erinnerung, wo es hilft. Wenn genug Feedback da ist, schließ eine"
-" Feedbackrunde ab und lies ihren Bericht."
+"sende eine Erinnerung, wo es hilft. Wenn genug Feedback da ist, schließ eine "
+"Feedbackrunde ab und lies ihren Bericht."
 
 msgid ""
-"Choose a few colleagues you trust and ask them for feedback on you. It takes"
-" 5 minutes, and you see the report your team would get."
+"Choose a few colleagues you trust and ask them for feedback on you. It takes "
+"5 minutes, and you see the report your team would get."
 msgstr ""
 "Wähle einige Kolleg:innen, denen du vertraust, und bitte sie um Feedback zu "
-"dir. Das dauert 5 Minuten, und du siehst den Bericht, den dein Team erhalten"
-" würde."
+"dir. Das dauert 5 Minuten, und du siehst den Bericht, den dein Team erhalten "
+"würde."
 
 msgid ""
-"Your review cycles are closed. Start the next round, so you can see how your"
-" team grows over time."
+"Your review cycles are closed. Start the next round, so you can see how your "
+"team grows over time."
 msgstr ""
 "Deine Feedbackrunden sind abgeschlossen. Starte die nächste Runde, um zu "
 "sehen, wie sich dein Team mit der Zeit entwickelt."
@@ -10834,8 +10860,8 @@ msgid ""
 "The password of your %(site_name)s account <strong>%(email)s</strong> was "
 "changed on %(date)s at %(time)s (UTC)."
 msgstr ""
-"Das Passwort deines %(site_name)s-Kontos <strong>%(email)s</strong> wurde am"
-" %(date)s um %(time)s (UTC) geändert."
+"Das Passwort deines %(site_name)s-Kontos <strong>%(email)s</strong> wurde am "
+"%(date)s um %(time)s (UTC) geändert."
 
 msgid ""
 "Did you not change it? Then someone else may have access to your account. "
@@ -10853,8 +10879,8 @@ msgstr "Wir senden diese Nachricht bei jeder Änderung deines Passworts."
 
 #, python-format
 msgid ""
-"The password of your %(site_name)s account %(email)s was changed on %(date)s"
-" at %(time)s (UTC)."
+"The password of your %(site_name)s account %(email)s was changed on %(date)s "
+"at %(time)s (UTC)."
 msgstr ""
 "Das Passwort deines %(site_name)s-Kontos %(email)s wurde am %(date)s um "
 "%(time)s (UTC) geändert."
@@ -10877,15 +10903,14 @@ msgstr ""
 
 #, python-format
 msgid ""
-"We received a request to reset your password for your %(site_name)s account."
-" Click the button below to set a new password:"
+"We received a request to reset your password for your %(site_name)s account. "
+"Click the button below to set a new password:"
 msgstr ""
 "Wir haben eine Anfrage erhalten, das Passwort deines Kontos bei "
 "%(site_name)s zurückzusetzen. Klicke auf den Button unten, um ein neues "
 "Passwort festzulegen:"
 
-msgid ""
-"If the button doesn't work, copy and paste this link into your browser:"
+msgid "If the button doesn't work, copy and paste this link into your browser:"
 msgstr ""
 "Falls der Button nicht funktioniert, kopiere diesen Link in deinen Browser:"
 
@@ -10913,8 +10938,8 @@ msgid "Click the link below to set a new password:"
 msgstr ""
 
 msgid ""
-"This link will expire in 1 hour. If you didn't request a password reset, you"
-" can safely ignore this email."
+"This link will expire in 1 hour. If you didn't request a password reset, you "
+"can safely ignore this email."
 msgstr ""
 "Dieser Link ist 1 Stunde gültig. Falls du kein neues Passwort angefordert "
 "hast, kannst du diese E-Mail ignorieren."
@@ -10987,17 +11012,17 @@ msgstr ""
 
 #, python-format
 msgid ""
-"Your 360 feedback report is ready. It is based on "
-"<strong>%(counter)s</strong> response."
+"Your 360 feedback report is ready. It is based on <strong>%(counter)s</"
+"strong> response."
 msgid_plural ""
-"Your 360 feedback report is ready. It is based on "
-"<strong>%(counter)s</strong> responses."
+"Your 360 feedback report is ready. It is based on <strong>%(counter)s</"
+"strong> responses."
 msgstr[0] ""
-"Dein 360°-Feedbackbericht ist fertig. Er beruht auf "
-"<strong>%(counter)s</strong> Antwort."
+"Dein 360°-Feedbackbericht ist fertig. Er beruht auf <strong>%(counter)s</"
+"strong> Antwort."
 msgstr[1] ""
-"Dein 360°-Feedbackbericht ist fertig. Er beruht auf "
-"<strong>%(counter)s</strong> Antworten."
+"Dein 360°-Feedbackbericht ist fertig. Er beruht auf <strong>%(counter)s</"
+"strong> Antworten."
 
 msgid ""
 "Feedback can feel personal. Read it once now, then again in two days. The "
@@ -11024,8 +11049,7 @@ msgstr ""
 "Dein Bericht ist vertraulich. Er öffnet sich über den sicheren Link oben."
 
 #, python-format
-msgid ""
-"Your 360 feedback report is ready. It is based on %(counter)s response."
+msgid "Your 360 feedback report is ready. It is based on %(counter)s response."
 msgid_plural ""
 "Your 360 feedback report is ready. It is based on %(counter)s responses."
 msgstr[0] ""
@@ -11050,8 +11074,8 @@ msgstr ""
 
 #, python-format
 msgid ""
-"%(organization_name)s asks for your honest feedback about %(reviewee_name)s."
-" Your answers are anonymous."
+"%(organization_name)s asks for your honest feedback about %(reviewee_name)s. "
+"Your answers are anonymous."
 msgstr ""
 "%(organization_name)s bittet dich um ehrliches Feedback zu "
 "%(reviewee_name)s. Deine Antworten sind anonym."
@@ -11068,8 +11092,8 @@ msgid "Start the review"
 msgstr ""
 
 msgid ""
-"You can stop and continue later in the same browser. Your answers stay there"
-" until you submit them."
+"You can stop and continue later in the same browser. Your answers stay there "
+"until you submit them."
 msgstr ""
 "Du kannst jederzeit unterbrechen und später im selben Browser weitermachen. "
 "Deine Antworten bleiben dort gespeichert, bis du sie absendest."
@@ -11101,8 +11125,8 @@ msgid ""
 "Your answers are anonymous. The people you review never see your name with "
 "them. So you can be honest."
 msgstr ""
-"Deine Antworten sind anonym. Die Personen, denen du Feedback gibst, erfahren"
-" nie, von wem es stammt. Du kannst also ehrlich sein."
+"Deine Antworten sind anonym. Die Personen, denen du Feedback gibst, erfahren "
+"nie, von wem es stammt. Du kannst also ehrlich sein."
 
 msgid "Open the review"
 msgstr ""
@@ -11116,8 +11140,8 @@ msgstr ""
 
 #, python-format
 msgid ""
-"You can stop and continue later. <a href=\"%(url)s\">Your personal "
-"overview</a> shows which forms are still open."
+"You can stop and continue later. <a href=\"%(url)s\">Your personal overview</"
+"a> shows which forms are still open."
 msgstr ""
 "Du kannst jederzeit unterbrechen und später weitermachen. <a "
 "href=\"%(url)s\">Deine persönliche Übersicht</a> zeigt, welche Formulare "
@@ -11149,8 +11173,7 @@ msgstr[1] ""
 
 msgid "If you started in this browser, your answers are still there."
 msgstr ""
-"Falls du in diesem Browser schon begonnen hast, sind deine Antworten noch "
-"da."
+"Falls du in diesem Browser schon begonnen hast, sind deine Antworten noch da."
 
 msgid "Open the review:"
 msgstr ""
@@ -11225,8 +11248,8 @@ msgid ""
 "Do you want to keep your reports? Download an export before your data is "
 "deleted."
 msgstr ""
-"Möchtest du deine Berichte behalten? Lade einen Export herunter, bevor deine"
-" Daten gelöscht werden."
+"Möchtest du deine Berichte behalten? Lade einen Export herunter, bevor deine "
+"Daten gelöscht werden."
 
 msgid "Export your data"
 msgstr ""
@@ -11264,8 +11287,8 @@ msgid ""
 "Why did you cancel? Click one reason. It opens an email to us, and you can "
 "send it as it is."
 msgstr ""
-"Warum hast du gekündigt? Klick auf einen Grund. Dann öffnet sich eine E-Mail"
-" an uns, die du direkt so absenden kannst."
+"Warum hast du gekündigt? Klick auf einen Grund. Dann öffnet sich eine E-Mail "
+"an uns, die du direkt so absenden kannst."
 
 #, python-format
 msgid ""
@@ -11302,8 +11325,8 @@ msgid ""
 "Do you want to keep your reports? Download an export before your data is "
 "deleted:"
 msgstr ""
-"Möchtest du deine Berichte behalten? Lade einen Export herunter, bevor deine"
-" Daten gelöscht werden:"
+"Möchtest du deine Berichte behalten? Lade einen Export herunter, bevor deine "
+"Daten gelöscht werden:"
 
 #, python-format
 msgid ""
@@ -11321,14 +11344,14 @@ msgstr ""
 
 #, python-format
 msgid ""
-"<strong>%(plan)s</strong>, €%(price)s per month, for up to %(max)s "
-"people.<br> Free trial until %(date)s."
+"<strong>%(plan)s</strong>, €%(price)s per month, for up to %(max)s people."
+"<br> Free trial until %(date)s."
 msgstr ""
 
 #, python-format
 msgid ""
-"<strong>%(plan)s</strong>, €%(price)s per month, for up to %(max)s "
-"people.<br> Next payment on %(date)s."
+"<strong>%(plan)s</strong>, €%(price)s per month, for up to %(max)s people."
+"<br> Next payment on %(date)s."
 msgstr ""
 
 msgid "Your plan"
@@ -11337,12 +11360,12 @@ msgstr "Dein Tarif"
 #, python-format
 msgid ""
 "Team members are free on every plan. Stripe sends a receipt for each "
-"payment. Questions about your plan? Write to <a "
-"href=\"mailto:%(email)s\">%(email)s</a>."
+"payment. Questions about your plan? Write to <a href=\"mailto:"
+"%(email)s\">%(email)s</a>."
 msgstr ""
-"Teammitglieder sind in jedem Tarif kostenlos. Stripe sendet für jede Zahlung"
-" einen Zahlungsbeleg. Fragen zu deinem Tarif? Schreib an <a "
-"href=\"mailto:%(email)s\">%(email)s</a>."
+"Teammitglieder sind in jedem Tarif kostenlos. Stripe sendet für jede Zahlung "
+"einen Zahlungsbeleg. Fragen zu deinem Tarif? Schreib an <a href=\"mailto:"
+"%(email)s\">%(email)s</a>."
 
 msgid "Go to your open cycles:"
 msgstr ""
@@ -11370,8 +11393,8 @@ msgid ""
 "Team members are free on every plan. Stripe sends a receipt for each "
 "payment. Questions about your plan? Write to %(email)s."
 msgstr ""
-"Teammitglieder sind in jedem Tarif kostenlos. Stripe sendet für jede Zahlung"
-" einen Zahlungsbeleg. Fragen zu deinem Tarif? Schreib an %(email)s."
+"Teammitglieder sind in jedem Tarif kostenlos. Stripe sendet für jede Zahlung "
+"einen Zahlungsbeleg. Fragen zu deinem Tarif? Schreib an %(email)s."
 
 #, python-format
 msgid "Join %(organization)s on %(site_name)s"
@@ -11444,8 +11467,8 @@ msgstr ""
 
 #, python-format
 msgid ""
-"Your data is safe. Your review cycle, its feedback and your settings stay as"
-" they are."
+"Your data is safe. Your review cycle, its feedback and your settings stay as "
+"they are."
 msgid_plural ""
 "Your data is safe. Your %(counter)s review cycles, their feedback and your "
 "settings stay as they are."
@@ -11453,16 +11476,16 @@ msgstr[0] ""
 "Deine Daten sind sicher. Deine Feedbackrunde mit ihrem Feedback und deine "
 "Einstellungen bleiben erhalten."
 msgstr[1] ""
-"Deine Daten sind sicher. Deine %(counter)s Feedbackrunden mit ihrem Feedback"
-" und deine Einstellungen bleiben erhalten."
+"Deine Daten sind sicher. Deine %(counter)s Feedbackrunden mit ihrem Feedback "
+"und deine Einstellungen bleiben erhalten."
 
 msgid "Your data is safe. Your settings and team stay as they are."
 msgstr ""
 "Deine Daten sind sicher. Deine Einstellungen und dein Team bleiben erhalten."
 
 msgid ""
-"Until the payment works, the account is paused. You cannot add new people to"
-" review in that time. After the payment, everything works as before."
+"Until the payment works, the account is paused. You cannot add new people to "
+"review in that time. After the payment, everything works as before."
 msgstr ""
 "Bis die Zahlung klappt, ist dein Konto pausiert. In dieser Zeit kannst du "
 "keine weiteren feedbacknehmenden Personen hinzufügen. Nach der Zahlung "
@@ -11470,11 +11493,11 @@ msgstr ""
 
 #, python-format
 msgid ""
-"Does the payment still fail? Write to <a "
-"href=\"mailto:%(email)s\">%(email)s</a>. We will help."
+"Does the payment still fail? Write to <a href=\"mailto:"
+"%(email)s\">%(email)s</a>. We will help."
 msgstr ""
-"Schlägt die Zahlung weiterhin fehl? Schreib an <a "
-"href=\"mailto:%(email)s\">%(email)s</a>. Wir helfen gern."
+"Schlägt die Zahlung weiterhin fehl? Schreib an <a href=\"mailto:"
+"%(email)s\">%(email)s</a>. Wir helfen gern."
 
 msgid "Update your payment method:"
 msgstr ""
@@ -11515,8 +11538,7 @@ msgid "Before the trial, your team did not have those perspectives."
 msgstr "Vor der Testphase hatte dein Team diese Perspektiven nicht."
 
 #, python-format
-msgid ""
-"You started <strong>%(counter)s review cycle</strong> in %(site_name)s."
+msgid "You started <strong>%(counter)s review cycle</strong> in %(site_name)s."
 msgid_plural ""
 "You started <strong>%(counter)s review cycles</strong> in %(site_name)s."
 msgstr[0] ""
@@ -11541,8 +11563,7 @@ msgstr[1] ""
 "Bericht erhältst du, sobald du die zugehörige Feedbackrunde abschließt."
 
 #, python-format
-msgid ""
-"<strong>%(counter)s review cycle</strong> is still collecting feedback."
+msgid "<strong>%(counter)s review cycle</strong> is still collecting feedback."
 msgid_plural ""
 "<strong>%(counter)s review cycles</strong> are still collecting feedback."
 msgstr[0] ""
@@ -11610,8 +11631,8 @@ msgstr[0] ""
 "%(counter)s Feedbackrunde sammelt noch Feedback. Den Bericht erhältst du, "
 "sobald du die Feedbackrunde abschließt."
 msgstr[1] ""
-"%(counter)s Feedbackrunden sammeln noch Feedback. Jeden Bericht erhältst du,"
-" sobald du die zugehörige Feedbackrunde abschließt."
+"%(counter)s Feedbackrunden sammeln noch Feedback. Jeden Bericht erhältst du, "
+"sobald du die zugehörige Feedbackrunde abschließt."
 
 #, python-format
 msgid "%(counter)s review cycle is still collecting feedback."
@@ -11636,15 +11657,15 @@ msgstr "Deine Testphase endet am %(date)s"
 
 msgid "Before you decide, see the report your team would get."
 msgstr ""
-"Vor der Entscheidung lohnt ein Blick auf den Bericht, den dein Team erhalten"
-" würde."
+"Vor der Entscheidung lohnt ein Blick auf den Bericht, den dein Team erhalten "
+"würde."
 
 msgid "Last reminder"
 msgstr ""
 
 msgid ""
-"There is no review cycle in your account yet. A test cycle on yourself still"
-" fits in before the trial ends. It takes 5 minutes."
+"There is no review cycle in your account yet. A test cycle on yourself still "
+"fits in before the trial ends. It takes 5 minutes."
 msgstr ""
 "In deinem Konto gibt es noch keine Feedbackrunde. Eine Proberunde für dich "
 "selbst passt noch vor das Ende der Testphase. Sie dauert 5 Minuten."
@@ -11653,16 +11674,16 @@ msgid ""
 "There is no review cycle in your account yet. Maybe now is not the right "
 "time, and that is fine."
 msgstr ""
-"In deinem Konto gibt es noch keine Feedbackrunde. Vielleicht ist jetzt nicht"
-" der richtige Zeitpunkt, und das ist in Ordnung."
+"In deinem Konto gibt es noch keine Feedbackrunde. Vielleicht ist jetzt nicht "
+"der richtige Zeitpunkt, und das ist in Ordnung."
 
 msgid ""
 "Before you decide, run one test cycle on yourself with a few colleagues you "
 "trust. It takes 5 minutes, and you see the report your team would get."
 msgstr ""
 "Bevor du dich entscheidest, führe eine Proberunde für dich selbst mit "
-"einigen Kolleg:innen durch, denen du vertraust. Das dauert 5 Minuten, und du"
-" siehst den Bericht, den dein Team erhalten würde."
+"einigen Kolleg:innen durch, denen du vertraust. Das dauert 5 Minuten, und du "
+"siehst den Bericht, den dein Team erhalten würde."
 
 #, python-format
 msgid ""
@@ -11710,8 +11731,8 @@ msgstr[1] ""
 
 #, python-format
 msgid ""
-"Your trial ends on %(date)s. Your work continues on the %(plan)s plan, at "
-"€%(price)s per month on the card you gave at checkout."
+"Your trial ends on %(date)s. Your work continues on the %(plan)s plan, at €"
+"%(price)s per month on the card you gave at checkout."
 msgstr ""
 "Deine Testphase endet am %(date)s. Deine Arbeit geht im Tarif %(plan)s "
 "weiter, für %(price)s € pro Monat, abgerechnet über die Karte, die du beim "
@@ -11726,8 +11747,7 @@ msgstr ""
 "kündige deinen Tarif</a>."
 
 #, python-format
-msgid ""
-"Your %(counter)s review cycle and all its feedback stay where they are."
+msgid "Your %(counter)s review cycle and all its feedback stay where they are."
 msgid_plural ""
 "Your %(counter)s review cycles and all their feedback stay where they are."
 msgstr[0] "Deine Feedbackrunde und ihr gesamtes Feedback bleiben erhalten."
@@ -11744,8 +11764,8 @@ msgstr ""
 
 msgid "Your account is ready. Start with one test cycle on yourself."
 msgstr ""
-"Dein Konto ist eingerichtet. Beginne am besten mit einer Proberunde für dich"
-" selbst."
+"Dein Konto ist eingerichtet. Beginne am besten mit einer Proberunde für dich "
+"selbst."
 
 #, python-format
 msgid "The %(site_name)s account for %(organization)s is ready."
@@ -11753,8 +11773,7 @@ msgstr ""
 
 #, python-format
 msgid ""
-"Email: <strong>%(email)s</strong><br> Password: "
-"<strong>%(password)s</strong>"
+"Email: <strong>%(email)s</strong><br> Password: <strong>%(password)s</strong>"
 msgstr ""
 
 msgid "Your login details"
@@ -11764,13 +11783,13 @@ msgid "Change this password after you log in for the first time."
 msgstr "Bitte ändere dieses Passwort nach deiner ersten Anmeldung."
 
 msgid ""
-"Start with one test cycle on yourself. Choose a few colleagues you trust and"
-" ask them for feedback on you. It takes 5 minutes, and you see the report "
+"Start with one test cycle on yourself. Choose a few colleagues you trust and "
+"ask them for feedback on you. It takes 5 minutes, and you see the report "
 "your team would get."
 msgstr ""
-"Beginne am besten mit einer Proberunde für dich selbst. Wähle einige "
-"Kolleg:innen, denen du vertraust, und bitte sie um Feedback zu dir. Das "
-"dauert 5 Minuten, und du siehst den Bericht, den dein Team erhalten würde."
+"Beginne am besten mit einer Proberunde für dich selbst. Wähle einige Kolleg:"
+"innen, denen du vertraust, und bitte sie um Feedback zu dir. Das dauert 5 "
+"Minuten, und du siehst den Bericht, den dein Team erhalten würde."
 
 #, python-format
 msgid "Questions? Write to <a href=\"mailto:%(email)s\">%(email)s</a>."
@@ -11824,8 +11843,8 @@ msgid ""
 msgstr ""
 "In einer Feedbackrunde geben Kolleg:innen Feedback zu deiner Arbeit. Alles "
 "Feedback ist anonym. Niemand kann sehen, wer welche Antwort gegeben hat. "
-"Wenn eine Feedbackrunde um dein Feedback bittet, erhältst du eine E-Mail mit"
-" einem Link."
+"Wenn eine Feedbackrunde um dein Feedback bittet, erhältst du eine E-Mail mit "
+"einem Link."
 
 msgid "Log in to your dashboard"
 msgstr ""
@@ -11925,8 +11944,7 @@ msgstr ""
 
 #, python-format
 msgid ""
-"You have been invited to provide %(category)s feedback for "
-"%(reviewee_name)s."
+"You have been invited to provide %(category)s feedback for %(reviewee_name)s."
 msgstr "Du wurdest um Feedback für %(reviewee_name)s gebeten (%(category)s)."
 
 msgid "Please complete the feedback questionnaire at:"
@@ -12169,8 +12187,8 @@ msgid ""
 "You don't have permission to view this report. Please check your email for "
 "the correct access link, or contact your administrator."
 msgstr ""
-"Du hast keine Berechtigung, diesen Bericht anzusehen. Bitte prüfe deine "
-"E-Mails auf den richtigen Zugangslink oder wende dich an die Admins deiner "
+"Du hast keine Berechtigung, diesen Bericht anzusehen. Bitte prüfe deine E-"
+"Mails auf den richtigen Zugangslink oder wende dich an die Admins deiner "
 "Organisation."
 
 msgid "Go Home"
@@ -12233,9 +12251,6 @@ msgstr ""
 msgid "area to grow"
 msgstr ""
 
-msgid "Summary"
-msgstr ""
-
 msgid "Overall Rating"
 msgstr ""
 
@@ -12244,15 +12259,13 @@ msgid "Others rate you <b>%(rating)s</b> overall."
 msgstr ""
 
 #, python-format
-msgid ""
-"On %(counter)s section, others score you lower than you score yourself."
+msgid "On %(counter)s section, others score you lower than you score yourself."
 msgid_plural ""
 "On %(counter)s sections, others score you lower than you score yourself."
 msgstr[0] ""
 "In %(counter)s Abschnitt bewerten andere dich niedriger als du dich selbst."
 msgstr[1] ""
-"In %(counter)s Abschnitten bewerten andere dich niedriger als du dich "
-"selbst."
+"In %(counter)s Abschnitten bewerten andere dich niedriger als du dich selbst."
 
 msgid ""
 "Others score you at least as high as you score yourself in every section."
@@ -12472,8 +12485,8 @@ msgstr ""
 
 #, python-format
 msgid ""
-"<a href=\"%(dashboard_url)s\" target=\"_blank\">Go to Admin Dashboard</a> to"
-" manage reviewees, questionnaires, and review cycles"
+"<a href=\"%(dashboard_url)s\" target=\"_blank\">Go to Admin Dashboard</a> to "
+"manage reviewees, questionnaires, and review cycles"
 msgstr ""
 
 msgid "Create your first reviewee:"
@@ -12525,13 +12538,13 @@ msgstr ""
 
 msgid ""
 "As a hosted customer, you can use Blik's managed email service. All emails "
-"will be sent reliably with no configuration needed. You can always switch to"
-" your own SMTP server later in settings."
+"will be sent reliably with no configuration needed. You can always switch to "
+"your own SMTP server later in settings."
 msgstr ""
 "Bei gehostetem Betrieb kannst du den verwalteten E-Mail-Dienst von Blik "
 "nutzen. Alle E-Mails werden zuverlässig versendet, ohne dass etwas "
-"eingerichtet werden muss. In den Einstellungen kannst du jederzeit auf einen"
-" eigenen SMTP-Server wechseln."
+"eingerichtet werden muss. In den Einstellungen kannst du jederzeit auf einen "
+"eigenen SMTP-Server wechseln."
 
 msgid "Use Blik's Email Service (Recommended)"
 msgstr ""
@@ -12552,8 +12565,8 @@ msgid "Organization Details"
 msgstr ""
 
 msgid ""
-"Tell us about your organization. This information will be used in emails and"
-" reports."
+"Tell us about your organization. This information will be used in emails and "
+"reports."
 msgstr ""
 "Erzähl uns von deiner Organisation. Diese Angaben werden in E-Mails und "
 "Berichten verwendet."
@@ -12588,8 +12601,8 @@ msgid "Admin Email"
 msgstr ""
 
 msgid ""
-"An invitation will be sent to this email address. The user will be set up as"
-" the organization administrator."
+"An invitation will be sent to this email address. The user will be set up as "
+"the organization administrator."
 msgstr ""
 
 msgid "Review credits"
@@ -12615,6 +12628,19 @@ msgctxt "organization status"
 msgid "Inactive"
 msgstr ""
 
+#, python-format
+msgid "%(name)s gets the report by email when this review closes."
+msgstr ""
+
+#, python-format
+msgid ""
+"%(name)s does not get the report by email. An admin or HR can send it after "
+"the review closes."
+msgstr ""
+
+msgid "Generate tokens for plugin integrations"
+msgstr ""
+
 msgid "Alternative to email invites"
 msgstr ""
 
@@ -12622,13 +12648,13 @@ msgid "The org chart gives you no reviewers."
 msgstr ""
 
 msgid ""
-"Reuse previous settings per cycle <span style=\"color: var(--text-tertiary);"
-" font-weight: normal;\">(no cycles yet)</span>"
+"Reuse previous settings per cycle <span style=\"color: var(--text-tertiary); "
+"font-weight: normal;\">(no cycles yet)</span>"
 msgstr ""
 
 msgid ""
-"You can share each link with more than one person. Reviewers stay anonymous."
-" They can stop and continue later."
+"You can share each link with more than one person. Reviewers stay anonymous. "
+"They can stop and continue later."
 msgstr ""
 
 msgid "Reviewee is required for single cycle creation."
@@ -12708,8 +12734,8 @@ msgstr ""
 
 #, python-format
 msgid ""
-"%(organization_name)s asks for your honest feedback. You have %(count)s form"
-" to fill in."
+"%(organization_name)s asks for your honest feedback. You have %(count)s form "
+"to fill in."
 msgid_plural ""
 "%(organization_name)s asks for your honest feedback. You have %(count)s "
 "forms to fill in."
@@ -12725,8 +12751,8 @@ msgstr ""
 
 #, python-format
 msgid ""
-"Your <strong>%(category)s</strong> for <strong>%(reviewee_name)s</strong> is"
-" still open."
+"Your <strong>%(category)s</strong> for <strong>%(reviewee_name)s</strong> is "
+"still open."
 msgstr ""
 "Dein Feedback zu <strong>%(reviewee_name)s</strong> ist noch offen "
 "(<strong>%(category)s</strong>)."
@@ -12741,8 +12767,8 @@ msgid "Send Reminders (%(count)s)"
 msgstr ""
 
 msgid ""
-"The cycle starts with space for a self-assessment and for reviewers. You can"
-" assign reviewers in the next step."
+"The cycle starts with space for a self-assessment and for reviewers. You can "
+"assign reviewers in the next step."
 msgstr ""
 "Die Runde beginnt mit Plätzen für eine Selbsteinschätzung und für "
 "Feedbackgebende. Im nächsten Schritt kannst du Feedbackgebende zuweisen."
@@ -12763,8 +12789,8 @@ msgid ""
 "The cycle starts with space for a self-assessment, three peers and one "
 "manager. You can assign reviewers in the next step."
 msgstr ""
-"Die Runde beginnt mit Plätzen für eine Selbsteinschätzung, drei Kolleg:innen"
-" und eine Führungskraft. Im nächsten Schritt kannst du Feedbackgebende "
+"Die Runde beginnt mit Plätzen für eine Selbsteinschätzung, drei Kolleg:innen "
+"und eine Führungskraft. Im nächsten Schritt kannst du Feedbackgebende "
 "zuweisen."
 
 msgid "peer review invitation token"
@@ -12847,9 +12873,9 @@ msgstr ""
 
 #, python-format
 msgid ""
-"This person isn't in the <a href=\"%(org_chart_url)s\">org chart</a> yet, so"
-" we can't auto-fill their reviewers. Add them to a unit to make future "
-"cycles one-click."
+"This person isn't in the <a href=\"%(org_chart_url)s\">org chart</a> yet, so "
+"we can't auto-fill their reviewers. Add them to a unit to make future cycles "
+"one-click."
 msgstr ""
 
 #, python-format
@@ -13008,9 +13034,9 @@ msgid ""
 msgstr ""
 
 msgid ""
-"When anonymous reviewer groups are below the anonymity threshold but meet it"
-" when pooled together, show them as Combined Feedback. This setting is off "
-"by default."
+"When anonymous reviewer groups are below the anonymity threshold but meet it "
+"when pooled together, show them as Combined Feedback. This setting is off by "
+"default."
 msgstr ""
 
 msgid "Combine small reviewer groups"
