@@ -328,6 +328,59 @@ class ReviewerNominationPreviewTests(TestCase):
         cycle = ReviewCycle.objects.get(reviewee=self.participant)
         self.assertIsNone(cycle.campaign_id)
 
+
+    def test_archived_campaign_cannot_receive_import(self):
+        from reviews.models import Campaign
+
+        campaign = Campaign.objects.create(
+            organization=self.org,
+            name="Archived Campaign",
+            is_archived=True,
+        )
+
+        body = (
+            HEADERS
+            + "Participant One,participant@example.com,"
+              "Participant One,participant@example.com,Self,\\n"
+        )
+        self.preview_for_confirmation(body)
+
+        response = self.client.post(
+            reverse("reviewer_nomination_import_confirm"),
+            {"campaign_id": str(campaign.pk)},
+        )
+
+        self.assertEqual(response.status_code, 302)
+        self.assertFalse(
+            ReviewCycle.objects.filter(reviewee=self.participant).exists()
+        )
+
+    def test_other_organization_campaign_cannot_receive_import(self):
+        from reviews.models import Campaign
+
+        other_org = OrganizationFactory()
+        campaign = Campaign.objects.create(
+            organization=other_org,
+            name="Other Organization Campaign",
+        )
+
+        body = (
+            HEADERS
+            + "Participant One,participant@example.com,"
+              "Participant One,participant@example.com,Self,\\n"
+        )
+        self.preview_for_confirmation(body)
+
+        response = self.client.post(
+            reverse("reviewer_nomination_import_confirm"),
+            {"campaign_id": str(campaign.pk)},
+        )
+
+        self.assertEqual(response.status_code, 302)
+        self.assertFalse(
+            ReviewCycle.objects.filter(reviewee=self.participant).exists()
+        )
+
     def test_preview_changes_nothing(self):
         people_before = Reviewee.objects.count()
         cycles_before = ReviewCycle.objects.count()
