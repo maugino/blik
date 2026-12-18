@@ -240,6 +240,17 @@ context for that user, and the actions look the same whatever was sent.
                     {% csrf_token %}
                     <button type="submit" class="btn btn-secondary">{% trans 'Close Cycle & Generate Report' %}</button>
                 </form>
+                {% if can_delete_cycle %}
+                <form method="post"
+                      action="{% url 'delete_unused_cycle' cycle.uuid %}"
+                      style="margin-top:0.75rem;"
+                      onsubmit="return confirm('{% trans 'Delete this unused review cycle? This cannot be undone.' %}');">
+                    {% csrf_token %}
+                    <button type="submit" class="btn btn-danger">
+                        {% trans "Delete Cycle" %}
+                    </button>
+                </form>
+                {% endif %}
                 {% if report_exists %}
                 <a href="{% url 'reports:view_report' cycle.uuid %}" class="rv-link">{% trans 'View Report (Admin)' %}</a>
                 {% if may_build_report %}<a href="{% url 'generate_report' cycle.uuid %}" class="rv-link">{% trans 'Regenerate Report' %}</a>{% endif %}
