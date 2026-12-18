@@ -353,12 +353,12 @@ def team_list(request):
             .filter(profile__in=list(users)).values_list('pk', flat=True))
         for permission in ('accounts.can_manage_organization', 'accounts.can_view_all_reports', 'accounts.can_use_api'))
     for user_profile in users:
-           user_profile.is_org_admin = user_profile.user_id in admins
-    user_profile.can_read_all_reports = user_profile.user_id in report_readers | admins
-    user_profile.has_api_access = user_profile.user_id in api_users
-    user_profile.is_hr_ld_admin = user_profile.user.groups.filter(
-        name='HR/L&D Admin'
-    ).exists()
+        user_profile.is_org_admin = user_profile.user_id in admins
+        user_profile.can_read_all_reports = user_profile.user_id in (report_readers | admins)
+        user_profile.has_api_access = user_profile.user_id in api_users
+        user_profile.is_hr_ld_admin = user_profile.user.groups.filter(
+            name='HR/L&D Admin'
+        ).exists()
 
     # Get pending invitations
     invitations = OrganizationInvitation.objects.filter(
