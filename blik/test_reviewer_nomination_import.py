@@ -103,17 +103,59 @@ class ReviewerNominationPreviewTests(TestCase):
         self.assertIn("rater email", " ".join(preview["errors"]).lower())
         self.assertEqual(preview["stats"]["assignments"], 0)
 
-    def test_unknown_participant_is_rejected(self):
-        response = self.upload(
+    def test_unknown_participant_can_be_added_on_confirmation(self):
+        body = (
             HEADERS
-            + "Unknown Person,unknown@example.com,"
-              "New Peer,new.peer@example.com,Peer,\n"
+            + "New Participant,unknown@example.com,"
+            "New Participant,unknown@example.com,Self,\n"
+            + "New Participant,unknown@example.com,"
+            "New Peer,new.peer@example.com,Peer,\n"
         )
 
+        response = self.upload(body)
         self.assertEqual(response.status_code, 200)
-        errors = " ".join(response.context["preview"]["errors"])
+        self.assertEqual(response.context["preview"]["errors"], [])
+        self.assertEqual(
+            response.context["preview"]["stats"]["missing_participants"], 1
+        )
+        self.assertFalse(
+            Reviewee.objects.filter(
+                organization=self.org,
+                email="unknown@example.com",
+            ).exists()
+        )
 
-        self.assertIn("unknown@example.com", errors)
+        response = self.client.post(
+            reverse("reviewer_nomination_import_confirm"),
+            {"add_missing_participants": "on"},
+        )
+        self.assertEqual(response.status_code, 302)
+
+        person = Reviewee.objects.get(
+            organization=self.org,
+            email="unknown@example.com",
+        )
+        self.assertTrue(person.is_active)
+        self.assertTrue(person.is_reviewee)
+        self.assertEqual(
+            ReviewCycle.objects.filter(reviewee=person).count(), 1
+        )
+
+    def test_missing_participant_requires_confirmation(self):
+        body = (
+            HEADERS
+            + "New Participant,unknown@example.com,"
+            "New Peer,new.peer@example.com,Peer,\n"
+        )
+        self.upload(body)
+        self.client.post(reverse("reviewer_nomination_import_confirm"))
+
+        self.assertFalse(
+            Reviewee.objects.filter(
+                organization=self.org,
+                email="unknown@example.com",
+            ).exists()
+        )
 
     def test_preview_changes_nothing(self):
         people_before = Reviewee.objects.count()

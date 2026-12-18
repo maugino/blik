@@ -52,6 +52,24 @@
 </div>
 {% endif %}
 
+{% if preview.missing_participants and not preview.errors %}
+<div class="alert alert-warning" role="alert">
+    <strong>
+        {% blocktrans count count=preview.stats.missing_participants %}
+        1 participant is not yet in your organization's people list.
+        {% plural %}
+        {{ count }} participants are not yet in your organization's people list.
+        {% endblocktrans %}
+    </strong>
+    <p>{% trans 'They can be added automatically during import.' %}</p>
+    <ul>
+        {% for participant in preview.missing_participants %}
+        <li>{{ participant.name }} ({{ participant.email }})</li>
+        {% endfor %}
+    </ul>
+</div>
+{% endif %}
+
 {% if preview.warnings %}
 <div class="alert alert-warning" role="alert">
     <strong>{% trans 'Review these warnings.' %}</strong>
@@ -125,6 +143,19 @@
     {% if not preview.errors %}
     <form method="post" action="{% url 'reviewer_nomination_import_confirm' %}">
         {% csrf_token %}
+        {% if preview.missing_participants %}
+        <label style="display:block; margin:1rem 0;">
+            <input type="checkbox"
+                   name="add_missing_participants"
+                   required>
+            {% blocktrans count count=preview.stats.missing_participants %}
+            Add this participant to the organization
+            {% plural %}
+            Add these {{ count }} participants to the organization
+            {% endblocktrans %}
+        </label>
+        {% endif %}
+
         <button type="submit"
                 class="btn btn-primary"
                 onclick="this.disabled=true; this.form.submit();">
