@@ -5160,13 +5160,14 @@ def reviewer_nomination_import_preview(request):
         .filter(email__in=participant_emails, is_active=True)
         .values_list('email', flat=True)
     }
+    missing_participants = []
     for participant in preview['participants']:
         participant['known'] = participant['email'] in known_participants
         if not participant['known']:
-            preview['errors'].append(
-                _('Participant %(email)s is not an active person in this organization.')
-                % {'email': participant['email']}
-            )
+            missing_participants.append(participant)
+
+    preview['missing_participants'] = missing_participants
+    preview['stats']['missing_participants'] = len(missing_participants)
 
     known_raters = {
         email.lower()
@@ -5263,12 +5264,17 @@ def reviewer_nomination_import_confirm(request):
         .filter(email__in=participant_emails, is_active=True)
     }
 
-    for participant in preview['participants']:
-        if participant['email'] not in participants:
-            preview['errors'].append(
-                _('Participant %(email)s is not an active person in this organization.')
-                % {'email': participant['email']}
-            )
+    missing_participants = [
+        participant for participant in preview['participants']
+        if participant['email'] not in participants
+    ]
+
+    add_missing = request.POST.get('add_missing_participants') == 'on'
+
+    if missing_participants and not add_missing:
+        preview['errors'].append(
+            _('Confirm that missing participants may be added to the organization.')
+        )
 
     if preview['errors']:
         request.session.pop('reviewer_nomination_import', None)
@@ -5344,6 +5350,48 @@ def reviewer_nomination_import_confirm(request):
 
                     if update_fields:
                         person.save(update_fields=update_fields)
+
+            # Add missing participants as active reviewees.
+            # Reuse existing people, including those already added as raters.
+            for participant_data in missing_participants:
+                email = participant_data['email']
+
+                person = existing_people.get(email)
+
+                if person is None:
+                    person = Reviewee.objects.for_organization(
+                        organization
+                    ).filter(email__iexact=email).first()
+
+                if person is None:
+                    person = Reviewee.objects.create(
+                        organization=organization,
+                        name=participant_data['name'],
+                        email=email,
+                        is_active=True,
+                        is_reviewee=True,
+                    )
+                    new_people += 1
+                else:
+                    changes = []
+
+                    if not person.is_active:
+                        person.is_active = True
+                        changes.append('is_active')
+
+                    if not person.is_reviewee:
+                        person.is_reviewee = True
+                        changes.append('is_reviewee')
+
+                    if not person.name:
+                        person.name = participant_data['name']
+                        changes.append('name')
+
+                    if changes:
+                        person.save(update_fields=changes)
+
+                participants[email] = person
+                existing_people[email] = person
 
             for participant_data in preview['participants']:
                 participant = participants[participant_data['email']]
