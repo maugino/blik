@@ -4833,6 +4833,42 @@ def reviewer_nomination_import_preview(request):
                 assignment['rater_email'] in known_raters
             )
 
+    # Preview optional Org Chart relationships without changing anything.
+    from accounts.reviewer_nominations import proposed_chart_relationships
+
+    proposals = proposed_chart_relationships(preview, organization)
+
+    emails = {
+        email
+        for proposal in proposals
+        for email in (
+            proposal['manager_email'],
+            proposal['employee_email'],
+        )
+    }
+
+    people = {
+        person.email.lower(): person
+        for person in Reviewee.objects.for_organization(organization)
+        .filter(email__in=emails)
+    }
+
+    for proposal in proposals:
+        manager = people.get(proposal['manager_email'])
+        employee = people.get(proposal['employee_email'])
+
+        if manager and employee:
+            relation = chart_relation(manager, employee)
+            proposal['status'] = relation['state']
+            proposal['existing_managers'] = ', '.join(
+                person.name for person in relation['managers']
+            )
+        else:
+            proposal['status'] = 'new_person'
+            proposal['existing_managers'] = ''
+
+    preview['chart_proposals'] = proposals
+
     # Keep the original file server-side for the confirmation step.
     # Confirmation re-parses and re-validates this content instead of
     # trusting reviewer assignments submitted by the browser.
@@ -4955,6 +4991,18 @@ def reviewer_nomination_import_confirm(request):
                 return redirect('review_cycle_create')
             names_by_email[email] = name
 
+    # Org Chart changes are strictly opt-in.
+    update_org_chart = request.POST.get('update_org_chart') == 'on'
+
+    if update_org_chart:
+        from accounts.reviewer_nominations import proposed_chart_relationships
+        chart_proposals = proposed_chart_relationships(preview, organization)
+    else:
+        chart_proposals = []
+
+    chart_added = 0
+    chart_skipped = 0
+
     created_cycles = []
     new_people = 0
 
@@ -5015,7 +5063,6 @@ def reviewer_nomination_import_confirm(request):
                         name=participant_data['name'],
                         email=email,
                         is_active=True,
-                        is_reviewee=True,
                     )
                     new_people += 1
                 else:
@@ -5024,10 +5071,6 @@ def reviewer_nomination_import_confirm(request):
                     if not person.is_active:
                         person.is_active = True
                         changes.append('is_active')
-
-                    if not person.is_reviewee:
-                        person.is_reviewee = True
-                        changes.append('is_reviewee')
 
                     if not person.name:
                         person.name = participant_data['name']
@@ -5038,6 +5081,41 @@ def reviewer_nomination_import_confirm(request):
 
                 participants[email] = person
                 existing_people[email] = person
+
+            # Apply approved Org Chart suggestions inside the same transaction.
+            # Never replace existing managers or grant additional access
+            # through a unit that has other managers.
+            for proposal in chart_proposals:
+                manager_email = proposal['manager_email']
+                employee_email = proposal['employee_email']
+
+                manager = existing_people.get(manager_email)
+                employee = existing_people.get(employee_email)
+
+                if manager is None:
+                    manager = participants.get(manager_email)
+                if employee is None:
+                    employee = participants.get(employee_email)
+
+                if manager is None or employee is None:
+                    raise ValueError(
+                        'An Org Chart participant could not be resolved.'
+                    )
+
+                relation = chart_relation(manager, employee)
+
+                if relation['state'] == 'has':
+                    continue
+
+                if (
+                    relation['state'] == 'conflict'
+                    or relation['also_managers']
+                ):
+                    chart_skipped += 1
+                    continue
+
+                apply_chart_choice(manager, employee, 'place')
+                chart_added += 1
 
             for participant_data in preview['participants']:
                 participant = participants[participant_data['email']]

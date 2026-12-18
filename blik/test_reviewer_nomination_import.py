@@ -136,7 +136,6 @@ class ReviewerNominationPreviewTests(TestCase):
             email="unknown@example.com",
         )
         self.assertTrue(person.is_active)
-        self.assertTrue(person.is_reviewee)
         self.assertEqual(
             ReviewCycle.objects.filter(reviewee=person).count(), 1
         )
@@ -155,6 +154,71 @@ class ReviewerNominationPreviewTests(TestCase):
                 organization=self.org,
                 email="unknown@example.com",
             ).exists()
+        )
+
+    def test_org_chart_remains_unchanged_without_opt_in(self):
+        from accounts.chart_link import chart_relation
+
+        body = (
+            HEADERS
+            + "Participant One,participant@example.com,"
+            "Existing Rater,existing@example.com,Manager,\\n"
+        )
+        self.preview_for_confirmation(body)
+        self.client.post(reverse("reviewer_nomination_import_confirm"))
+
+        self.assertEqual(
+            chart_relation(self.existing_rater, self.participant)["state"],
+            "missing",
+        )
+
+    def test_org_chart_updates_when_approved(self):
+        from accounts.chart_link import chart_relation
+
+        body = (
+            HEADERS
+            + "Participant One,participant@example.com,"
+            "Existing Rater,existing@example.com,Manager,\\n"
+        )
+        self.preview_for_confirmation(body)
+        self.client.post(
+            reverse("reviewer_nomination_import_confirm"),
+            {"update_org_chart": "on"},
+        )
+
+        self.assertEqual(
+            chart_relation(self.existing_rater, self.participant)["state"],
+            "has",
+        )
+
+    def test_org_chart_conflicting_manager_is_preserved(self):
+        from accounts.chart_link import apply_chart_choice, chart_relation
+
+        original_manager = Reviewee.objects.create(
+            organization=self.org,
+            name="Original Manager",
+            email="original.manager@example.com",
+        )
+        apply_chart_choice(original_manager, self.participant, "place")
+
+        body = (
+            HEADERS
+            + "Participant One,participant@example.com,"
+            "Existing Rater,existing@example.com,Manager,\\n"
+        )
+        self.preview_for_confirmation(body)
+        self.client.post(
+            reverse("reviewer_nomination_import_confirm"),
+            {"update_org_chart": "on"},
+        )
+
+        self.assertEqual(
+            chart_relation(original_manager, self.participant)["state"],
+            "has",
+        )
+        self.assertEqual(
+            chart_relation(self.existing_rater, self.participant)["state"],
+            "conflict",
         )
 
     def test_preview_changes_nothing(self):

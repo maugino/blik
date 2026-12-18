@@ -79,6 +79,52 @@
 </div>
 {% endif %}
 
+{% if preview.chart_proposals %}
+<div class="card" style="margin-top:1rem;">
+    <div class="card-header">
+        <h2 class="card-title">
+            {% trans "Proposed Org Chart relationships" %}
+        </h2>
+    </div>
+    <div class="card-body">
+        <p class="help-text">
+            {% trans "These relationships are suggestions only. The Org Chart will not be changed automatically." %}
+        </p>
+        <div class="table-responsive">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>{% trans "Manager" %}</th>
+                        <th>{% trans "Employee" %}</th>
+                        <th>{% trans "Status" %}</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for relation in preview.chart_proposals %}
+                    <tr>
+                        <td>{{ relation.manager_name }}</td>
+                        <td>{{ relation.employee_name }}</td>
+                        <td>
+                            {% if relation.status == 'has' %}
+                                {% trans "Already in Org Chart" %}
+                            {% elif relation.status == 'conflict' %}
+                                {% trans "Conflict with existing manager" %}:
+                                {{ relation.existing_managers }}
+                            {% elif relation.status == 'new_person' %}
+                                {% trans "Person will be created during import" %}
+                            {% else %}
+                                {% trans "New relationship" %}
+                            {% endif %}
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+{% endif %}
+
 {% for participant in preview.participants %}
 <div class="card" style="margin-top: 1rem;">
     <div class="card-header">
@@ -143,6 +189,21 @@
     {% if not preview.errors %}
     <form method="post" action="{% url 'reviewer_nomination_import_confirm' %}">
         {% csrf_token %}
+        {% if preview.chart_proposals %}
+        <label class="form-check" style="margin:1rem 0;">
+            <input type="checkbox"
+                   class="form-check-input"
+                   name="update_org_chart"
+                   value="on">
+            <span>
+                <strong>{% trans "Update Org Chart" %}</strong>
+                <small class="help-text" style="display:block;">
+                    {% trans "Add confirmed Manager and Direct Report relationships. Existing relationships will not be replaced automatically." %}
+                </small>
+            </span>
+        </label>
+        {% endif %}
+
         {% if preview.missing_participants %}
         <label style="display:block; margin:1rem 0;">
             <input type="checkbox"
