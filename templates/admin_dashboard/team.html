@@ -132,7 +132,7 @@
                         <td>
                             {% if not user_profile.user.is_superuser %}
                             <button type="button" class="btn btn-sm btn-secondary"
-                                onclick="showManagePermissionsModal({{ user_profile.id }}, '{{ user_profile.user.username }}', {{ user_profile.is_org_admin|lower }}, {{ user_profile.is_hr_ld_admin|lower }}, {{ user_profile.can_create_cycles_for_others|lower }}, {{ user_profile.can_read_all_reports|lower }}, {{ user_profile.has_api_access|lower }}, {% if user_profile.user.id == request.user.id %}true{% else %}false{% endif %})">
+                                onclick="showManagePermissionsModal({{ user_profile.id }}, '{{ user_profile.user.username }}', {% if user_profile.is_org_admin %}true{% else %}false{% endif %}, {% if user_profile.is_hr_ld_admin %}true{% else %}false{% endif %}, {% if user_profile.can_create_cycles_for_others %}true{% else %}false{% endif %}, {% if user_profile.can_read_all_reports %}true{% else %}false{% endif %}, {% if user_profile.has_api_access %}true{% else %}false{% endif %}, {% if user_profile.user.id == request.user.id %}true{% else %}false{% endif %})">
                                 {% trans 'Manage' %}
                             </button>
                             {% else %}
@@ -199,7 +199,7 @@
                         {% if not user_profile.user.is_superuser %}
                         <button type="button" class="btn btn-sm btn-secondary"
                                 style="width: 100%; margin-top: 0.5rem;"
-                                onclick="showManagePermissionsModal({{ user_profile.id }}, '{{ user_profile.user.username }}', {{ user_profile.is_org_admin|lower }}, {{ user_profile.is_hr_ld_admin|lower }}, {{ user_profile.can_create_cycles_for_others|lower }}, {{ user_profile.can_read_all_reports|lower }}, {{ user_profile.has_api_access|lower }}, {% if user_profile.user.id == request.user.id %}true{% else %}false{% endif %})">
+                                onclick="showManagePermissionsModal({{ user_profile.id }}, '{{ user_profile.user.username }}', {% if user_profile.is_org_admin %}true{% else %}false{% endif %}, {% if user_profile.is_hr_ld_admin %}true{% else %}false{% endif %}, {% if user_profile.can_create_cycles_for_others %}true{% else %}false{% endif %}, {% if user_profile.can_read_all_reports %}true{% else %}false{% endif %}, {% if user_profile.has_api_access %}true{% else %}false{% endif %}, {% if user_profile.user.id == request.user.id %}true{% else %}false{% endif %})">
                             {% trans 'Manage Permissions' %}
                         </button>
                         {% endif %}
