@@ -248,3 +248,52 @@ def parse_nomination_csv(raw, read_table, organization=None):
     preview["stats"]["participants"] = len(preview["participants"])
     preview["stats"]["assignments"] = len(assignments)
     return preview
+
+
+def proposed_chart_relationships(preview, organization):
+    """Extract proposed reporting relationships from nomination assignments.
+
+    Read-only. Does not modify people, memberships or review cycles.
+    """
+    from reviews.groups import MANAGER, DIRECT_REPORT, groups_for
+
+    proposals = {}
+    groups = {
+        group.code: group.kind
+        for group in groups_for(organization)
+    }
+
+    for participant in preview["participants"]:
+        participant_email = participant["email"]
+
+        for assignment in participant["assignments"]:
+            kind = groups.get(assignment["category"])
+
+            if kind == MANAGER:
+                manager_email = assignment["rater_email"]
+                employee_email = participant_email
+                manager_name = assignment["rater_name"]
+                employee_name = participant["name"]
+
+            elif kind == DIRECT_REPORT:
+                manager_email = participant_email
+                employee_email = assignment["rater_email"]
+                manager_name = participant["name"]
+                employee_name = assignment["rater_name"]
+
+            else:
+                continue
+
+            if manager_email == employee_email:
+                continue
+
+            key = (manager_email, employee_email)
+
+            proposals[key] = {
+                "manager_email": manager_email,
+                "manager_name": manager_name,
+                "employee_email": employee_email,
+                "employee_name": employee_name,
+            }
+
+    return list(proposals.values())
