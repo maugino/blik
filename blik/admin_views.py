@@ -110,6 +110,7 @@ from reviews.emails_sent import emails_sent
 from reviews.groups import (
     MANAGER, PEER, by_code, chart_group, chart_places, collected, collected_codes, exempt_codes, groups_for,
     others, sorted_codes)
+from reviews.cycle_deletion import can_delete_unused_cycle
 from reviews.models import CATEGORY_ORDER, Campaign, ReviewCycle, ReviewerToken
 from reviews.outbox import addressed, queue_invitations, queue_reminders, queue_reviewee_notifications
 from blik import dashboard as dashboard_state
@@ -3002,6 +3003,10 @@ def review_cycle_detail(request, cycle_uuid):
         'completed_tokens': completed_tokens,
         'completion_rate': completion_rate,
         'report_exists': report_exists,
+        'can_delete_cycle': (
+            request.user.has_perm('accounts.can_manage_organization')
+            and can_delete_unused_cycle(cycle)
+        ),
         'may_build_report': may_build_report(request, cycle),
         'shows_reviewer_status': sees_reviewer_status(request.user),
         'progress': labelled_progress(cycle),
@@ -3100,6 +3105,33 @@ def generate_report_view(request, cycle_uuid):
         messages.error(request, _('Error generating report: %(error)s') % {'error': str(e)})
 
     return redirect('review_cycle_detail', cycle_uuid=cycle.uuid)
+
+
+@login_required
+@require_POST
+def delete_unused_cycle(request, cycle_uuid):
+    """Delete an unused cycle without deleting its reviewee."""
+    from django.core.exceptions import PermissionDenied
+
+    if not request.user.has_perm('accounts.can_manage_organization'):
+        raise PermissionDenied
+
+    cycle = get_cycle_or_404(request, cycle_uuid)
+
+    with transaction.atomic():
+        cycle = lock_cycle(cycle)
+
+        if not can_delete_unused_cycle(cycle):
+            messages.error(
+                request,
+                _('This cycle cannot be deleted because it has already been used.')
+            )
+            return redirect('review_cycle_detail', cycle_uuid=cycle.uuid)
+
+        cycle.delete()
+
+    messages.success(request, _('Unused review cycle deleted.'))
+    return redirect('review_cycle_list')
 
 
 @login_required
