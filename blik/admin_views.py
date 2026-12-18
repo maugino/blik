@@ -5154,7 +5154,20 @@ def reviewer_nomination_import_preview(request):
     if not organization:
         raise Http404
 
-    questionnaire_id = request.POST.get('questionnaire')
+    resume = request.method == 'GET' and request.GET.get('resume') == '1'
+    pending = request.session.get('reviewer_nomination_import') if resume else None
+
+    if resume and not pending:
+        messages.error(
+            request,
+            _('The nomination preview has expired. Upload the CSV again.'),
+        )
+        return redirect('review_cycle_create')
+
+    questionnaire_id = (
+        pending.get('questionnaire_id')
+        if resume else request.POST.get('questionnaire')
+    )
     try:
         questionnaire = (
             Questionnaire.objects.for_organization(organization)
@@ -5165,22 +5178,33 @@ def reviewer_nomination_import_preview(request):
         messages.error(request, _('Choose an active questionnaire.'))
         return redirect('review_cycle_create')
 
-    upload = request.FILES.get('file')
-    if not upload:
-        messages.error(request, _('Choose a reviewer nomination CSV file.'))
-        return redirect('review_cycle_create')
+    from accounts.org_import import read_table
+    from accounts.reviewer_nominations import parse_nomination_csv
 
-    if upload.size > 2 * 1024 * 1024:
-        messages.error(request, _('The CSV file must be 2 MB or smaller.'))
-        return redirect('review_cycle_create')
+    if resume:
+        raw = pending['csv']
+        filename = pending.get('filename', 'nominations.csv')
+    else:
+        upload = request.FILES.get('file')
+
+        if not upload:
+            messages.error(request, _('Choose a reviewer nomination CSV file.'))
+            return redirect('review_cycle_create')
+
+        if upload.size > 2 * 1024 * 1024:
+            messages.error(request, _('The CSV file must be 2 MB or smaller.'))
+            return redirect('review_cycle_create')
+
+        raw = upload.read()
+        filename = upload.name
 
     try:
-        raw = upload.read()
-        from accounts.org_import import read_table
-        from accounts.reviewer_nominations import parse_nomination_csv
         preview = parse_nomination_csv(raw, read_table, organization)
     except (UnicodeDecodeError, csv.Error):
-        messages.error(request, _('The file could not be read as a UTF-8 CSV file.'))
+        messages.error(
+            request,
+            _('The file could not be read as a UTF-8 CSV file.'),
+        )
         return redirect('review_cycle_create')
 
     participant_emails = [
@@ -5256,16 +5280,37 @@ def reviewer_nomination_import_preview(request):
 
     preview['chart_proposals'] = proposals
 
+    selected_campaign = None
+    if not resume:
+        campaign_id = request.POST.get('campaign_id', '').strip()
+
+        if campaign_id:
+            try:
+                selected_campaign = Campaign.objects.get(
+                    pk=campaign_id,
+                    organization=organization,
+                    is_archived=False,
+                )
+            except (Campaign.DoesNotExist, ValueError, TypeError):
+                messages.error(
+                    request,
+                    _('The selected campaign is not available.')
+                )
+                return redirect('review_cycle_create')
+
     # Keep the original file server-side for the confirmation step.
     # Confirmation re-parses and re-validates this content instead of
     # trusting reviewer assignments submitted by the browser.
     if preview['errors']:
         request.session.pop('reviewer_nomination_import', None)
-    else:
+    elif not resume:
         request.session['reviewer_nomination_import'] = {
             'csv': raw.decode('utf-8-sig'),
-            'filename': upload.name,
+            'filename': filename,
             'questionnaire_id': questionnaire.pk,
+            'campaign_id': (
+                selected_campaign.pk if selected_campaign else None
+            ),
         }
 
     return render(
@@ -5273,8 +5318,17 @@ def reviewer_nomination_import_preview(request):
         'admin_dashboard/org_chart/reviewer_nomination_preview.html',
         {
             'preview': preview,
-            'filename': upload.name,
+            'filename': filename,
             'questionnaire': questionnaire,
+            'available_campaigns': Campaign.objects.filter(
+                organization=organization,
+                is_archived=False,
+            ).order_by('name'),
+            'selected_campaign_id': (
+                request.session.get(
+                    'reviewer_nomination_import', {}
+                ).get('campaign_id')
+            ),
         },
     )
 
@@ -5349,6 +5403,35 @@ def reviewer_nomination_import_confirm(request):
         for error in preview['errors']:
             messages.error(request, error)
         return redirect('review_cycle_create')
+
+    # Use the submitted choice, falling back to the saved campaign
+    # only when the form did not submit a campaign field.
+    # An explicitly empty choice means "No campaign".
+    submitted_campaign = request.POST.get('campaign_id')
+
+    if submitted_campaign is None:
+        campaign_id = str(pending.get('campaign_id') or '')
+    else:
+        campaign_id = submitted_campaign.strip()
+
+    campaign = None
+
+    if campaign_id:
+        try:
+            campaign = Campaign.objects.get(
+                pk=campaign_id,
+                organization=organization,
+                is_archived=False,
+            )
+        except (Campaign.DoesNotExist, ValueError, TypeError):
+            messages.error(
+                request,
+                _('The selected campaign is no longer available.')
+            )
+            return redirect(
+                reverse('reviewer_nomination_import_preview')
+                + '?resume=1'
+            )
 
     needed = len(preview['participants'])
     credits = cycle_credits(organization)
@@ -5523,6 +5606,7 @@ def reviewer_nomination_import_confirm(request):
                 cycle = ReviewCycle(
                     reviewee=participant,
                     questionnaire=questionnaire,
+                    campaign=campaign,
                     created_by=request.user,
                     status='active',
                     send_links_email=False,

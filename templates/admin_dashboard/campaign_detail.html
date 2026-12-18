@@ -15,6 +15,12 @@
         {% trans "Launch Campaign" %}
     </a>
     {% endif %}
+    {% if not campaign.is_archived %}
+    <a class="btn btn-secondary"
+       href="{% url 'review_cycle_create' %}?campaign_id={{ campaign.id }}#nomination-import-title">
+        {% trans "Import reviewer nominations" %}
+    </a>
+    {% endif %}
     <a class="btn btn-secondary" href="{% url 'campaign_list' %}">
         {% trans "Back to Campaigns" %}
     </a>

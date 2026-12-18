@@ -74,6 +74,11 @@
           id="nominationImportForm">
 
         {% csrf_token %}
+        {% if request.GET.campaign_id %}
+        <input type="hidden" name="campaign_id"
+               value="{{ request.GET.campaign_id }}">
+        {% endif %}
+
 
         <div class="card-body">
 

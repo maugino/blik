@@ -221,6 +221,113 @@ class ReviewerNominationPreviewTests(TestCase):
             "conflict",
         )
 
+
+    def test_import_assigns_cycles_to_existing_campaign(self):
+        from reviews.models import Campaign
+
+        campaign = Campaign.objects.create(
+            organization=self.org,
+            name="MET 2027",
+        )
+
+        body = (
+            HEADERS
+            + "Participant One,participant@example.com,"
+              "Participant One,participant@example.com,Self,\\n"
+        )
+
+        self.preview_for_confirmation(body)
+
+        response = self.client.post(
+            reverse("reviewer_nomination_import_confirm"),
+            {"campaign_id": str(campaign.pk)},
+        )
+
+        self.assertEqual(response.status_code, 302)
+        cycle = ReviewCycle.objects.get(reviewee=self.participant)
+        self.assertEqual(cycle.campaign, campaign)
+
+    def test_new_campaign_preserves_csv_and_is_preselected(self):
+        from reviews.models import Campaign
+
+        body = (
+            HEADERS
+            + "Participant One,participant@example.com,"
+              "Participant One,participant@example.com,Self,\\n"
+        )
+
+        self.preview_for_confirmation(body)
+        original_csv = self.client.session[
+            "reviewer_nomination_import"
+        ]["csv"]
+
+        response = self.client.post(
+            reverse("campaign_create") + "?from_nominations=1",
+            {
+                "name": "New MET Campaign",
+                "description": "Manager development",
+                "from_nominations": "1",
+            },
+        )
+
+        self.assertEqual(response.status_code, 302)
+
+        campaign = Campaign.objects.get(
+            organization=self.org,
+            name="New MET Campaign",
+        )
+
+        pending = self.client.session["reviewer_nomination_import"]
+        self.assertEqual(pending["csv"], original_csv)
+        self.assertEqual(pending["campaign_id"], campaign.pk)
+
+        response = self.client.get(
+            reverse("reviewer_nomination_import_preview")
+            + "?resume=1"
+        )
+
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(
+            response.context["selected_campaign_id"],
+            campaign.pk,
+        )
+        self.assertFalse(
+            ReviewCycle.objects.filter(
+                reviewee=self.participant
+            ).exists()
+        )
+
+    def test_explicit_no_campaign_overrides_saved_selection(self):
+        from reviews.models import Campaign
+
+        campaign = Campaign.objects.create(
+            organization=self.org,
+            name="Existing Campaign",
+        )
+
+        body = (
+            HEADERS
+            + "Participant One,participant@example.com,"
+              "Participant One,participant@example.com,Self,\\n"
+        )
+
+        self.preview_for_confirmation(body)
+
+        session = self.client.session
+        pending = session["reviewer_nomination_import"]
+        pending["campaign_id"] = campaign.pk
+        session["reviewer_nomination_import"] = pending
+        session.save()
+
+        response = self.client.post(
+            reverse("reviewer_nomination_import_confirm"),
+            {"campaign_id": ""},
+        )
+
+        self.assertEqual(response.status_code, 302)
+        cycle = ReviewCycle.objects.get(reviewee=self.participant)
+        self.assertIsNone(cycle.campaign_id)
+
     def test_preview_changes_nothing(self):
         people_before = Reviewee.objects.count()
         cycles_before = ReviewCycle.objects.count()

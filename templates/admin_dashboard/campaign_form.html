@@ -10,6 +10,9 @@
     <div class="card-body">
         <form method="post">
             {% csrf_token %}
+            {% if from_nominations %}
+            <input type="hidden" name="from_nominations" value="1">
+            {% endif %}
 
             {% if form.non_field_errors %}
                 <div class="alert alert-danger">
@@ -33,7 +36,7 @@
                 <button type="submit" class="btn btn-primary">
                     {% trans "Save Campaign" %}
                 </button>
-                <a href="{% url 'campaign_list' %}"
+                <a href="{% if from_nominations %}{% url 'reviewer_nomination_import_preview' %}?resume=1{% else %}{% url 'campaign_list' %}{% endif %}"
                    class="btn btn-secondary">
                     {% trans "Cancel" %}
                 </a>

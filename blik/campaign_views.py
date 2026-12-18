@@ -103,10 +103,26 @@ def campaign_create(request):
         request.POST if request.method == 'POST' else None
     )
 
+    from_nominations = (
+        request.GET.get('from_nominations') == '1'
+        or request.POST.get('from_nominations') == '1'
+    )
+
     if request.method == 'POST' and form.is_valid():
         campaign = form.save(commit=False)
         campaign.organization = org
         campaign.save()
+
+        if from_nominations:
+            pending = request.session.get('reviewer_nomination_import')
+
+            if pending:
+                pending['campaign_id'] = campaign.pk
+                request.session['reviewer_nomination_import'] = pending
+                messages.success(request, _('Campaign created and selected.'))
+                return redirect(
+                    reverse('reviewer_nomination_import_preview') + '?resume=1'
+                )
 
         messages.success(request, _('Campaign created.'))
         return redirect('campaign_list')
@@ -117,6 +133,7 @@ def campaign_create(request):
         {
             'form': form,
             'heading': _('Create Campaign'),
+            'from_nominations': from_nominations,
         },
     )
 

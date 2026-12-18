@@ -189,6 +189,36 @@
     {% if not preview.errors %}
     <form method="post" action="{% url 'reviewer_nomination_import_confirm' %}">
         {% csrf_token %}
+
+        <div class="form-group" style="margin:1rem 0;">
+            <label class="form-label" for="nomination-campaign">
+                {% trans "Assign review cycles to campaign" %}
+            </label>
+
+            <select id="nomination-campaign"
+                    name="campaign_id"
+                    class="form-control">
+                <option value="">
+                    {% trans "No campaign" %}
+                </option>
+
+                {% for campaign in available_campaigns %}
+                <option value="{{ campaign.id }}"
+                    {% if selected_campaign_id == campaign.id %}selected{% endif %}>
+                    {{ campaign.name }}
+                </option>
+                {% endfor %}
+
+                <option value="__create__">
+                    {% trans "+ Add a campaign" %}
+                </option>
+            </select>
+
+            <p class="help-text">
+                {% trans "Optional. Imported cycles will be assigned to the selected campaign." %}
+            </p>
+        </div>
+
         {% if preview.chart_proposals %}
         <label class="form-check" style="margin:1rem 0;">
             <input type="checkbox"
@@ -229,4 +259,20 @@
 <p class="help-text" style="margin-top: 1rem;">
     {% trans 'No people, cycles, reviewer assignments, or emails are created until you confirm.' %}
 </p>
+
+<script>
+(function () {
+    const select = document.getElementById('nomination-campaign');
+    if (!select) return;
+
+    select.addEventListener('change', function () {
+        if (select.value === '__create__') {
+            window.location.assign(
+                "{% url 'campaign_create' %}?from_nominations=1"
+            );
+        }
+    });
+})();
+</script>
+
 {% endblock %}
