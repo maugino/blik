@@ -297,6 +297,11 @@ historyFilter.addEventListener('change', filterCycles);
 
 
 <style>
+/* Ensure filtered review cycles are actually hidden. */
+[data-campaign-cycle-row][hidden] {
+    display: none !important;
+}
+
 .campaign-assignment > summary {
     display: flex;
     align-items: center;
