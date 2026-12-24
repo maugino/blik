@@ -2763,11 +2763,21 @@ body {
 
 /* Customer theme: accessible primary buttons in dark mode */
 [data-theme="dark"] .btn-primary {
-    background: #960C22;
+    background: #C8102E;
     color: #FFFFFF;
 }
 
 [data-theme="dark"] .btn-primary:hover {
-    background: #C8102E;
+    background: #960C22;
     color: #FFFFFF;
+}
+
+
+/* Preserve original application wordmark colors */
+.navbar-brand > span:first-child {
+    color: #4f46e5;
+}
+
+[data-theme="dark"] .navbar-brand > span:first-child {
+    color: #818cf8;
 }

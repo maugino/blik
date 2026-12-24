@@ -308,13 +308,17 @@
 
 
 /* Customer theme dark-mode interactive accents */
-[data-theme="dark"] .btn-primary,
-[data-theme="dark"] .feedback-header .category-badge {
-    background: #960C22;
+[data-theme="dark"] .btn-primary {
+    background: #C8102E;
     color: #FFFFFF;
 }
 
 [data-theme="dark"] .btn-primary:hover {
+    background: #960C22;
+    color: #FFFFFF;
+}
+
+[data-theme="dark"] .feedback-header .category-badge {
     background: #C8102E;
     color: #FFFFFF;
 }
