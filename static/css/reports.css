@@ -115,7 +115,7 @@ body.report-page {
     border-radius: 6px;
     font-size: 1.125rem;
     font-weight: 600;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-700) 100%);
     color: white;
 }
 
