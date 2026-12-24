@@ -10,7 +10,7 @@
     function getThemeColors() {
         const style = getComputedStyle(document.documentElement);
         const colors = {
-            primary: style.getPropertyValue('--primary').trim() || '#4f46e5',
+            primary: style.getPropertyValue('--primary').trim() || '#C8102E',
             others: style.getPropertyValue('--secondary').trim() || '#64748b',
             text: style.getPropertyValue('--text-primary').trim() || '#1e293b',
             textSecondary: style.getPropertyValue('--text-secondary').trim() || '#64748b',

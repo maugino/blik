@@ -24,7 +24,7 @@
 
 .feedback-header .category-badge {
     display: inline-block;
-    background: #667eea;
+    background: var(--primary);
     color: white;
     padding: 6px 16px;
     border-radius: 16px;
@@ -111,7 +111,7 @@
 .rating-value {
     font-size: 1.5rem;
     font-weight: 700;
-    color: #667eea;
+    color: var(--primary);
     margin-bottom: 8px;
 }
 
@@ -123,17 +123,17 @@
 }
 
 .rating-option input[type="radio"]:checked + .rating-label {
-    border-color: #667eea;
-    background: #f5f3ff;
+    border-color: var(--primary);
+    background: var(--primary-50);
 }
 
 .rating-option input[type="radio"]:focus + .rating-label {
-    outline: 2px solid #667eea;
+    outline: 2px solid var(--primary);
     outline-offset: 2px;
 }
 
 .rating-label:hover {
-    border-color: #667eea;
+    border-color: var(--primary);
     background: #f9fafb;
 }
 
@@ -152,7 +152,7 @@
 
 .text-input:focus {
     outline: none;
-    border-color: #667eea;
+    border-color: var(--primary);
 }
 
 .form-actions {
@@ -166,7 +166,7 @@
 }
 
 .btn-primary {
-    background: #667eea;
+    background: var(--primary);
     color: white;
     padding: 14px 32px;
     border: none;
@@ -180,7 +180,7 @@
 }
 
 .btn-primary:hover {
-    background: #5568d3;
+    background: var(--primary-dark);
 }
 
 .btn-primary:disabled {
@@ -230,4 +230,17 @@
     font-size: 1.125rem;
     color: var(--text-secondary, #6b7280);
     line-height: 1.6;
+}
+
+
+/* Customer theme dark-mode interactive accents */
+[data-theme="dark"] .btn-primary,
+[data-theme="dark"] .feedback-header .category-badge {
+    background: #960C22;
+    color: #FFFFFF;
+}
+
+[data-theme="dark"] .btn-primary:hover {
+    background: #C8102E;
+    color: #FFFFFF;
 }

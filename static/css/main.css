@@ -9,18 +9,18 @@
 /* ==================== CSS Variables ==================== */
 :root {
     /* Primary Color Scale */
-    --primary-50: #eef2ff;
-    --primary-100: #e0e7ff;
-    --primary-200: #c7d2fe;
-    --primary-300: #a5b4fc;
-    --primary-400: #818cf8;
-    --primary-500: #6366f1;
-    --primary-600: #4f46e5;
-    --primary-700: #4338ca;
-    --primary-800: #3730a3;
-    --primary-900: #312e81;
-    --primary: #4f46e5;
-    --primary-dark: #4338ca;
+    --primary-50: #FFF1F3;
+    --primary-100: #FFE0E5;
+    --primary-200: #FFC2CC;
+    --primary-300: #FF9AAA;
+    --primary-400: #EF6078;
+    --primary-500: #C8102E;
+    --primary-600: #C8102E;
+    --primary-700: #960C22;
+    --primary-800: #640817;
+    --primary-900: #450510;
+    --primary: #C8102E;
+    --primary-dark: #960C22;
 
     /* Success Color Scale */
     --success-50: #ecfdf5;
@@ -62,14 +62,14 @@
     --danger: #ef4444;
 
     /* Neutral Colors */
-    --secondary: #64748b;
+    --secondary: #4D4D4F;
     --border: #e2e8f0;
     --bg-light: #f8fafc;
     --bg-card: #ffffff;
     --bg-body: #f8fafc;
     --bg-secondary: #f1f5f9;
-    --text-primary: #1e293b;
-    --text-secondary: #64748b;
+    --text-primary: #020A0A;
+    --text-secondary: #4D4D4F;
     --text-tertiary: #94a3b8;
 
     /* Insight Colors */
@@ -120,18 +120,18 @@
 
 [data-theme="dark"] {
     /* Primary Color Scale - Dark Theme */
-    --primary-50: #1e1b4b;
-    --primary-100: #312e81;
-    --primary-200: #3730a3;
-    --primary-300: #4338ca;
-    --primary-400: #4f46e5;
-    --primary-500: #6366f1;
-    --primary-600: #818cf8;
-    --primary-700: #a5b4fc;
-    --primary-800: #c7d2fe;
-    --primary-900: #e0e7ff;
-    --primary: #6366f1;
-    --primary-dark: #4f46e5;
+    --primary-50: #450510;
+    --primary-100: #640817;
+    --primary-200: #960C22;
+    --primary-300: #C8102E;
+    --primary-400: #E83D59;
+    --primary-500: #FF6078;
+    --primary-600: #FF8094;
+    --primary-700: #FFA3B1;
+    --primary-800: #FFC2CC;
+    --primary-900: #FFE0E5;
+    --primary: #FF8094;
+    --primary-dark: #FFA3B1;
 
     /* Success Color Scale - Dark Theme */
     --success-50: #064e3b;
@@ -174,11 +174,11 @@
 
     /* Neutral Colors - Dark Theme */
     --secondary: #94a3b8;
-    --border: #334155;
-    --bg-light: #1e293b;
-    --bg-card: #1e293b;
-    --bg-body: #0f172a;
-    --bg-secondary: #334155;
+    --border: #6B838F;
+    --bg-light: #34414A;
+    --bg-card: #34414A;
+    --bg-body: #020A0A;
+    --bg-secondary: #466473;
     --text-primary: #f1f5f9;
     --text-secondary: #94a3b8;
     --text-tertiary: #64748b;
@@ -1047,7 +1047,7 @@ body {
 
 .feedback-header .category-badge {
     display: inline-block;
-    background: #667eea;
+    background: var(--primary);
     color: white;
     padding: 6px 16px;
     border-radius: 16px;
@@ -2806,10 +2806,20 @@ body {
 
 /* Campaign links match Reviewees links */
 .campaign-name-link {
-    color: var(--primary-color, #6366f1);
+    color: var(--primary);
     text-decoration: none;
     font-weight: 500;
 }
 .campaign-name-link:hover {
     text-decoration: underline;
+
+/* Customer theme: accessible primary buttons in dark mode */
+[data-theme="dark"] .btn-primary {
+    background: #960C22;
+    color: #FFFFFF;
+}
+
+[data-theme="dark"] .btn-primary:hover {
+    background: #C8102E;
+    color: #FFFFFF;
 }
